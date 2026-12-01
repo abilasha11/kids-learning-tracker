@@ -9,6 +9,8 @@ next, and parents can see real progress at a glance.
 No accounts. No tracking. No build step. Your family's progress is saved only
 in your own browser.
 
+**Watch:** [How to Install the Kids Learning Tracker in Your Muse](https://youtu.be/m_7wyxFl7Ww) (video guide) · [Live demo](https://muse.ai/s/kids-learning-tracker-demo-wxt6xhxmg8xjxi4q/tdG1dRVfRXKquHEtgki6hJFxxP-zeg4v9G_Py_0KIHQ) · [How the lesson videos are made](https://youtu.be/32nl1u0x67s)
+
 ## Features
 
 - **Two learner profiles included** (Grade 2 and Grade 5) — rename them, or

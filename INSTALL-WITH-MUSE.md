@@ -6,6 +6,9 @@ as a personal app (a "Space") inside [Muse](https://muse.ai) — Muse's AI
 assistant builds it for you from this repository's catalog, and your
 children's progress is saved in **your** Muse account, visible only to you.
 
+**Prefer video?** Watch the walkthrough:
+[How to Install the Kids Learning Tracker in Your Muse — Free & Open Source](https://youtu.be/m_7wyxFl7Ww)
+
 ## Step 1 — Join Muse and open a chat
 
 Sign up at [muse.ai](https://muse.ai) (or open the Muse app) and start a
@@ -18,7 +21,7 @@ repository, replace the link with your own repo link first.
 
 ```text
 Build me a personal "Kids Learning Tracker" app (a Space) in my Muse account, using the lesson catalog from this open-source repository:
-https://github.com/YOUR-USERNAME/kids-learning-tracker
+https://github.com/abilasha11/kids-learning-tracker
 
 Use the repo's catalog.json as the seed data (57 lessons, 37 chapter tests, two learner profiles: Grade 2 and Grade 5 — lessons with profileKey "shared" belong to both profiles). Build it with:
 
