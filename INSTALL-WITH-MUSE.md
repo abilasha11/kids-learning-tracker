@@ -7,7 +7,7 @@ assistant builds it for you from this repository's catalog, and your
 children's progress is saved in **your** Muse account, visible only to you.
 
 **Prefer video?** Watch the walkthrough:
-[How to Install the Kids Learning Tracker in Your Muse — Free & Open Source](https://youtu.be/m_7wyxFl7Ww)
+[How to Install the Kids Learning Tracker in Your Muse — Free & Open Source](https://youtu.be/lhgNSd_u9AE)
 
 ## Step 1 — Join Muse and open a chat
 
