@@ -58,7 +58,13 @@ saved in your account and follows you across devices.
 
 ## How updates work
 
-New lessons are published as a newer `catalog.json`. To update:
+New lessons are published as a newer `catalog.json`. The app checks this
+repo for a newer catalog each time it loads: if one is available, an
+**⬆ Update available** banner appears with an **Update now** button — tap
+it and the new lessons are added on the spot, no file handling needed.
+(There's also a **Check for updates** button in the footer.)
+
+To update manually instead:
 
 1. Download the newer `catalog.json`.
 2. Replace the `catalog.json` file in your copy of the app.

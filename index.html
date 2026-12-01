@@ -18,6 +18,7 @@
   </div>
   <p class="license-note">Free and open source (MIT). Your data never leaves this browser.</p>
   <div id="profile-bar" class="profile-bar"></div>
+  <div id="update-bar" class="update-bar" hidden></div>
 </header>
 <main id="app" class="app">
   <p class="loading">Loading lessons…</p>
@@ -25,6 +26,8 @@
 <footer class="site-footer">
   <p>Lesson videos from the public <strong>Abby's Home School</strong> YouTube channel.
   Progress is saved only in this browser (localStorage) — no accounts, no tracking.</p>
+  <p><button id="check-updates" class="check-updates" type="button">Check for updates</button>
+  <span id="catalog-version" class="catalog-version"></span></p>
 </footer>
 <script src="app.js"></script>
 </body>

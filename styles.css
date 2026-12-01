@@ -24,6 +24,12 @@ a{color:var(--accent-dark)}
 .main-nav a{margin-left:14px;text-decoration:none;font-weight:600}
 .license-note{max-width:960px;margin:0 auto;padding:0 16px 6px;color:var(--muted);font-size:.85rem}
 .profile-bar{max-width:960px;margin:0 auto;padding:4px 16px 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.update-bar{max-width:960px;margin:0 auto 12px;padding:10px 16px;background:#fff7d6;border:2px solid #e3b505;border-radius:10px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-weight:600}
+.update-bar[hidden]{display:none}
+.update-btn{border:2px solid #e3b505;background:#ffd83d;border-radius:999px;padding:6px 16px;font-size:1rem;font-weight:700;cursor:pointer}
+.update-dismiss{border:none;background:none;font-size:1rem;cursor:pointer;color:var(--muted)}
+.check-updates{border:2px solid var(--border);background:#fff;border-radius:999px;padding:4px 14px;font-size:.9rem;font-weight:600;cursor:pointer}
+.catalog-version{color:var(--muted);font-size:.85rem;margin-left:8px}
 .profile-chip{
   border:2px solid var(--border);background:#fff;border-radius:999px;
   padding:6px 14px;font-size:1rem;cursor:pointer;font-weight:600;

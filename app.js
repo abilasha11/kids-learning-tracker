@@ -5,6 +5,8 @@
 'use strict';
 
 var STORE_KEY = 'kids-learning-tracker-v1';
+var UPDATE_URL = 'https://raw.githubusercontent.com/abilasha11/kids-learning-tracker/main/catalog.json';
+var CATALOG_CACHE_KEY = 'kids-learning-tracker-catalog-v1';
 var catalog = null;
 var state = loadState();
 
@@ -26,6 +28,104 @@ function loadState() {
 }
 function saveState() {
   try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {}
+}
+
+/* ---------- catalog updates ---------- */
+/* The newest catalog.json lives in the public repo. The app checks it,
+   and when it is newer than the catalog in use, shows an Update button.
+   Applying an update swaps the catalog and caches it in localStorage;
+   progress is keyed by lesson id / test key, so nothing is lost. */
+
+function versionNewer(a, b) {
+  var pa = String(a || '0').split('.').map(function (x) { return parseInt(x, 10) || 0; });
+  var pb = String(b || '0').split('.').map(function (x) { return parseInt(x, 10) || 0; });
+  for (var i = 0; i < Math.max(pa.length, pb.length); i++) {
+    if ((pa[i] || 0) !== (pb[i] || 0)) return (pa[i] || 0) > (pb[i] || 0);
+  }
+  return false;
+}
+function loadCachedCatalog() {
+  try {
+    var raw = localStorage.getItem(CATALOG_CACHE_KEY);
+    if (raw) {
+      var c = JSON.parse(raw);
+      if (c && c.lessons && c.tests && c.profiles) return c;
+    }
+  } catch (e) { /* no cache */ }
+  return null;
+}
+function cacheCatalog(data) {
+  try { localStorage.setItem(CATALOG_CACHE_KEY, JSON.stringify(data)); } catch (e) {}
+}
+function applyCatalog(data) {
+  catalog = data;
+  if (!state.profiles) {
+    state.profiles = catalog.profiles.map(function (p) { return { slug: p.slug, label: p.label }; });
+    state.currentProfile = state.profiles[0].slug;
+  } else {
+    catalog.profiles.forEach(function (p) {
+      if (!state.profiles.some(function (sp) { return sp.slug === p.slug; })) {
+        state.profiles.push({ slug: p.slug, label: p.label });
+      }
+    });
+  }
+  saveState();
+  showCatalogVersion();
+  render();
+}
+function countNewLessons(remote) {
+  var have = {};
+  catalog.lessons.forEach(function (l) { have[l.id] = true; });
+  return remote.lessons.filter(function (l) { return !have[l.id]; }).length;
+}
+function showCatalogVersion() {
+  var el = document.getElementById('catalog-version');
+  if (el && catalog) el.textContent = 'Catalog v' + (catalog.catalogVersion || '?') +
+    ' · ' + catalog.lessons.length + ' lessons';
+}
+function showUpdateBar(html) {
+  var bar = document.getElementById('update-bar');
+  if (!bar) return;
+  bar.innerHTML = html;
+  bar.hidden = false;
+  var dismiss = bar.querySelector('.update-dismiss');
+  if (dismiss) dismiss.addEventListener('click', function () { bar.hidden = true; });
+}
+function checkForUpdates(manual) {
+  if (!catalog) return;
+  fetch(UPDATE_URL + '?t=' + Date.now())
+    .then(function (r) { if (!r.ok) throw new Error('update check'); return r.json(); })
+    .then(function (remote) {
+      if (!remote || !remote.lessons || !remote.tests) throw new Error('bad catalog');
+      if (versionNewer(remote.catalogVersion, catalog.catalogVersion)) {
+        var n = countNewLessons(remote);
+        showUpdateBar(
+          '<span>⬆ Update available: catalog v' + remote.catalogVersion +
+          (n ? ' — ' + n + ' new lesson' + (n === 1 ? '' : 's') : '') + '.</span>' +
+          '<button class="update-btn" type="button">Update now</button>' +
+          '<button class="update-dismiss" type="button" aria-label="Dismiss">✕</button>');
+        document.querySelector('#update-bar .update-btn').addEventListener('click', function () {
+          applyCatalog(remote);
+          cacheCatalog(remote);
+          showUpdateBar('<span>✅ Updated to catalog v' + remote.catalogVersion +
+            ' — ' + remote.lessons.length + ' lessons. Your progress is saved.</span>' +
+            '<button class="update-dismiss" type="button" aria-label="Dismiss">✕</button>');
+          var d = document.querySelector('#update-bar .update-dismiss');
+          if (d) d.addEventListener('click', function () {
+            document.getElementById('update-bar').hidden = true;
+          });
+        });
+      } else if (manual) {
+        showUpdateBar('<span>✅ You\'re up to date — catalog v' + catalog.catalogVersion + '.</span>' +
+          '<button class="update-dismiss" type="button" aria-label="Dismiss">✕</button>');
+      }
+    })
+    .catch(function () {
+      if (manual) {
+        showUpdateBar('<span>Couldn\'t check for updates — please check your connection and try again.</span>' +
+          '<button class="update-dismiss" type="button" aria-label="Dismiss">✕</button>');
+      }
+    });
 }
 
 /* ---------- data helpers ---------- */
@@ -494,13 +594,12 @@ window.addEventListener('hashchange', render);
 fetch('catalog.json')
   .then(function (r) { if (!r.ok) throw new Error('catalog'); return r.json(); })
   .then(function (data) {
-    catalog = data;
-    if (!state.profiles) {
-      state.profiles = catalog.profiles.map(function (p) { return { slug: p.slug, label: p.label }; });
-      state.currentProfile = state.profiles[0].slug;
-      saveState();
-    }
-    render();
+    var cached = loadCachedCatalog();
+    if (cached && versionNewer(cached.catalogVersion, data.catalogVersion)) data = cached;
+    applyCatalog(data);
+    var btn = document.getElementById('check-updates');
+    if (btn) btn.addEventListener('click', function () { checkForUpdates(true); });
+    checkForUpdates(false);
   })
   .catch(function () {
     app.innerHTML = '<div class="notice"><strong>Could not load catalog.json.</strong> ' +
