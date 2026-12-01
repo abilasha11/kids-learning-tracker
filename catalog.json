@@ -1,6 +1,6 @@
 {
-  "catalogVersion": "1.0.0",
-  "generatedFrom": "Abby's Home School channel catalog, Nov 30, 2026",
+  "catalogVersion": "1.1.0",
+  "generatedFrom": "Abby's Home School channel catalog, Dec 1, 2026",
   "profiles": [
     {
       "slug": "grade2",
@@ -866,6 +866,381 @@
       "subjectLevel": null,
       "title": "Measurement #3 – Mixed Measures: Feet and Inches",
       "videoUrl": "https://youtu.be/91PB5cxlpbs"
+    },
+    {
+      "a1": "4 feet 2 inches. Feet: 2 + 1 = 3. Inches: 9 + 5 = 14 — trade 12 inches for 1 foot, so 3 + 1 = 4 feet with 2 inches left.",
+      "a2": "1 foot 7 inches. Break 1 foot into 12 inches: 3 ft 4 in becomes 2 ft 16 in. Feet: 2 − 1 = 1. Inches: 16 − 9 = 7.",
+      "chapter": "Measurement",
+      "id": 58,
+      "lessonNo": 4,
+      "profileKey": "grade2",
+      "q1": "Leo stacks two boards: 2 ft 9 in + 1 ft 5 in. Add them.",
+      "q2": "A ribbon is 3 ft 4 in long. Maya cuts off 1 ft 9 in. How much is left?",
+      "sortOrder": 58,
+      "subject": "Math",
+      "subjectLevel": null,
+      "title": "Adding and Subtracting Mixed Measures",
+      "videoUrl": "https://youtu.be/d_BOjKzgUOo"
+    },
+    {
+      "a1": "15. First: 14 + 6 = 20. Then: 20 − 5 = 15.",
+      "a2": "17. 22 − 8 = 14; 14 + 7 = 21; 21 − 4 = 17.",
+      "chapter": "Strategies",
+      "id": 59,
+      "lessonNo": 1,
+      "profileKey": "grade2",
+      "q1": "14 + 6 − 5. Work left to right, one step at a time.",
+      "q2": "22 − 8 + 7 − 4. Work left to right, one step at a time.",
+      "sortOrder": 59,
+      "subject": "Math",
+      "subjectLevel": null,
+      "title": "Working Left to Right",
+      "videoUrl": "https://youtu.be/Az6HDNIZvOs"
+    },
+    {
+      "a1": "132. 49 + 51 = 100; then 100 + 32 = 132.",
+      "a2": "84. 17 + 23 = 40; then 40 + 44 = 84.",
+      "chapter": "Strategies",
+      "id": 60,
+      "lessonNo": 2,
+      "profileKey": "grade2",
+      "q1": "32 + 49 + 51. Hunt for a pair that makes a round number first.",
+      "q2": "17 + 44 + 23. Hunt for a pair that makes a round number first.",
+      "sortOrder": 60,
+      "subject": "Math",
+      "subjectLevel": null,
+      "title": "Add in Any Order",
+      "videoUrl": "https://youtu.be/KhHqWIz3fNM"
+    },
+    {
+      "a1": "72. Swap: 148 − 48 = 100; then 100 − 28 = 72.",
+      "a2": "195. 35 + 45 = 80; then 275 − 80 = 195.",
+      "chapter": "Strategies",
+      "id": 61,
+      "lessonNo": 3,
+      "profileKey": "grade2",
+      "q1": "148 − 28 − 48. Hunt for a swap that makes a friendly round number first.",
+      "q2": "275 − 35 − 45. Try the shortcut: add the two take-aways first.",
+      "sortOrder": 61,
+      "subject": "Math",
+      "subjectLevel": null,
+      "title": "Subtract in an Easier Order",
+      "videoUrl": "https://youtu.be/1-d3InzjOKk"
+    },
+    {
+      "a1": "185. Rearranged: 167 − 27 = 140; then 140 + 45 = 185.",
+      "a2": "238. Rearranged: 254 − 54 = 200; then 200 + 38 = 238.",
+      "chapter": "Strategies",
+      "id": 62,
+      "lessonNo": 4,
+      "profileKey": "grade2",
+      "q1": "167 + 45 − 27. Rearrange it so the take-away comes first — and keep each sign stuck to its number.",
+      "q2": "254 + 38 − 54. Hunt for a rearrangement that makes a round number first.",
+      "sortOrder": 62,
+      "subject": "Math",
+      "subjectLevel": null,
+      "title": "Rearranging Plus and Minus",
+      "videoUrl": "https://youtu.be/jeShsnhvXOA"
+    },
+    {
+      "a1": "90. The +45 and −45 cancel; 78 + 12 = 90.",
+      "a2": "340. The +128 and −128 cancel, leaving just 340.",
+      "chapter": "Strategies",
+      "id": 63,
+      "lessonNo": 5,
+      "profileKey": "grade2",
+      "q1": "78 + 45 − 45 + 12. Hunt for a matching pair that cancels, cross it out, then work what is left.",
+      "q2": "340 + 128 − 128. Look for the canceling pair before you do any hard adding.",
+      "sortOrder": 63,
+      "subject": "Math",
+      "subjectLevel": null,
+      "title": "Canceling",
+      "videoUrl": "https://youtu.be/Z4uU-R24PJU"
+    },
+    {
+      "a1": "55. +41 and −42 almost cancel, leaving −1; 56 − 1 = 55.",
+      "a2": "39. +99 and −98 almost cancel, leaving +1; 38 + 1 = 39.",
+      "chapter": "Strategies",
+      "id": 64,
+      "lessonNo": 6,
+      "profileKey": "grade2",
+      "q1": "56 + 41 − 42. Hunt for the almost-canceling pair, figure out the tiny leftover, then work just the leftover.",
+      "q2": "38 + 99 − 98. Look for the almost-canceling pair before you do any hard adding.",
+      "sortOrder": 64,
+      "subject": "Math",
+      "subjectLevel": null,
+      "title": "Almost Canceling",
+      "videoUrl": "https://youtu.be/j4TPECfAs6Y"
+    },
+    {
+      "a1": "90. Adds: +16. Take-aways: 6 + 4 = 10. 84 + 16 = 100; 100 − 10 = 90.",
+      "a2": "50. Adds: +28. Take-aways: 18 + 7 = 25. 47 + 28 = 75; 75 − 25 = 50.",
+      "chapter": "Strategies",
+      "id": 65,
+      "lessonNo": 7,
+      "profileKey": "grade2",
+      "q1": "84 − 6 + 16 − 4. Gather the adds, gather the take-aways, and do it all at once.",
+      "q2": "47 + 28 − 18 − 7. Try the all-at-once trick.",
+      "sortOrder": 65,
+      "subject": "Math",
+      "subjectLevel": null,
+      "title": "All At Once",
+      "videoUrl": "https://youtu.be/2OS4YKfsYUs"
+    },
+    {
+      "a1": "70. The chunk taken away (34 + 26) and the chunk added back (34 + 26) are exactly the same — they cancel, leaving 70.",
+      "a2": "0. 45 + 18 = 63 and 18 + 45 = 63 — the same chunk in a different order, so 63 − 63 = 0.",
+      "chapter": "Strategies",
+      "id": 66,
+      "lessonNo": 8,
+      "profileKey": "grade2",
+      "q1": "70 − (34 + 26) + (34 + 26). Look for matching chunks before you add anything.",
+      "q2": "(45 + 18) − (18 + 45). The chunks look a little different — can they still cancel?",
+      "sortOrder": 66,
+      "subject": "Math",
+      "subjectLevel": null,
+      "title": "Canceling Parentheses",
+      "videoUrl": "https://youtu.be/eY3co5dvYd0"
+    },
+    {
+      "a1": "2. 30 is 1 more than 29, and the second 30 is 1 more than the second 29; 1 + 1 = 2. (Check: 60 − 58 = 2.)",
+      "a2": "2. 86 is 1 more than 85, and 85 is 1 more than 84; 1 + 1 = 2. (Check: 171 − 169 = 2.)",
+      "chapter": "Strategies",
+      "id": 67,
+      "lessonNo": 9,
+      "profileKey": "grade2",
+      "q1": "(30 + 30) − (29 + 29). Don't add the big numbers — compare the parts one by one.",
+      "q2": "(86 + 85) − (85 + 84). Compare the parts carefully — which part of the first group matches which part of the second group?",
+      "sortOrder": 67,
+      "subject": "Math",
+      "subjectLevel": null,
+      "title": "Compare Before You Compute",
+      "videoUrl": "https://youtu.be/26QlfJc44A8"
+    },
+    {
+      "a1": "12, 34, and 58. 12 ends in 2, 34 ends in 4, 58 ends in 8 — all even endings.",
+      "a2": "21, 45, and 77. They end in 1, 5, and 7 — odd endings.",
+      "chapter": "Odds & Evens",
+      "id": 68,
+      "lessonNo": 1,
+      "profileKey": "grade2",
+      "q1": "Which of these are even: 12, 19, 34, 47, 58, 63?",
+      "q2": "Which of these are odd: 21, 36, 45, 60, 77, 92?",
+      "sortOrder": 68,
+      "subject": "Math",
+      "subjectLevel": null,
+      "title": "Even and Odd Numbers",
+      "videoUrl": "https://youtu.be/NQWAmCO5j68"
+    },
+    {
+      "a1": "Even, 32. 23 is odd and 9 is odd — odd + odd = even, because the two leftovers pair up.",
+      "a2": "Odd, 33. 23 is odd and 10 is even — odd + even = odd, because the one leftover stays alone.",
+      "chapter": "Odds & Evens",
+      "id": 69,
+      "lessonNo": 2,
+      "profileKey": "grade2",
+      "q1": "Is 23 + 9 even or odd, and what is the sum?",
+      "q2": "Is 23 + 10 even or odd, and what is the sum?",
+      "sortOrder": 69,
+      "subject": "Math",
+      "subjectLevel": null,
+      "title": "Adding Odds and Evens",
+      "videoUrl": "https://youtu.be/w2uvGVRJFkg"
+    },
+    {
+      "a1": "Even. 123 is odd + 234 even = odd; odd + 345 (odd) = even. (Check: the sum is 702.)",
+      "a2": "Odd. 172 is even + 283 odd = odd; odd + 394 (even) = odd. (Check: the sum is 849.)",
+      "chapter": "Odds & Evens",
+      "id": 70,
+      "lessonNo": 3,
+      "profileKey": "grade2",
+      "q1": "Is 123 + 234 + 345 even or odd? Work two at a time.",
+      "q2": "Is 172 + 283 + 394 even or odd? Work two at a time.",
+      "sortOrder": 70,
+      "subject": "Math",
+      "subjectLevel": null,
+      "title": "More Than Two Numbers",
+      "videoUrl": "https://youtu.be/5MWU1Djk4b4"
+    },
+    {
+      "a1": "Hundreds digit 6, worth 600. Tens digit 4, worth 40. Ones digit 5, worth 5. (600 + 40 + 5 = 645.)",
+      "a2": "84 and 286. In 48 the tens digit is 4; in 812 it is 1.",
+      "chapter": "Big Numbers",
+      "id": 71,
+      "lessonNo": 1,
+      "profileKey": "grade2",
+      "q1": "In 645, what are the hundreds, tens, and ones digits, and what is each one worth?",
+      "q2": "Which of these have a tens digit of 8: 48, 84, 286, 812?",
+      "sortOrder": 71,
+      "subject": "Math",
+      "subjectLevel": null,
+      "title": "Place Value Review",
+      "videoUrl": "https://youtu.be/aSGchgSUuVU"
+    },
+    {
+      "a1": "The ten-thousands place — worth 40,000.",
+      "a2": "100,000 — the all-9s roll-over makes a new hundred-thousands place.",
+      "chapter": "Big Numbers",
+      "id": 72,
+      "lessonNo": 2,
+      "profileKey": "grade2",
+      "q1": "In 45,000, what place is the 4 in, and what is it worth?",
+      "q2": "What number comes right after 99,999?",
+      "sortOrder": 72,
+      "subject": "Math",
+      "subjectLevel": null,
+      "title": "Larger Place Values",
+      "videoUrl": "https://youtu.be/lFoPeO7pifA"
+    },
+    {
+      "a1": "Seven million, two hundred four thousand.",
+      "a2": "Fifty-six million, eight.",
+      "chapter": "Big Numbers",
+      "id": 73,
+      "lessonNo": 3,
+      "profileKey": "grade2",
+      "q1": "Read 7,204,000 out loud.",
+      "q2": "Read 56,000,008 out loud.",
+      "sortOrder": 73,
+      "subject": "Math",
+      "subjectLevel": null,
+      "title": "Reading Big Numbers",
+      "videoUrl": "https://youtu.be/0MsmoSu7P7M"
+    },
+    {
+      "a1": "47,000. Think in thousands: 41 + 6 = 47 thousands — only the thousands digit changed.",
+      "a2": "280,000. Think in thousands: 250 + 30 = 280 thousands — only the ten-thousands digit changed.",
+      "chapter": "Big Numbers",
+      "id": 74,
+      "lessonNo": 4,
+      "profileKey": "grade2",
+      "q1": "41,000 + 6,000 = ?",
+      "q2": "250,000 + 30,000 = ?",
+      "sortOrder": 74,
+      "subject": "Math",
+      "subjectLevel": null,
+      "title": "Adding Big Numbers",
+      "videoUrl": "https://youtu.be/bWh1-Vcvx_w"
+    },
+    {
+      "a1": "67,000. Split at the comma: 42 + 25 = 67 thousands.",
+      "a2": "21,100. Thousands: 12 + 8 = 20 thousands; last groups 600 + 500 = 1,100, so 20,000 + 1,100 = 21,100.",
+      "chapter": "Big Numbers",
+      "id": 75,
+      "lessonNo": 5,
+      "profileKey": "grade2",
+      "q1": "42,000 + 25,000 = ?",
+      "q2": "12,600 + 8,500 = ?",
+      "sortOrder": 75,
+      "subject": "Math",
+      "subjectLevel": null,
+      "title": "Adding in Groups",
+      "videoUrl": "https://youtu.be/SnA1KnVk3-8"
+    },
+    {
+      "a1": "339,000,000 miles. 'In all' means add: 125 + 214 = 339 million.",
+      "a2": "140,000,000 miles. Opposite sides — add in millions: 86 + 54 = 140 million.",
+      "chapter": "Big Numbers",
+      "id": 76,
+      "lessonNo": 6,
+      "profileKey": "grade2",
+      "q1": "A rocket traveled 125,000,000 miles last year and 214,000,000 miles this year. How many miles did it travel in all?",
+      "q2": "One star is 86,000,000 miles from a planet, and another star on the opposite side is 54,000,000 miles from it. How far apart are the two stars?",
+      "sortOrder": 76,
+      "subject": "Math",
+      "subjectLevel": null,
+      "title": "Word Problems: Add in Millions",
+      "videoUrl": "https://youtu.be/oYKf7fIOksY"
+    },
+    {
+      "a1": "35,000. Half of the 10,000 gap is 5,000, and 30,000 + 5,000 = 35,000.",
+      "a2": "70,000. The halfway point is 65,000, and 67,300 is past it.",
+      "chapter": "Big Numbers",
+      "id": 77,
+      "lessonNo": 7,
+      "profileKey": "grade2",
+      "q1": "What number is halfway between 30,000 and 40,000?",
+      "q2": "Is 67,300 closer to 60,000 or to 70,000?",
+      "sortOrder": 77,
+      "subject": "Math",
+      "subjectLevel": null,
+      "title": "Close Enough: The Halfway Point Decides",
+      "videoUrl": "https://youtu.be/CXcZq48I030"
+    },
+    {
+      "a1": "13,000. 8,432 rounds to 8,000 and 5,219 rounds to 5,000; 8,000 + 5,000 = 13,000 (exact 13,651).",
+      "a2": "70,000. 47,650 rounds to 50,000 and 22,480 rounds to 20,000; 50,000 + 20,000 = 70,000 (exact 70,130).",
+      "chapter": "Big Numbers",
+      "id": 78,
+      "lessonNo": 8,
+      "profileKey": "grade2",
+      "q1": "Estimate 8,432 + 5,219 by rounding each number to the nearest thousand, then add.",
+      "q2": "Estimate 47,650 + 22,480 by rounding each number to the nearest ten thousand, then add.",
+      "sortOrder": 78,
+      "subject": "Math",
+      "subjectLevel": null,
+      "title": "Estimation: Round, Then Add",
+      "videoUrl": "https://youtu.be/Tu_Lzv8YqjU"
+    },
+    {
+      "a1": "84. Ones: 6 + 8 = 14; tens: 40 + 30 = 70; total 70 + 14 = 84.",
+      "a2": "132. Ones: 3 + 9 = 12; tens: 70 + 50 = 120; total 120 + 12 = 132.",
+      "chapter": "Algorithms",
+      "id": 79,
+      "lessonNo": 1,
+      "profileKey": "grade2",
+      "q1": "Stack and add: 46 + 38 = ?",
+      "q2": "Stack and add: 73 + 59 = ?",
+      "sortOrder": 79,
+      "subject": "Math",
+      "subjectLevel": null,
+      "title": "Stacking Addition",
+      "videoUrl": "https://youtu.be/mtUC0cOEGOY"
+    },
+    {
+      "a1": "385. Ones: break a ten, 12 − 7 = 5; tens: break a hundred, 13 − 5 = 8; hundreds: 5 − 2 = 3.",
+      "a2": "428. Break across the zero: ones 14 − 6 = 8; tens 9 − 7 = 2; hundreds 7 − 3 = 4.",
+      "chapter": "Algorithms",
+      "id": 80,
+      "lessonNo": 2,
+      "profileKey": "grade2",
+      "q1": "Stack and subtract: 642 − 257 = ?",
+      "q2": "Stack and subtract: 804 − 376 = ?",
+      "sortOrder": 80,
+      "subject": "Math",
+      "subjectLevel": null,
+      "title": "Stacking Subtraction",
+      "videoUrl": "https://youtu.be/uIV3uOQcZcE"
+    },
+    {
+      "a1": "385 + 258 = 643, so yes — the subtraction is correct.",
+      "a2": "455 + 467 = 922, not 912, so no — the correct answer is 445 (445 + 467 = 912).",
+      "chapter": "Algorithms",
+      "id": 81,
+      "lessonNo": 3,
+      "profileKey": "grade2",
+      "q1": "Use addition to check: is 643 − 258 = 385 right? Add 385 + 258.",
+      "q2": "Use addition to check: is 912 − 467 = 455 right? Add 455 + 467.",
+      "sortOrder": 81,
+      "subject": "Math",
+      "subjectLevel": null,
+      "title": "Checking Subtraction with Addition",
+      "videoUrl": "https://youtu.be/TgZWwgYl7Pc"
+    },
+    {
+      "a1": "785 — the sum must be between 700 and 900, which crosses out 385, 685 and 985; 6 + 9 = 15, so the answer ends in 5.",
+      "a2": "265 — the answer is between 223 and 323, which crosses out 165, 365 and 465; 13 − 8 = 5, so the answer ends in 5.",
+      "chapter": "Problem Solving",
+      "id": 82,
+      "lessonNo": 1,
+      "profileKey": "grade2",
+      "q1": "Which choice is 456 + 329: 385, 685, 785 or 985? Use the size and ones-digit checks.",
+      "q2": "Which choice is 723 − 458: 165, 265, 365 or 465? Use the size and ones-digit checks.",
+      "sortOrder": 82,
+      "subject": "Math",
+      "subjectLevel": null,
+      "title": "Eliminating Choices",
+      "videoUrl": "https://youtu.be/rJDXUIQANd8"
     }
   ],
   "tests": [
@@ -1904,6 +2279,141 @@
       ],
       "subject": "Math",
       "testKey": "grade2::Math::Measurement"
+    },
+    {
+      "chapter": "Strategies",
+      "profileKey": "grade2",
+      "questions": [
+        {
+          "q": "Work left to right: 13 − 4 + 19 − 7 = ?",
+          "a": "21"
+        },
+        {
+          "q": "Work left to right: 14 + 6 − 5 = ?",
+          "a": "15"
+        },
+        {
+          "q": "Work left to right: 22 − 8 + 7 − 4 = ?",
+          "a": "17"
+        },
+        {
+          "q": "Work left to right: 9 + 8 − 3 = ?",
+          "a": "14"
+        },
+        {
+          "q": "Work left to right: 15 − 6 + 4 = ?",
+          "a": "13"
+        }
+      ],
+      "subject": "Math"
+    },
+    {
+      "chapter": "Odds & Evens",
+      "profileKey": "grade2",
+      "questions": [
+        {
+          "q": "Which of these is even: 13, 24, 37?",
+          "a": "24 — it ends in 4."
+        },
+        {
+          "q": "Is 59 even or odd?",
+          "a": "Odd — it ends in 9."
+        },
+        {
+          "q": "Which of these are odd: 40, 51, 68, 75?",
+          "a": "51 and 75 — they end in 1 and 5."
+        },
+        {
+          "q": "Count by 2s from 0: 0, 2, 4, 6, ___, 10. What number is missing?",
+          "a": "8."
+        },
+        {
+          "q": "Maya pairs up 9 counters into twos. How many are left over?",
+          "a": "1 left over — that's why 9 is odd."
+        }
+      ],
+      "subject": "Math"
+    },
+    {
+      "chapter": "Big Numbers",
+      "profileKey": "grade2",
+      "questions": [
+        {
+          "q": "In 372, what is the tens digit?",
+          "a": "7."
+        },
+        {
+          "q": "In 905, what is the hundreds digit worth?",
+          "a": "900 — the 9 is in the hundreds place."
+        },
+        {
+          "q": "Which number has a ones digit of 6: 264, 426, or 642?",
+          "a": "264."
+        },
+        {
+          "q": "In 58, the 5 is in the tens place. What is it worth?",
+          "a": "50."
+        },
+        {
+          "q": "Write the number: 3 hundreds + 2 tens + 9 ones.",
+          "a": "329."
+        }
+      ],
+      "subject": "Math"
+    },
+    {
+      "chapter": "Algorithms",
+      "profileKey": "grade2",
+      "questions": [
+        {
+          "q": "When you stack numbers to add, what should line up?",
+          "a": "The place values — ones over ones and tens over tens."
+        },
+        {
+          "q": "Stack and add: 57 + 28 = ?",
+          "a": "85. Ones: 7 + 8 = 15; tens: 50 + 20 = 70; total 70 + 15 = 85."
+        },
+        {
+          "q": "Stack and add: 64 + 49 = ?",
+          "a": "113. Ones: 4 + 9 = 13; tens: 60 + 40 = 100; total 100 + 13 = 113."
+        },
+        {
+          "q": "In 92 + 37, what is the ones column sum?",
+          "a": "9. 2 + 7 = 9."
+        },
+        {
+          "q": "Stack and add: 138 + 245 = ?",
+          "a": "383. Ones: 8 + 5 = 13; tens: 30 + 40 = 70; hundreds: 100 + 200 = 300; total 300 + 70 + 13 = 383."
+        }
+      ],
+      "subject": "Math"
+    },
+    {
+      "chapter": "Problem Solving",
+      "profileKey": "grade2",
+      "questions": [
+        {
+          "q": "2,345 + 5,678: the answer must be between 7,000 and 9,000. Why?",
+          "a": "2,345 is between 2,000 and 3,000 and 5,678 is between 5,000 and 6,000, so the sum is between 7,000 and 9,000."
+        },
+        {
+          "q": "2,345 + 5,678 ends in which digit?",
+          "a": "3 — the ones digits 5 + 8 = 13, which ends in 3."
+        },
+        {
+          "q": "2,345 + 5,678 = ?",
+          "a": "8,023."
+        },
+        {
+          "q": "456 + 329: which choices are too small? 385, 685, 785, 985",
+          "a": "385 and 685 — 456 + 329 is more than 400 + 300 = 700."
+        },
+        {
+          "q": "Which choice for 456 + 329 ends in the right digit? 785, 786, 795, 885",
+          "a": "785 — the ones digits 6 + 9 = 15, so the answer ends in 5, and 456 + 329 = 785."
+        }
+      ],
+      "subject": "Math"
     }
   ]
 }

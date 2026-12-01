@@ -2,7 +2,7 @@
 
 A free, open-source homeschool lesson tracker built around the public
 [Abby's Home School](https://www.youtube.com/channel/UCf6cXodTIE8tRinXnPd7J6g)
-YouTube lessons. It organizes **57 lessons and 37 chapter tests** into a guided
+YouTube lessons. It organizes **82 lessons and 42 chapter tests** into a guided
 path — Grade → Subject → Chapter → Lesson — so kids always know what to learn
 next, and parents can see real progress at a glance.
 
@@ -67,8 +67,8 @@ New lessons are published as a newer `catalog.json`. To update:
 That's it. Progress can never be wiped by an update, because progress is
 stored in `localStorage` **keyed by lesson id and test key** — new lessons
 simply appear as new, unfinished steps in the walk. (Catalog version in this
-release: **1.0.0**, generated from the Abby's Home School channel catalog,
-Nov 30, 2026.)
+release: **1.1.0**, generated from the Abby's Home School channel catalog,
+Dec 1, 2026.)
 
 ## Privacy
 

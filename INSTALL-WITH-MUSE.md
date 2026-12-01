@@ -23,7 +23,7 @@ repository, replace the link with your own repo link first.
 Build me a personal "Kids Learning Tracker" app (a Space) in my Muse account, using the lesson catalog from this open-source repository:
 https://github.com/abilasha11/kids-learning-tracker
 
-Use the repo's catalog.json as the seed data (57 lessons, 37 chapter tests, two learner profiles: Grade 2 and Grade 5 — lessons with profileKey "shared" belong to both profiles). Build it with:
+Use the repo's catalog.json as the seed data (82 lessons, 42 chapter tests, two learner profiles: Grade 2 and Grade 5 — lessons with profileKey "shared" belong to both profiles). Build it with:
 
 - Separate saved progress per child profile.
 - Lessons organized Grade → Subject → Chapter → Lesson.
