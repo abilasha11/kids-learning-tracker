@@ -1,6 +1,6 @@
 {
- "catalogVersion": "1.1.1",
- "generatedFrom": "Abby's Home School channel catalog, Dec 1, 2026",
+ "catalogVersion": "1.2.0",
+ "generatedFrom": "Abby's Home School channel catalog, Dec 9, 2026",
  "profiles": [
   {
    "slug": "grade2",
@@ -313,6 +313,21 @@
    "videoUrl": "https://youtu.be/7H2KNrDJc28"
   },
   {
+   "a1": "Slippery Jack. Tiny tubes instead of gills — that is Slippery Jack's special clue.",
+   "a2": "The Saffron Milk Cap. It starts out orange, and a bruise, or just getting old, turns it a dull green.",
+   "chapter": "Mushrooms",
+   "id": 83,
+   "lessonNo": 2,
+   "profileKey": "grade2",
+   "q1": "Which mushroom has tiny spore tubes under its cap instead of gills?",
+   "q2": "Which mushroom is orange, but turns dull green when it is bruised or old?",
+   "sortOrder": 20,
+   "subject": "Science",
+   "subjectLevel": null,
+   "title": "Marvelous Mushrooms",
+   "videoUrl": "https://youtu.be/6lcwjvn0oEc"
+  },
+  {
    "a1": "The frequency went up, so the pitch rose — more waves pass each second. The volume did not have to change.",
    "a2": "False. Sound is a mechanical wave and needs matter (a medium like air, water, or a solid) to travel — in empty space there is nothing to vibrate.",
    "chapter": "Sound",
@@ -326,6 +341,21 @@
    "subjectLevel": null,
    "title": "How Are Sounds Made?",
    "videoUrl": "https://youtu.be/InLdxELz_fg"
+  },
+  {
+   "a1": "Worm castings! As earthworms digest rotting matter, they leave behind little piles of castings, and those castings are packed with nutrients that help plants grow.",
+   "a2": "The clitellum. Remember the earthworm's parts: mouth at the front, a body of segments, the thick clitellum band, and the anus at the tail end.",
+   "chapter": "Rotting Log",
+   "id": 84,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "What do earthworms leave behind that makes the soil rich and healthy for plants?",
+   "q2": "What is the thick band around the middle of an earthworm's body called?",
+   "sortOrder": 21,
+   "subject": "Science",
+   "subjectLevel": null,
+   "title": "A Log Full of Life",
+   "videoUrl": "https://youtu.be/KqJxjmb2n_I"
   },
   {
    "a1": "To the west is the Sea of Japan, and to the east is the Pacific Ocean.",
@@ -343,6 +373,21 @@
    "videoUrl": "https://youtu.be/XuUc2jjZMLk"
   },
   {
+   "a1": "A blade plus a stalk! The blade is the flat, leafy top part, and the stalk — also called the stipe — holds it up. Blade plus stalk equals a frond.",
+   "a2": "The curled-up young frond is a fiddlehead — it uncurls as it grows. And fronds grow from a rhizome, the stem that grows sideways under the ground.",
+   "chapter": "Ferns",
+   "id": 85,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "What two parts make up a frond?",
+   "q2": "What is a curled-up young frond called, and what is the underground stem that fronds grow from?",
+   "sortOrder": 22,
+   "subject": "Science",
+   "subjectLevel": null,
+   "title": "Parts of a Fern",
+   "videoUrl": "https://youtu.be/7f7OUhWafd4"
+  },
+  {
    "a1": "In order: crust, mantle, core. The thinnest one is the crust.",
    "a2": "At least part of the core must be liquid. If the core were all solid, the waves could pass through — but they cannot, so part of it must be liquid.",
    "chapter": "Earth's Layers",
@@ -356,6 +401,21 @@
    "subjectLevel": null,
    "title": "What Is Inside the Earth?",
    "videoUrl": "https://youtu.be/sf-5qVrIrWw"
+  },
+  {
+   "a1": "A lichen is a fungus plus an alga! The fungus gives shelter and holds water. The alga makes food from sunlight. Fungus shelters and holds water, alga makes food.",
+   "a2": "Lichens are pollution indicators. They often will not grow where the air is dirty and crowded with traffic. So finding lots of lichens is a sign that the air in that forest is cleaner.",
+   "chapter": "Lichens",
+   "id": 86,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "What two partners make a lichen, and what does each partner do?",
+   "q2": "Sam finds lots of lichens on rocks in a quiet forest. What does that tell him about the air there?",
+   "sortOrder": 23,
+   "subject": "Science",
+   "subjectLevel": null,
+   "title": "Two Partners Living as One",
+   "videoUrl": "https://youtu.be/R4jKUbMYzbQ"
   },
   {
    "a1": "It formed deep underground millions of years ago from the remains of tiny organisms, and a well can go down as far as 20,000 feet (6,100 meters), so the pressure can push the gas up to the surface.",
@@ -373,6 +433,21 @@
    "videoUrl": "https://youtu.be/0cu8dJtaS-I"
   },
   {
+   "a1": "Rhizoids! Rhizoids anchor the moss and hold it in place on rocks, soil, and trees — mosses have no true roots.",
+   "a2": "It makes tiny spores! The spores grow inside little capsules, and each capsule sits on top of a thin stalk. When the spores spread out and land somewhere damp, they can grow into new moss plants.",
+   "chapter": "Mosses",
+   "id": 87,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "Mosses have no true roots. What tiny threads hold a moss in place instead?",
+   "q2": "How does a moss make new moss plants if it has no flowers and no seeds?",
+   "sortOrder": 24,
+   "subject": "Science",
+   "subjectLevel": null,
+   "title": "Mysterious Mosses",
+   "videoUrl": "https://youtu.be/H6t7ihNH_L0"
+  },
+  {
    "a1": "Fuel burns in the boiler and heats water into steam. The steam spins the turbine. The turbine drives the generator, and the generator makes electric current. Then transformers raise the voltage for the journey over power lines, and lower it again for homes.",
    "a2": "Nuclear stations (splitting tiny atoms to make heat), wind stations (moving air), solar stations (sunlight), hydro stations (moving water), and geothermal stations (heat from deep inside the Earth).",
    "chapter": "Electricity",
@@ -386,6 +461,21 @@
    "subjectLevel": null,
    "title": "How Electricity Is Made",
    "videoUrl": "https://youtu.be/DULgGor0JA0"
+  },
+  {
+   "a1": "A vase shape! Narrow at the bottom, wide and open at the top — vase!",
+   "a2": "The leafy top is the crown. And the small, thin branches are twigs. Crown and twigs!",
+   "chapter": "Trees",
+   "id": 88,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "Leo sees a tree that is narrow at the bottom and flares out wide at the top, like a flower vase. What shape is it?",
+   "q2": "What is the leafy top of a tree called, and what are the small, thin branches at the ends of the limbs called?",
+   "sortOrder": 25,
+   "subject": "Science",
+   "subjectLevel": null,
+   "title": "Tree Shapes and Anatomy",
+   "videoUrl": "https://youtu.be/oWqL7j_dGJE"
   },
   {
    "a1": "From a river or reservoir; from a deep well underground, more than 300 feet (90 meters) deep; and from an infiltration well that collects groundwater from lakes and rivers, cleaned as it seeps through sand and gravel.",
@@ -403,6 +493,21 @@
    "videoUrl": "https://youtu.be/yWOE4HdJ7bI"
   },
   {
+   "a1": "About 9 years old! One ring is about one year of growth, so 9 rings means about 9 years.",
+   "a2": "The tree is about 14 years old. The very wide ring grew in a wet, rainy year when the tree grew a lot. The very thin ring grew in a dry year when the tree grew only a little.",
+   "chapter": "Trees",
+   "id": 89,
+   "lessonNo": 2,
+   "profileKey": "grade2",
+   "q1": "Maya counts the rings in a small trunk slice. She counts 9 rings from the center to the bark. About how old is the tree?",
+   "q2": "Sam counts 14 rings in a trunk slice. One ring is very wide and one ring is very thin. About how old is the tree, and what do the wide and thin rings tell us?",
+   "sortOrder": 26,
+   "subject": "Science",
+   "subjectLevel": null,
+   "title": "Anatomy of a Trunk and Tree Rings",
+   "videoUrl": "https://youtu.be/-ZDRtrh06RQ"
+  },
+  {
    "a1": "Sewage is wastewater with food remains, human waste, and chemical substances. It comes from houses, factories, and streets — rainwater too. Underground pipes (the sewage system) carry it to a purification plant.",
    "a2": "First, grills hold back the biggest bits, and that debris goes to a landfill. Next, the grit chamber settles out sand and gravel. Then settling tanks remove suspensions and residues. In the bioreactor, bacteria eat carbon, nitrogen, and phosphorus. Finally, the clean water flows into the river, and the dried residues can become fertilizer.",
    "chapter": "Sewage",
@@ -416,6 +521,21 @@
    "subjectLevel": null,
    "title": "Where Does Dirty Water Go?",
    "videoUrl": "https://youtu.be/ukgOPodnVYk"
+  },
+  {
+   "a1": "Palmately lobed — lobes spreading out like fingers, like the palm of your hand. And sharp saw-like teeth means a serrate margin — just like a Sweet Gum leaf!",
+   "a2": "Arcuate venation! Veins that curve toward the tip are called arcuate — that curving pattern is the clue for the Roughleaf Dogwood leaf.",
+   "chapter": "Leaves",
+   "id": 90,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "A leaf is shaped like a star, with lobes spreading out like fingers, and its edge has sharp saw-like teeth. What is its shape, and what is its margin?",
+   "q2": "A leaf's veins start near the bottom and curve gently up toward the tip. What is this vein pattern called?",
+   "sortOrder": 27,
+   "subject": "Science",
+   "subjectLevel": null,
+   "title": "Leaf Identification",
+   "videoUrl": "https://youtu.be/crezqyq4E5M"
   },
   {
    "a1": "It is a concave lens. A concave lens is thinner in the center and bends light rays away from one another, spreading them out. A convex lens is thicker in the center and bends rays together to focus them.",
@@ -433,6 +553,21 @@
    "videoUrl": "https://youtu.be/ZgQ2k6wUJl4"
   },
   {
+   "a1": "The anther holds the pollen! And the thin stalk under it is the filament. Anther plus filament together make the stamen.",
+   "a2": "The sticky top is the stigma — it receives the pollen. And the tiny part inside the ovary is the ovule — it becomes the seed when it is fertilized by pollen.",
+   "chapter": "Flowers",
+   "id": 91,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "Which part holds the pollen, and which thin stalk holds it up?",
+   "q2": "What is the sticky top of the pistil called, and what tiny part inside the ovary becomes a seed?",
+   "sortOrder": 28,
+   "subject": "Science",
+   "subjectLevel": null,
+   "title": "Anatomy of a Flower",
+   "videoUrl": "https://youtu.be/-AbHuBEYJUI"
+  },
+  {
    "a1": "The tub has more thermal energy. Same temperature means the same average particle speed in both, but thermal energy is the total energy of all the particles, and the tub holds far more water, so it has far more moving particles — more particles at the same average speed means more total thermal energy.",
    "a2": "Thermal energy moves from the water to the ice, because heat always flows from warm to cool. As the ice gains thermal energy, its particles move faster and faster until the ice melts into liquid water, while the water in the glass cools down a little.",
    "chapter": "Thermal Energy",
@@ -446,6 +581,21 @@
    "subjectLevel": null,
    "title": "What Is Thermal Energy?",
    "videoUrl": "https://youtu.be/nNQ_TkPi2EM"
+  },
+  {
+   "a1": "The antennae detect smell — they have thousands of tiny sensors for smelling. And the three simple eyes are called ocelli (one is an ocellus).",
+   "a2": "The wings attach to the thorax, the middle segment. In flight, the forewing and hindwing hook together, so they work as one big wing. And a bee has six legs — three pairs of legs.",
+   "chapter": "Bees",
+   "id": 92,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "What do a bee's antennae detect, and what are the three simple eyes that help a bee see in low light called?",
+   "q2": "Where do a bee's wings attach, what do the forewing and hindwing do in flight, and how many legs does a bee have?",
+   "sortOrder": 29,
+   "subject": "Science",
+   "subjectLevel": null,
+   "title": "Bees and the Anatomy of a Bee",
+   "videoUrl": "https://youtu.be/MyXgdhQchew"
   },
   {
    "a1": "The Golgi apparatus — ribosomes make the proteins, but the Golgi apparatus packages them and ships them out, like a shipping center.",
@@ -463,6 +613,21 @@
    "videoUrl": "https://youtu.be/Px800SIoEZk"
   },
   {
+   "a1": "Duckweed is a producer! It is a tiny green plant that floats on the pond, and like other plants it makes its own food using energy from the sun.",
+   "a2": "A great egret is a consumer! It is an animal — a tall white bird that hunts in shallow water. It cannot make its own food, so it eats smaller animals.",
+   "chapter": "Pond",
+   "id": 93,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "Is duckweed a producer or a consumer? How does it get its food?",
+   "q2": "Is a great egret a producer, a consumer, or a decomposer? How does it get its food?",
+   "sortOrder": 30,
+   "subject": "Science",
+   "subjectLevel": null,
+   "title": "Ecosystem of a Pond",
+   "videoUrl": "https://youtu.be/fK0Q6cwrdLw"
+  },
+  {
    "a1": "The amoeba stretches its body around a bit of food and traps it inside a bag called a vacuole, where the food is digested. The paramecium does not wrap around its food — tiny hairs (cilia) around an opening called an oral groove sweep pieces of food inside.",
    "a2": "Binary fission. In binary fission one cell copies its information, grows longer, and splits in two. In budding nothing splits — a small bud grows on the parent and later breaks off.",
    "chapter": "Single-Celled Organisms",
@@ -476,6 +641,21 @@
    "subjectLevel": null,
    "title": "How One Cell Lives, Eats, and Moves",
    "videoUrl": "https://youtu.be/mizC0q6QZps"
+  },
+  {
+   "a1": "Evaporation! The sun warmed the puddle, and the water changed into invisible vapor that floated up into the air. The water did not disappear — it rose into the sky.",
+   "a2": "The three forms are liquid water, solid ice and snow, and water vapor, the invisible gas. And the stage that brings fresh water falling back to the land is precipitation — the rain and snow!",
+   "chapter": "Water Cycle",
+   "id": 94,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "On a sunny morning, Leo's puddle gets smaller and smaller, and by lunch it is gone! What happened to the water, and what is that stage of the water cycle called?",
+   "q2": "Name water's three natural forms. Then say: which stage brings fresh water falling back to the land?",
+   "sortOrder": 31,
+   "subject": "Science",
+   "subjectLevel": null,
+   "title": "How Water Travels Around and Around",
+   "videoUrl": "https://youtu.be/Obn4ct246ck"
   },
   {
    "a1": "Cell, tissue, organ, organ system, organism.",
@@ -493,6 +673,21 @@
    "videoUrl": "https://youtu.be/mokZId7UOrY"
   },
   {
+   "a1": "Fair weather! Those small, puffy clouds are cumulus clouds, and puffy cumulus clouds mean a fair, pleasant day — no storm is coming.",
+   "a2": "Fog and drizzle! Low, flat, gray clouds are stratus clouds, and stratus clouds can bring fog and drizzle — the soft, tiny rain that makes everything misty and damp.",
+   "chapter": "Weather",
+   "id": 95,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "Sam sees small, puffy white cumulus clouds in a blue sky. What weather should he predict?",
+   "q2": "Leo sees low, flat gray stratus clouds covering the sky like a blanket. What weather should he predict?",
+   "sortOrder": 32,
+   "subject": "Science",
+   "subjectLevel": null,
+   "title": "Predicting Weather",
+   "videoUrl": "https://youtu.be/3RX6BHDAPYs"
+  },
+  {
    "a1": "It needs sunlight (light energy), water (taken in by the roots), and carbon dioxide (a gas taken in from the air). It produces sugar — its food, which stores chemical energy — and oxygen, which it releases into the air.",
    "a2": "(1) Chlorophyll, the green substance inside chloroplasts, absorbs most colors of light but reflects green light, so green is the color we see. (2) With fewer trees, less carbon dioxide would be taken in and less oxygen made, so carbon dioxide in the air would build up.",
    "chapter": "Photosynthesis",
@@ -506,6 +701,21 @@
    "subjectLevel": null,
    "title": "How Do Plants Make Food?",
    "videoUrl": "https://youtu.be/4Cnxg_Sfd8A"
+  },
+  {
+   "a1": "The troposphere! It is the lowest layer, right above the ground, and almost all our weather — rain, snow, and clouds — happens there.",
+   "a2": "The exosphere! It is the top layer of all, where tiny bits of air can escape into space and satellites orbit the Earth.",
+   "chapter": "Atmosphere",
+   "id": 96,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "Sam watches dark clouds and rain outside his window. Which layer of the atmosphere is that weather happening in?",
+   "q2": "Leo sees a satellite circling Earth at the very top of the atmosphere. Which layer is the satellite in?",
+   "sortOrder": 33,
+   "subject": "Science",
+   "subjectLevel": null,
+   "title": "Up in the Atmosphere",
+   "videoUrl": "https://youtu.be/wqe9Dr6daPY"
   },
   {
    "a1": "Mosses are nonvascular — they have no transport tubes, so water and food pass slowly from cell to cell and every part must stay close to the damp outside. Trees are vascular — xylem and phloem move materials over long distances, so a tree can grow tall and still feed every leaf and root.",
@@ -523,6 +733,21 @@
    "videoUrl": "https://youtu.be/Cw74mcl9zrk"
   },
   {
+   "a1": "Shrubs! First, in Year 1, dandelions and ragweeds. Then, in Year 2, perennials that come back every year. Then, in Years 3 to 5, woody, bushy shrubs.",
+   "a2": "A mature forest, with tall pine trees and hardwood trees! Seedlings and saplings come in Years 6 to 15, young trees in Years 16 to 50, and then a mature pine and hardwood forest in Years 51 to 150.",
+   "chapter": "Succession",
+   "id": 97,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "What grows in Years 3 to 5 — after the weeds and perennials?",
+   "q2": "What is the field in Years 51 to 150, the very last step?",
+   "sortOrder": 34,
+   "subject": "Science",
+   "subjectLevel": null,
+   "title": "Field Succession",
+   "videoUrl": "https://youtu.be/l6wF9n5iU3s"
+  },
+  {
    "a1": "Plant A is the gymnosperm — its seeds are 'naked,' held in cones with no fruit. Plant B is the angiosperm — it flowers, and its seeds are protected inside a fruit.",
    "a2": "1. Pollen lands on the sticky stigma (pollination). 2. A pollen tube grows down through the style. 3. The pollen joins an egg in the ovary (fertilization). 4. The fertilized egg becomes a seed. 5. The ovary grows into a fruit with seeds inside.",
    "chapter": "Plant Reproduction",
@@ -536,6 +761,21 @@
    "subjectLevel": null,
    "title": "How Do Plants Reproduce?",
    "videoUrl": "https://youtu.be/YJoIcaCgi30"
+  },
+  {
+   "a1": "No — a seashell is NOT a mineral. It is found in nature and it is solid, but a sea animal made it, so it is not inorganic. It fails rule three!",
+   "a2": "Evaporation! The water dried up into the air, and the salt was left behind to grow into crystals.",
+   "chapter": "Minerals",
+   "id": 98,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "Maya finds a seashell on the beach. Is a seashell a mineral? Use the three rules!",
+   "q2": "Sam leaves a dish of salty water in the sun. Later, sparkly salt crystals cover the dish. Which way did these minerals form?",
+   "sortOrder": 35,
+   "subject": "Science",
+   "subjectLevel": null,
+   "title": "What a Mineral Is and How Minerals Form",
+   "videoUrl": "https://youtu.be/iGiaKl56vq8"
   },
   {
    "a1": "The tundra. The temperature clue (an average of about −34°C) plus the living-things clue (no trees, ground frozen deep down) match the tundra.",
@@ -553,6 +793,21 @@
    "videoUrl": "https://youtu.be/JQM-ILsliVA"
   },
   {
+   "a1": "The tiny bits are called sediment. When sediment gets pressed and cemented together, it becomes sedimentary rock (like conglomerate).",
+   "a2": "It melts into magma. When magma cools and hardens, it becomes igneous rock (like granite, basalt, or obsidian).",
+   "chapter": "Rocks",
+   "id": 99,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "Leo watches wind and rain break a granite cliff into tiny bits. What are the tiny bits called? And if the bits get pressed and cemented together, what kind of rock do they become?",
+   "q2": "Deep underground, Sam's gneiss gets so hot that it melts. What does it melt into? And when that melted rock cools and hardens, what kind of rock is it?",
+   "sortOrder": 36,
+   "subject": "Science",
+   "subjectLevel": null,
+   "title": "The Rock Cycle",
+   "videoUrl": "https://youtu.be/XVPwabaDtpI"
+  },
+  {
    "a1": "Grass → grasshopper → frog → snake. The grass is the producer, making its own food from sunlight. The grasshopper is the first-level consumer (a herbivore — it eats plants). The frog is the second-level consumer. The snake is the third-level consumer (a carnivore — it eats animals).",
    "a2": "The owls would lose a main food source. They would have to hunt more of their other prey (like snakes) or find food elsewhere; if they could not find enough to eat, the number of owls would drop. Snakes would lose a main food too, and grass and seeds might grow more with no mice eating them.",
    "chapter": "Food Webs",
@@ -566,6 +821,21 @@
    "subjectLevel": null,
    "title": "What Is a Food Web?",
    "videoUrl": "https://youtu.be/_yg6A9_Evco"
+  },
+  {
+   "a1": "A delta. A river slows down where it meets the sea and drops the silt, sand, and small rocks it was carrying, and the dropped bits pile up into a low, triangular landform.",
+   "a2": "An alluvial fan. When a stream rushes out of a canyon and spreads out onto a flat plain, it slows down and drops its sediment in a wide shape like a fan.",
+   "chapter": "Landforms",
+   "id": 100,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "A river slows down where it meets the sea and drops its silt, sand, and small rocks. The pile is low and shaped like a triangle. What landform is it?",
+   "q2": "A stream rushes out of a canyon and spreads out onto a flat plain. It drops its sediment in a wide shape like a fan. What landform is it?",
+   "sortOrder": 37,
+   "subject": "Science",
+   "subjectLevel": null,
+   "title": "Canyons, Waterfalls, Deltas",
+   "videoUrl": "https://youtu.be/kIqqGV5jpkY"
   },
   {
    "a1": "Sentence A tells the habitat — the pond is where the frog lives (its address). Sentence B tells the niche — catching flies is the frog's job.",
@@ -583,6 +853,21 @@
    "videoUrl": "https://youtu.be/MEF8oHpmeus"
   },
   {
+   "a1": "A col. The dip is the lowest point on the ridge between two peaks, and it is also called a gap, a notch, or a saddle.",
+   "a2": "A butte. It is the smallest of the three flat-topped landforms, and long ago it was part of a bigger mesa, but wind and water wore its edges away.",
+   "chapter": "Landforms",
+   "id": 101,
+   "lessonNo": 2,
+   "profileKey": "grade2",
+   "q1": "Leo is hiking along a mountain ridge. Between two high peaks, the ridge dips down to its lowest point, like the seat of a saddle. What landform is the dip?",
+   "q2": "Sam sees a small, flat-topped raised land. It is the smallest of the three table-like landforms. Long ago it was part of a bigger mesa, but wind and water wore its edges away. What landform is it?",
+   "sortOrder": 38,
+   "subject": "Science",
+   "subjectLevel": null,
+   "title": "Islands and Mountain Landforms",
+   "videoUrl": "https://youtu.be/4tWJCkNb2Ik"
+  },
+  {
    "a1": "A = hydrosphere (hydro means water). B = geosphere (the solid Earth and its landforms). C = biosphere (bio means life — all living things).",
    "a2": "About 97% of Earth's water is salty ocean water we cannot drink. Of the 3% that is fresh, about 77% is locked away as ice and about 22% is groundwater, leaving only about 1% of fresh water as surface water in lakes and rivers — a tiny, precious share we must not waste or pollute.",
    "chapter": "Earth's Systems",
@@ -596,6 +881,21 @@
    "subjectLevel": null,
    "title": "What Are the Layers That Make Up Earth?",
    "videoUrl": "https://youtu.be/J_r1XsCBwj4"
+  },
+  {
+   "a1": "The flash was lightning — a giant spark that balances the charges in the cloud, positive charges at the top and negative charges at the bottom. And the boom was thunder — thunder is the sound that lightning makes.",
+   "a2": "A tornado — a violently spinning column of air from a storm cloud down to the ground. Sam should go inside to stay safe right away.",
+   "chapter": "Storms",
+   "id": 102,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "Leo sees a bright flash in a storm cloud, then hears a loud BOOM. What was the flash, and what was the boom?",
+   "q2": "Sam sees a spinning column of air stretching from a giant storm cloud down to the ground. What is it, and what should Sam do?",
+   "sortOrder": 39,
+   "subject": "Science",
+   "subjectLevel": null,
+   "title": "Thunderstorms, Lightning, Tornadoes",
+   "videoUrl": "https://youtu.be/Xv_o7JzCH8Y"
   },
   {
    "a1": "Clue A is a plateau (high, flat, raised). Clue B is a canyon (deep, narrow, steep sides).",
@@ -613,6 +913,21 @@
    "videoUrl": "https://youtu.be/cHBFriuHVp4"
   },
   {
+   "a1": "The brush-footed family tastes food with its feet. The whites and sulphurs family has white or yellow wings with black or orange marks.",
+   "a2": "The proboscis is for drinking, like a straw. The middle part of a butterfly's body is called the thorax.",
+   "chapter": "Butterflies",
+   "id": 103,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "Which family tastes food with its feet, and which family has white or yellow wings with black or orange marks?",
+   "q2": "What is the proboscis for, and what is the middle part of a butterfly's body called?",
+   "sortOrder": 40,
+   "subject": "Science",
+   "subjectLevel": null,
+   "title": "Butterfly Families and Anatomy",
+   "videoUrl": "https://youtu.be/wnK0hwP6vBs"
+  },
+  {
    "a1": "Story A is erosion — the glacier carries rock and soil away to a new place. Story B is weathering (mechanical) — the rock is worn down in place and the pieces stay put.",
    "a2": "Clue A: worn down — weak acid in water slowly dissolved the limestone (chemical weathering). Clue B: built up — the waves dropped sand in a new place, building a beach (deposition).",
    "chapter": "Weathering and Erosion",
@@ -628,6 +943,21 @@
    "videoUrl": "https://youtu.be/Jrsvi3L7t3k"
   },
   {
+   "a1": "Egg, then larva (caterpillar), then pupa (chrysalis), then adult butterfly.",
+   "a2": "Each growing stage between sheds is called an instar. After the caterpillar (larva) comes the pupa, the chrysalis.",
+   "chapter": "Butterflies",
+   "id": 104,
+   "lessonNo": 2,
+   "profileKey": "grade2",
+   "q1": "Leo mixed up his picture cards! They show: adult butterfly, egg, pupa (chrysalis), larva (caterpillar). Put them in the right order, starting with the egg.",
+   "q2": "Maya's caterpillar just shed its skin. What is each growing stage between sheds called? And which stage comes AFTER the caterpillar?",
+   "sortOrder": 41,
+   "subject": "Science",
+   "subjectLevel": null,
+   "title": "Metamorphosis",
+   "videoUrl": "https://youtu.be/fXTCHy1dmSM"
+  },
+  {
    "a1": "Statement 1 is false — the outer core is the only layer that is all liquid. Statement 2 is true — the epicenter is the point on the surface right above where the earthquake starts, and shaking is strongest there.",
    "a2": "Clue A is magma — melted rock below the surface. Clue B is lava — once melted rock reaches the surface, it is called lava.",
    "chapter": "Earth's Structure",
@@ -641,6 +971,21 @@
    "subjectLevel": null,
    "title": "From the Crust to the Core",
    "videoUrl": "https://youtu.be/Z3pIMN6YDPk"
+  },
+  {
+   "a1": "The middle body part is the thorax, where the six legs attach. The thin waist between the thorax and the abdomen is called the petiole.",
+   "a2": "The queen lays the eggs, and the soldiers guard the nest.",
+   "chapter": "Ants",
+   "id": 105,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "Which body part is in the middle, where the ant's six legs attach? And what is the thin waist between the thorax and the abdomen called?",
+   "q2": "In an ant colony, who lays the eggs, and who guards the nest?",
+   "sortOrder": 42,
+   "subject": "Science",
+   "subjectLevel": null,
+   "title": "Anatomy of an Ant and Ant Colonies",
+   "videoUrl": "https://www.youtube.com/watch?v=YcpAJyfxgd0"
   },
   {
    "a1": "Motion A is rotate — spinning on its own axis, and rotation gives us day and night. Motion B is revolve — traveling once around the sun, and that trip takes one year.",
@@ -1241,6 +1586,21 @@
    "subjectLevel": null,
    "title": "Eliminating Choices",
    "videoUrl": "https://youtu.be/rJDXUIQANd8"
+  },
+  {
+   "a1": "It is a Sycamore.",
+   "a2": "It is a Flowering Dogwood.",
+   "chapter": "Trees",
+   "id": 106,
+   "lessonNo": 3,
+   "profileKey": "grade2",
+   "q1": "Maya finds a tree whose bark looks patchy, light and dark like camouflage, and it flakes off in patches. Which tree is it?",
+   "q2": "Sam finds a tree whose bark is broken into blocky squares, like the skin on an alligator's back. Which tree is it?",
+   "sortOrder": 83,
+   "subject": "Science",
+   "subjectLevel": null,
+   "title": "G2 Science | Trees #3 – Beautiful Bark",
+   "videoUrl": "https://www.youtube.com/watch?v=IoSPc4jaoik"
   }
  ],
  "tests": [
@@ -2285,135 +2645,672 @@
    "profileKey": "grade2",
    "questions": [
     {
-     "q": "Work left to right: 13 − 4 + 19 − 7 = ?",
-     "a": "21"
+     "a": "21",
+     "q": "Work left to right: 13 − 4 + 19 − 7 = ?"
     },
     {
-     "q": "Work left to right: 14 + 6 − 5 = ?",
-     "a": "15"
+     "a": "15",
+     "q": "Work left to right: 14 + 6 − 5 = ?"
     },
     {
-     "q": "Work left to right: 22 − 8 + 7 − 4 = ?",
-     "a": "17"
+     "a": "17",
+     "q": "Work left to right: 22 − 8 + 7 − 4 = ?"
     },
     {
-     "q": "Work left to right: 9 + 8 − 3 = ?",
-     "a": "14"
+     "a": "14",
+     "q": "Work left to right: 9 + 8 − 3 = ?"
     },
     {
-     "q": "Work left to right: 15 − 6 + 4 = ?",
-     "a": "13"
+     "a": "13",
+     "q": "Work left to right: 15 − 6 + 4 = ?"
     }
    ],
-   "subject": "Math"
+   "subject": "Math",
+   "testKey": "grade2::Math::Strategies"
   },
   {
    "chapter": "Odds & Evens",
    "profileKey": "grade2",
    "questions": [
     {
-     "q": "Which of these is even: 13, 24, 37?",
-     "a": "24 — it ends in 4."
+     "a": "24 — it ends in 4.",
+     "q": "Which of these is even: 13, 24, 37?"
     },
     {
-     "q": "Is 59 even or odd?",
-     "a": "Odd — it ends in 9."
+     "a": "Odd — it ends in 9.",
+     "q": "Is 59 even or odd?"
     },
     {
-     "q": "Which of these are odd: 40, 51, 68, 75?",
-     "a": "51 and 75 — they end in 1 and 5."
+     "a": "51 and 75 — they end in 1 and 5.",
+     "q": "Which of these are odd: 40, 51, 68, 75?"
     },
     {
-     "q": "Count by 2s from 0: 0, 2, 4, 6, ___, 10. What number is missing?",
-     "a": "8."
+     "a": "8.",
+     "q": "Count by 2s from 0: 0, 2, 4, 6, ___, 10. What number is missing?"
     },
     {
-     "q": "Maya pairs up 9 counters into twos. How many are left over?",
-     "a": "1 left over — that's why 9 is odd."
+     "a": "1 left over — that's why 9 is odd.",
+     "q": "Maya pairs up 9 counters into twos. How many are left over?"
     }
    ],
-   "subject": "Math"
+   "subject": "Math",
+   "testKey": "grade2::Math::Odds & Evens"
   },
   {
    "chapter": "Big Numbers",
    "profileKey": "grade2",
    "questions": [
     {
-     "q": "In 372, what is the tens digit?",
-     "a": "7."
+     "a": "7.",
+     "q": "In 372, what is the tens digit?"
     },
     {
-     "q": "In 905, what is the hundreds digit worth?",
-     "a": "900 — the 9 is in the hundreds place."
+     "a": "900 — the 9 is in the hundreds place.",
+     "q": "In 905, what is the hundreds digit worth?"
     },
     {
-     "q": "Which number has a ones digit of 6: 264, 426, or 642?",
-     "a": "264."
+     "a": "264.",
+     "q": "Which number has a ones digit of 6: 264, 426, or 642?"
     },
     {
-     "q": "In 58, the 5 is in the tens place. What is it worth?",
-     "a": "50."
+     "a": "50.",
+     "q": "In 58, the 5 is in the tens place. What is it worth?"
     },
     {
-     "q": "Write the number: 3 hundreds + 2 tens + 9 ones.",
-     "a": "329."
+     "a": "329.",
+     "q": "Write the number: 3 hundreds + 2 tens + 9 ones."
     }
    ],
-   "subject": "Math"
+   "subject": "Math",
+   "testKey": "grade2::Math::Big Numbers"
   },
   {
    "chapter": "Algorithms",
    "profileKey": "grade2",
    "questions": [
     {
-     "q": "When you stack numbers to add, what should line up?",
-     "a": "The place values — ones over ones and tens over tens."
+     "a": "The place values — ones over ones and tens over tens.",
+     "q": "When you stack numbers to add, what should line up?"
     },
     {
-     "q": "Stack and add: 57 + 28 = ?",
-     "a": "85. Ones: 7 + 8 = 15; tens: 50 + 20 = 70; total 70 + 15 = 85."
+     "a": "85. Ones: 7 + 8 = 15; tens: 50 + 20 = 70; total 70 + 15 = 85.",
+     "q": "Stack and add: 57 + 28 = ?"
     },
     {
-     "q": "Stack and add: 64 + 49 = ?",
-     "a": "113. Ones: 4 + 9 = 13; tens: 60 + 40 = 100; total 100 + 13 = 113."
+     "a": "113. Ones: 4 + 9 = 13; tens: 60 + 40 = 100; total 100 + 13 = 113.",
+     "q": "Stack and add: 64 + 49 = ?"
     },
     {
-     "q": "In 92 + 37, what is the ones column sum?",
-     "a": "9. 2 + 7 = 9."
+     "a": "9. 2 + 7 = 9.",
+     "q": "In 92 + 37, what is the ones column sum?"
     },
     {
-     "q": "Stack and add: 138 + 245 = ?",
-     "a": "383. Ones: 8 + 5 = 13; tens: 30 + 40 = 70; hundreds: 100 + 200 = 300; total 300 + 70 + 13 = 383."
+     "a": "383. Ones: 8 + 5 = 13; tens: 30 + 40 = 70; hundreds: 100 + 200 = 300; total 300 + 70 + 13 = 383.",
+     "q": "Stack and add: 138 + 245 = ?"
     }
    ],
-   "subject": "Math"
+   "subject": "Math",
+   "testKey": "grade2::Math::Algorithms"
   },
   {
    "chapter": "Problem Solving",
    "profileKey": "grade2",
    "questions": [
     {
-     "q": "2,345 + 5,678: the answer must be between 7,000 and 9,000. Why?",
-     "a": "2,345 is between 2,000 and 3,000 and 5,678 is between 5,000 and 6,000, so the sum is between 7,000 and 9,000."
+     "a": "2,345 is between 2,000 and 3,000 and 5,678 is between 5,000 and 6,000, so the sum is between 7,000 and 9,000.",
+     "q": "2,345 + 5,678: the answer must be between 7,000 and 9,000. Why?"
     },
     {
-     "q": "2,345 + 5,678 ends in which digit?",
-     "a": "3 — the ones digits 5 + 8 = 13, which ends in 3."
+     "a": "3 — the ones digits 5 + 8 = 13, which ends in 3.",
+     "q": "2,345 + 5,678 ends in which digit?"
     },
     {
-     "q": "2,345 + 5,678 = ?",
-     "a": "8,023."
+     "a": "8,023.",
+     "q": "2,345 + 5,678 = ?"
     },
     {
-     "q": "456 + 329: which choices are too small? 385, 685, 785, 985",
-     "a": "385 and 685 — 456 + 329 is more than 400 + 300 = 700."
+     "a": "385 and 685 — 456 + 329 is more than 400 + 300 = 700.",
+     "q": "456 + 329: which choices are too small? 385, 685, 785, 985"
     },
     {
-     "q": "Which choice for 456 + 329 ends in the right digit? 785, 786, 795, 885",
-     "a": "785 — the ones digits 6 + 9 = 15, so the answer ends in 5, and 456 + 329 = 785."
+     "a": "785 — the ones digits 6 + 9 = 15, so the answer ends in 5, and 456 + 329 = 785.",
+     "q": "Which choice for 456 + 329 ends in the right digit? 785, 786, 795, 885"
     }
    ],
-   "subject": "Math"
+   "subject": "Math",
+   "testKey": "grade2::Math::Problem Solving"
+  },
+  {
+   "chapter": "Rotting Log",
+   "profileKey": "grade2",
+   "questions": [
+    {
+     "a": "Insect larvae. They tuck themselves inside the log and shelter there through the winter.",
+     "q": "What tiny creatures shelter inside a rotting log to stay safe through the winter?"
+    },
+    {
+     "a": "The soft debris — the squishy, broken-down bits of the log.",
+     "q": "What do snails and slugs like to eat on a rotting log?"
+    },
+    {
+     "a": "Fungi grow on the log and help break the wood down, slowly turning it into soft, crumbly bits.",
+     "q": "How do fungi help a rotting log?"
+    },
+    {
+     "a": "The part at the front end is the mouth, and the thick band is the clitellum.",
+     "q": "What is the part at the front end of an earthworm called, and what is the thick band around its middle?"
+    },
+    {
+     "a": "The log is moist and full of nutrients, so mosses, ferns, and even new trees can start growing on it — like babies growing in a nursery.",
+     "q": "Why is a rotting log like a nursery for plants?"
+    }
+   ],
+   "subject": "Science",
+   "testKey": "grade2::Science::Rotting Log"
+  },
+  {
+   "chapter": "Ferns",
+   "profileKey": "grade2",
+   "questions": [
+    {
+     "a": "A blade plus a stalk. The blade is the flat, leafy top part, and the stalk — also called the stipe — holds it up.",
+     "q": "What two parts make up a frond?"
+    },
+    {
+     "a": "Pinnae — the leaflets arranged along the axis, the frond's central stem.",
+     "q": "What are the leaflets that grow along the frond's axis called?"
+    },
+    {
+     "a": "Pinnules — the tiny pieces that make up each pinna.",
+     "q": "Each pinna is made of many tiny pieces. What are those tiny pieces called?"
+    },
+    {
+     "a": "A curled-up young frond. It uncurls as it grows.",
+     "q": "What is a fiddlehead?"
+    },
+    {
+     "a": "Fronds grow from a rhizome — the stem that grows sideways under the ground — and roots grow below the rhizome.",
+     "q": "Where do fronds grow from, and what grows below it?"
+    }
+   ],
+   "subject": "Science",
+   "testKey": "grade2::Science::Ferns"
+  },
+  {
+   "chapter": "Lichens",
+   "profileKey": "grade2",
+   "questions": [
+    {
+     "a": "A lichen is a fungus plus an alga (or cyanobacteria) living together as one.",
+     "q": "What is a lichen?"
+    },
+    {
+     "a": "The fungus gives shelter and holds water.",
+     "q": "What does the fungus partner do in a lichen?"
+    },
+    {
+     "a": "The alga makes food from sunlight.",
+     "q": "What does the alga partner do in a lichen?"
+    },
+    {
+     "a": "Crusty, leafy, and shrubby.",
+     "q": "What are the three shapes lichens can grow in?"
+    },
+    {
+     "a": "Lichens are pollution indicators — they often will not grow where the air is dirty, so finding lots of them is a sign of cleaner air.",
+     "q": "Sam finds lots of lichens growing in a quiet forest. What does that tell him about the air there?"
+    }
+   ],
+   "subject": "Science",
+   "testKey": "grade2::Science::Lichens"
+  },
+  {
+   "chapter": "Mosses",
+   "profileKey": "grade2",
+   "questions": [
+    {
+     "a": "Rhizoids! Rhizoids anchor the moss and hold it in place on rocks, soil, and trees — mosses have no true roots.",
+     "q": "Mosses have no true roots. What tiny threads hold a moss in place instead?"
+    },
+    {
+     "a": "A moss soaks up water like a sponge, right through its tiny leaves.",
+     "q": "Mosses have no stems to carry water. How does a moss soak up water instead?"
+    },
+    {
+     "a": "Sphagnum moss can soak up twenty times its dry weight in water.",
+     "q": "How much water can sphagnum moss soak up?"
+    },
+    {
+     "a": "It makes tiny spores! The spores grow inside little capsules, and each capsule sits on top of a thin stalk. When the spores spread out and land somewhere damp, they can grow into new moss plants.",
+     "q": "How does a moss make new moss plants if it has no flowers and no seeds?"
+    },
+    {
+     "a": "Mosses grow in dense cushions in damp, shady places — often on the north-facing side of trees.",
+     "q": "Where do mosses like to grow, and how do they grow together?"
+    }
+   ],
+   "subject": "Science",
+   "testKey": "grade2::Science::Mosses"
+  },
+  {
+   "chapter": "Trees",
+   "profileKey": "grade2",
+   "questions": [
+    {
+     "a": "Trees grow in nine shapes: pyramidal, conical, columnar, broad, vase, weeping, rounded, open and irregular.",
+     "q": "How many shapes can trees grow in? Name them."
+    },
+    {
+     "a": "A columnar tree grows tall, skinny and straight up, like a pillar.",
+     "q": "What does a columnar tree look like?"
+    },
+    {
+     "a": "The leafy top of a tree is the crown.",
+     "q": "What is the leafy top of a tree called?"
+    },
+    {
+     "a": "The thick middle stem is the trunk. The big branches are limbs, and the small, thin branches are twigs.",
+     "q": "What is the thick middle stem of a tree called? What are the big branches called, and the small, thin branches?"
+    },
+    {
+     "a": "The taproot is the one big root that grows straight down, deep into the ground.",
+     "q": "What is a taproot?"
+    }
+   ],
+   "subject": "Science",
+   "testKey": "grade2::Science::Trees"
+  },
+  {
+   "chapter": "Leaves",
+   "profileKey": "grade2",
+   "questions": [
+    {
+     "a": "Shape, margin and venation — check the leaf's shape, the edge (its margin), and its vein pattern (venation).",
+     "q": "What are the three checks for naming a leaf?"
+    },
+    {
+     "a": "An ovate leaf is egg-shaped, wider below the middle. A cordate leaf is heart-shaped.",
+     "q": "What does an ovate leaf look like? What about a cordate leaf?"
+    },
+    {
+     "a": "Entire means the edge is smooth. Serrate means the edge has sharp, saw-like teeth. Crenate means the edge has small rounded teeth.",
+     "q": "What do the margin words entire, serrate and crenate mean?"
+    },
+    {
+     "a": "Arcuate venation is when the veins curve gently toward the tip of the leaf.",
+     "q": "What is arcuate venation?"
+    },
+    {
+     "a": "The blade, the midrib, the veins, the apex, the node and the stipule.",
+     "q": "What are the parts of a leaf?"
+    }
+   ],
+   "subject": "Science",
+   "testKey": "grade2::Science::Leaves"
+  },
+  {
+   "chapter": "Flowers",
+   "profileKey": "grade2",
+   "questions": [
+    {
+     "a": "The petal is the colorful part that attracts bees. The green part under the petals is the sepal.",
+     "q": "Which part of a flower is colorful and attracts the bees? And what is the green part under the petals called?"
+    },
+    {
+     "a": "The stamen makes pollen. The anther holds the pollen, and the thin stalk under it is the filament.",
+     "q": "What does the stamen make? Which part of the stamen holds the pollen, and what is its thin stalk called?"
+    },
+    {
+     "a": "The pistil stands in the center of the flower.",
+     "q": "Where does the pistil stand in a flower?"
+    },
+    {
+     "a": "The sticky top is the stigma — it receives the pollen. Below it is the style, a tube, and at the bottom is the ovary.",
+     "q": "What is the sticky top of the pistil called, and what does it do? What is the tube below it, and what sits at the bottom?"
+    },
+    {
+     "a": "The tiny part is the ovule. When pollen fertilizes it, the ovule becomes a seed.",
+     "q": "What is the tiny part inside the ovary called, and what does it become when pollen fertilizes it?"
+    }
+   ],
+   "subject": "Science",
+   "testKey": "grade2::Science::Flowers"
+  },
+  {
+   "chapter": "Bees",
+   "profileKey": "grade2",
+   "questions": [
+    {
+     "a": "Bees sip nectar. They sip it from flowers like dandelion, yellow sweet clover, white Dutch clover and goldenrod.",
+     "q": "What sweet drink do bees sip from flowers? Name some of the flowers bees sip from."
+    },
+    {
+     "a": "Honey bees came from Europe with the settlers. North America has about 4,000 kinds of native bees.",
+     "q": "Where did honey bees come from, and about how many kinds of native bees live in North America?"
+    },
+    {
+     "a": "The antennae detect smell. The three simple eyes are called ocelli.",
+     "q": "What do a bee's antennae detect? What are the three simple eyes that help a bee see in low light called?"
+    },
+    {
+     "a": "The wings attach to the thorax. In flight, the forewing and hindwing hook together, so they work as one big wing.",
+     "q": "Where do a bee's wings attach? What do the forewing and hindwing do in flight?"
+    },
+    {
+     "a": "The abdomen holds the organs, the wax glands and the stinger. Only worker bees and queens have a stinger.",
+     "q": "What does the abdomen hold? Which bees have a stinger?"
+    }
+   ],
+   "subject": "Science",
+   "testKey": "grade2::Science::Bees"
+  },
+  {
+   "chapter": "Pond",
+   "profileKey": "grade2",
+   "questions": [
+    {
+     "a": "Producers, consumers and decomposers — every living thing in the pond ecosystem has one of these three jobs.",
+     "q": "What are the three jobs that living things have in a pond ecosystem?"
+    },
+    {
+     "a": "Producers are plants. They make their own food using energy from the sun.",
+     "q": "What are producers, and how do they get their food?"
+    },
+    {
+     "a": "Consumers are animals. They cannot make their own food, so they eat plants or smaller animals.",
+     "q": "What are consumers, and how do they get their food?"
+    },
+    {
+     "a": "Decomposers are living things like bacteria and fungi. They live in the mucky pond bottom and break down dead plants and animals.",
+     "q": "What are decomposers, and where do they live in a pond?"
+    },
+    {
+     "a": "Ask how it gets its food — that tells you whether it is a producer, a consumer or a decomposer.",
+     "q": "How can you tell what job a living thing has in the pond?"
+    }
+   ],
+   "subject": "Science",
+   "testKey": "grade2::Science::Pond"
+  },
+  {
+   "chapter": "Water Cycle",
+   "profileKey": "grade2",
+   "questions": [
+    {
+     "a": "Evaporation, condensation, precipitation and surface runoff — the water cycle's four stages, in order.",
+     "q": "What are the four stages of the water cycle, in order?"
+    },
+    {
+     "a": "During evaporation, water takes energy from the sun and changes into invisible vapor that rises into the air. Taking in that energy cools the surface.",
+     "q": "What happens during evaporation? Where does its energy come from, and what does it do to the surface?"
+    },
+    {
+     "a": "During condensation, water vapor gathers into clouds. Condensation releases energy, and that released energy warms the air.",
+     "q": "What happens during condensation? Does it take in energy or release it, and what does it do to the air?"
+    },
+    {
+     "a": "Liquid water, solid ice and snow, and water vapor, the invisible gas. Water is the only substance on Earth found naturally in all three forms — as a liquid, a solid and a vapor.",
+     "q": "What are water's three natural forms, and what is special about water on Earth?"
+    },
+    {
+     "a": "The water cycle purifies water, and it replenishes the land with fresh water — precipitation brings fresh water falling back to the land.",
+     "q": "What two good things does the water cycle do for the land?"
+    }
+   ],
+   "subject": "Science",
+   "testKey": "grade2::Science::Water Cycle"
+  },
+  {
+   "chapter": "Weather",
+   "profileKey": "grade2",
+   "questions": [
+    {
+     "a": "Fair weather! Small, puffy cumulus clouds mean a fair, pleasant day — no storm is coming.",
+     "q": "Sam sees small, puffy white cumulus clouds in a blue sky. What weather should he predict?"
+    },
+    {
+     "a": "Those are cumulonimbus clouds! They can tower about 5 miles high, and they mean a thunderstorm is coming.",
+     "q": "You see tall, dark, towering clouds growing very high into the sky. What are these clouds called, and what weather is coming?"
+    },
+    {
+     "a": "Fog and drizzle! Stratus clouds are low, flat and gray, and they can bring fog and drizzle — the soft, tiny rain that makes everything misty and damp.",
+     "q": "Leo sees low, flat gray stratus clouds covering the sky like a blanket. What weather should he predict?"
+    },
+    {
+     "a": "A fair day! Heavy morning dew is a sign that fair weather is on the way.",
+     "q": "When you wake up in the morning, the grass is covered in heavy dew. What kind of day should you expect?"
+    },
+    {
+     "a": "A storm may be coming! Birds flying low is a sign that stormy weather could be on its way.",
+     "q": "The birds are flying very low today. What might that tell you about the weather?"
+    }
+   ],
+   "subject": "Science",
+   "testKey": "grade2::Science::Weather"
+  },
+  {
+   "chapter": "Atmosphere",
+   "profileKey": "grade2",
+   "questions": [
+    {
+     "a": "Troposphere, stratosphere, mesosphere, thermosphere, exosphere — the five layers of the atmosphere, from the ground up.",
+     "q": "Name the five layers of the atmosphere, in order from the ground up."
+    },
+    {
+     "a": "The troposphere is about 4 to 12 miles thick, and almost all our weather — rain, snow and clouds — happens there.",
+     "q": "How thick is the troposphere, and what happens there?"
+    },
+    {
+     "a": "The stratosphere reaches up to about 31 miles high. It holds about 19% of the atmosphere's gases, and it is very dry up there.",
+     "q": "How high does the stratosphere reach, how much of the atmosphere's gases does it hold, and what is it like up there?"
+    },
+    {
+     "a": "The thermosphere soaks up the sun's UV and X-ray energy, and it gets very hot.",
+     "q": "What does the thermosphere soak up from the sun, and what happens to it?"
+    },
+    {
+     "a": "In the exosphere, tiny bits of air can escape into space, and satellites orbit the Earth there.",
+     "q": "What happens to bits of air in the exosphere, and what else is found there?"
+    }
+   ],
+   "subject": "Science",
+   "testKey": "grade2::Science::Atmosphere"
+  },
+  {
+   "chapter": "Succession",
+   "profileKey": "grade2",
+   "questions": [
+    {
+     "a": "Succession is when an empty field, left alone, grows wild again, step by step, until it becomes a forest.",
+     "q": "What is succession?"
+    },
+    {
+     "a": "Dandelions and ragweeds move in first, in Year 1.",
+     "q": "Which plants move into an empty field first, in Year 1?"
+    },
+    {
+     "a": "Weeds, perennials, shrubs, seedlings and saplings, young trees, then a mature forest.",
+     "q": "Put the steps of field succession in order."
+    },
+    {
+     "a": "Because animals follow food and cover — as the plants change, different animals find the food and shelter they need.",
+     "q": "Why do the animals in the field change as the plants change?"
+    },
+    {
+     "a": "Birds and squirrels help plant trees by dropping seeds as they eat and travel — seeds like black cherry, oak, mulberry and staghorn sumac.",
+     "q": "How do birds and squirrels help plant trees in the field?"
+    }
+   ],
+   "subject": "Science",
+   "testKey": "grade2::Science::Succession"
+  },
+  {
+   "chapter": "Minerals",
+   "profileKey": "grade2",
+   "questions": [
+    {
+     "a": "A mineral must be found in nature, it must be a solid, and it must be inorganic — not made by a living thing.",
+     "q": "What three rules must something pass to be a mineral?"
+    },
+    {
+     "a": "More than 4,000 minerals have been identified.",
+     "q": "How many minerals have scientists identified?"
+    },
+    {
+     "a": "Liquid water is NOT a mineral, because it is not a solid. But ice that forms naturally IS a mineral — it is found in nature, it is solid, and it is inorganic.",
+     "q": "Is liquid water a mineral? What about ice that forms naturally?"
+    },
+    {
+     "a": "Minerals form by crystallization in three ways: by evaporation, by cooling, and by changes in pressure and temperature.",
+     "q": "Minerals form by crystallization. What are the three ways they form?"
+    },
+    {
+     "a": "Halite forms when salty water evaporates — the water dries up into the air and leaves salt crystals behind.",
+     "q": "How does halite (rock salt) form?"
+    }
+   ],
+   "subject": "Science",
+   "testKey": "grade2::Science::Minerals"
+  },
+  {
+   "chapter": "Rocks",
+   "profileKey": "grade2",
+   "questions": [
+    {
+     "a": "Granite, basalt, and obsidian are all igneous rocks — they form when melted rock cools and hardens.",
+     "q": "What are three examples of igneous rock?"
+    },
+    {
+     "a": "Sediment — weathering and erosion break rock into sediment.",
+     "q": "Wind and rain break a rock into tiny bits. What are the tiny bits called?"
+    },
+    {
+     "a": "Sedimentary rock, like conglomerate.",
+     "q": "Sediment gets pressed and cemented together. What kind of rock does it become?"
+    },
+    {
+     "a": "Heat and pressure deep underground — for example, they can change rock into gneiss.",
+     "q": "What turns a rock into a metamorphic rock?"
+    },
+    {
+     "a": "It melts back into magma, and the rock cycle can start all over again.",
+     "q": "What happens when any rock gets hot enough to melt?"
+    }
+   ],
+   "subject": "Science",
+   "testKey": "grade2::Science::Rocks"
+  },
+  {
+   "chapter": "Landforms",
+   "profileKey": "grade2",
+   "questions": [
+    {
+     "a": "A delta — a low, triangular pile of sediment where a river meets the sea and drops its load.",
+     "q": "A river slows down where it meets the sea and drops its silt, sand, and small rocks. The pile is low and shaped like a triangle. What landform is it?"
+    },
+    {
+     "a": "An alluvial fan — a fan-shaped pile of sediment where a stream spreads onto a plain.",
+     "q": "A stream rushes out of a canyon and spreads out onto a flat plain. It drops its sediment in a wide shape like a fan. What landform is it?"
+    },
+    {
+     "a": "A canyon is a deep river valley with steep sides, carved by a river. The Grand Canyon is 277 miles long, 18 miles wide, and over a mile deep.",
+     "q": "What is a canyon, and how big is the Grand Canyon?"
+    },
+    {
+     "a": "A cataract is a large, powerful waterfall. Yosemite Falls is the highest waterfall in North America, and Niagara Falls has the highest flow rate in the world.",
+     "q": "What is a cataract? Name one famous cataract from the lesson."
+    },
+    {
+     "a": "Biggest to smallest: plateau, mesa, butte. All three are raised land with flat tops — a plateau is the widest, a mesa is in the middle, and a butte is the smallest.",
+     "q": "Put plateau, mesa, and butte in order from biggest to smallest."
+    }
+   ],
+   "subject": "Science",
+   "testKey": "grade2::Science::Landforms"
+  },
+  {
+   "chapter": "Storms",
+   "profileKey": "grade2",
+   "questions": [
+    {
+     "a": "The flash was lightning — a giant spark that balances the charges in the cloud. The boom was thunder — the sound that lightning makes.",
+     "q": "Leo sees a bright flash in a storm cloud, then hears a loud BOOM. What was the flash, and what was the boom?"
+    },
+    {
+     "a": "A tornado. Sam should go inside to stay safe right away.",
+     "q": "Sam sees a spinning column of air stretching from a giant storm cloud down to the ground. What is it, and what should Sam do?"
+    },
+    {
+     "a": "Cold air and warm air collide. The warm air rises, the air pressure drops, and cold air rushes in, bringing wind, rain, and hail.",
+     "q": "How does a thunderstorm start?"
+    },
+    {
+     "a": "Positive charges gather at the top of the cloud and negative charges gather at the bottom. When the charges grow strong enough, a giant spark jumps — that is lightning.",
+     "q": "Inside a storm cloud, where do the positive charges gather, and where do the negative charges gather?"
+    },
+    {
+     "a": "EF5 is the strongest. Tornado Alley, in the middle of the United States, has the most tornadoes in the world.",
+     "q": "Tornadoes are rated on a scale from EF0 to EF5. Which is the strongest, and where in the United States are there the most tornadoes?"
+    }
+   ],
+   "subject": "Science",
+   "testKey": "grade2::Science::Storms"
+  },
+  {
+   "chapter": "Butterflies",
+   "profileKey": "grade2",
+   "questions": [
+    {
+     "a": "The brush-footed family tastes food with its feet. The whites and sulphurs family has white or yellow wings with black or orange marks.",
+     "q": "Which family tastes food with its feet, and which family has white or yellow wings with black or orange marks?"
+    },
+    {
+     "a": "The proboscis is for drinking, like a straw. The middle part of a butterfly's body is called the thorax.",
+     "q": "What is the proboscis for, and what is the middle part of a butterfly's body called?"
+    },
+    {
+     "a": "Egg, then larva (caterpillar), then pupa (chrysalis), then adult butterfly.",
+     "q": "Leo mixed up his picture cards! They show: adult butterfly, egg, pupa (chrysalis), larva (caterpillar). Put them in the right order, starting with the egg."
+    },
+    {
+     "a": "Each growing stage between sheds is called an instar. After the caterpillar (larva) comes the pupa, the chrysalis.",
+     "q": "Maya's caterpillar just shed its skin. What is each growing stage between sheds called? And which stage comes AFTER the caterpillar?"
+    },
+    {
+     "a": "It must sit still and let its wings dry and get strong. That can take up to three hours.",
+     "q": "A butterfly comes out of its chrysalis with soft, wet wings. What must it do before it can fly, and how long can that take?"
+    }
+   ],
+   "subject": "Science",
+   "testKey": "grade2::Science::Butterflies"
+  },
+  {
+   "chapter": "Ants",
+   "profileKey": "grade2",
+   "questions": [
+    {
+     "a": "The middle body part is the thorax, where the six legs attach. The thin waist between the thorax and the abdomen is called the petiole.",
+     "q": "Which body part is in the middle, where the ant's six legs attach? And what is the thin waist between the thorax and the abdomen called?"
+    },
+    {
+     "a": "The queen lays the eggs, and the soldiers guard the nest.",
+     "q": "In an ant colony, who lays the eggs, and who guards the nest?"
+    },
+    {
+     "a": "She counts six legs, and they attach to the thorax.",
+     "q": "Maya counts the legs on an ant. How many legs does she count, and which body part do they attach to?"
+    },
+    {
+     "a": "The feelers are called antennae. The ant uses them to smell, which helps it find food and recognize its nest mates.",
+     "q": "Sam sees an ant touching another ant with the feelers on its head. What are the feelers called, and what does the ant use them for?"
+    },
+    {
+     "a": "The workers gather food and take care of the young.",
+     "q": "Leo wants to know who does the everyday work in an ant colony. Who gathers food and takes care of the young?"
+    }
+   ],
+   "subject": "Science",
+   "testKey": "grade2::Science::Ants"
   }
  ]
 }
