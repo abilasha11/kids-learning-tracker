@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.16",
+ "catalogVersion": "1.2.17",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -1841,6 +1841,21 @@
    "subjectLevel": "Grade 3",
    "title": "Perimeter #6 – Finding a Missing Side from the Perimeter",
    "videoUrl": "https://www.youtube.com/watch?v=7EvYYux1YPk"
+  },
+  {
+   "a1": "3 columns of 5: 5 + 5 + 5 = 15 square units (3 × 5 = 15).",
+   "a2": "4 columns of 6: 6 + 6 + 6 + 6 = 24 square units (4 × 6 = 24).",
+   "chapter": "Area",
+   "id": 123,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "A rectangular card is 3 units across and 5 units down. Split it into unit squares and count them — what is the area?",
+   "q2": "A rectangular tray is 4 units across and 6 units down. How many unit squares cover it? What is its area?",
+   "sortOrder": 100,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Area #1 – Counting Squares to Find Area",
+   "videoUrl": "https://www.youtube.com/watch?v=VPdrfjSCUi0"
   }
  ],
  "tests": [
