@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.11",
+ "catalogVersion": "1.2.12",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -1766,6 +1766,21 @@
    "subjectLevel": "Grade 3",
    "title": "Perimeter #1 – Adding All the Sides",
    "videoUrl": "https://www.youtube.com/watch?v=d5k2smFy2pk"
+  },
+  {
+   "a1": "Every side is 3 inches; perimeter = 6 × 3 = 18 inches.",
+   "a2": "All eight sides are 5 feet; perimeter = 8 × 5 = 40 feet.",
+   "chapter": "Perimeter",
+   "id": 118,
+   "lessonNo": 2,
+   "profileKey": "grade2",
+   "q1": "Sam's tile is a regular hexagon with one side 3 inches. How long is every other side, and what is the perimeter?",
+   "q2": "Leo's sign is a regular octagon with one side 5 feet. What is its perimeter?",
+   "sortOrder": 95,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Perimeter #2 – Regular Polygons Have Equal Sides",
+   "videoUrl": "https://www.youtube.com/watch?v=KTkpnSeT_gc"
   }
  ],
  "tests": [
