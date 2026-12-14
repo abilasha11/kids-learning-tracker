@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.26",
+ "catalogVersion": "1.2.27",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -1991,6 +1991,21 @@
    "subjectLevel": "Grade 3",
    "title": "Distributive Property #1 – Parentheses First, Then Multiply",
    "videoUrl": "https://www.youtube.com/watch?v=oEfqKl_14xM"
+  },
+  {
+   "a1": "4 × (30 + 6) = 120 + 24 = 144.",
+   "a2": "9 × (20 + 3) = 180 + 27 = 207.",
+   "chapter": "Distributive Property",
+   "id": 133,
+   "lessonNo": 2,
+   "profileKey": "grade2",
+   "q1": "Work out 4 × 36 by splitting 36 into tens and ones.",
+   "q2": "Work out 9 × 23 by splitting 23 into tens and ones.",
+   "sortOrder": 110,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Distributive Property #2 – Split Into Tens and Ones",
+   "videoUrl": "https://www.youtube.com/watch?v=Bgy69daHvJw"
   }
  ],
  "tests": [
