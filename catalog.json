@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.14",
+ "catalogVersion": "1.2.15",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -1811,6 +1811,21 @@
    "subjectLevel": "Grade 3",
    "title": "Perimeter #4 – Finding a Missing Side",
    "videoUrl": "https://www.youtube.com/watch?v=8nVLAwK5ESo"
+  },
+  {
+   "a1": "Width 3 + 5 = 8, height 3 + 2 = 5; perimeter = 8 + 5 + 8 + 5 = 26 units.",
+   "a2": "Width 6 + 4 = 10, height 5 + 3 = 8; perimeter = 10 + 8 + 10 + 8 = 36 units.",
+   "chapter": "Perimeter",
+   "id": 121,
+   "lessonNo": 5,
+   "profileKey": "grade2",
+   "q1": "A stepped sandbox: top 3, down 3, across 5, down 2; bottom and left unlabeled. What is the perimeter?",
+   "q2": "A stepped play mat: top 6, down 5, across 4, down 3. What is the perimeter?",
+   "sortOrder": 98,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Perimeter #5 – Sliding Sides to Make a Rectangle",
+   "videoUrl": "https://www.youtube.com/watch?v=oWq3YJ3_jnc"
   }
  ],
  "tests": [
