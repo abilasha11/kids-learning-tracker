@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.2",
+ "catalogVersion": "1.2.3",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -1631,6 +1631,21 @@
    "subjectLevel": "Grade 3",
    "title": "Triangles #1 – Sorting Triangles by Their Angles",
    "videoUrl": "https://www.youtube.com/watch?v=BNlqbuO-gag"
+  },
+  {
+   "a1": "Isosceles — at least two sides are the same length.",
+   "a2": "Equilateral — all three sides are the same length.",
+   "chapter": "Shapes",
+   "id": 109,
+   "lessonNo": 3,
+   "profileKey": "grade2",
+   "q1": "Sam cut out triangle KLM. Two of its sides have matching tick marks and the third side is different. Is it equilateral, isosceles, or scalene?",
+   "q2": "Leo cut out triangle PQR. All three sides have the same tick mark. Is it equilateral, isosceles, or scalene?",
+   "sortOrder": 86,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Triangles #2 – Sorting Triangles by Their Sides",
+   "videoUrl": "https://www.youtube.com/watch?v=qXC0A7IaeZU"
   }
  ],
  "tests": [
