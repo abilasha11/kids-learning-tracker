@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.13",
+ "catalogVersion": "1.2.14",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -1796,6 +1796,21 @@
    "subjectLevel": "Grade 3",
    "title": "Perimeter #3 – Opposite Sides of a Rectangle Match",
    "videoUrl": "https://www.youtube.com/watch?v=vr2snEgJP_I"
+  },
+  {
+   "a1": "Add the across pieces opposite it: 7 + 4 = 11 units.",
+   "a2": "Add the up-and-down pieces opposite it: 5 + 3 = 8 units.",
+   "chapter": "Perimeter",
+   "id": 120,
+   "lessonNo": 4,
+   "profileKey": "grade2",
+   "q1": "A stepped rug: left side 5, bottom pieces 7 and 4 with a step up of 2, right side 3. How long is the missing top side?",
+   "q2": "A stepped garden bed: top 10, right side 5, across 4, step down 3, across 6 along the bottom. How tall is the missing left side?",
+   "sortOrder": 97,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Perimeter #4 – Finding a Missing Side",
+   "videoUrl": "https://www.youtube.com/watch?v=8nVLAwK5ESo"
   }
  ],
  "tests": [
