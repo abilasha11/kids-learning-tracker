@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.5",
+ "catalogVersion": "1.2.6",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -1676,6 +1676,21 @@
    "subjectLevel": "Grade 3",
    "title": "Polygons #1 – Naming Polygons by Counting Sides",
    "videoUrl": "https://www.youtube.com/watch?v=Rj7UcpSuzUM"
+  },
+  {
+   "a1": "Two diagonals: P to R and Q to S — every quadrilateral has exactly two.",
+   "a2": "No — W and X are neighbours already joined by a side. Diagonals connect opposite corners, and his shape has two.",
+   "chapter": "Shapes",
+   "id": 112,
+   "lessonNo": 6,
+   "profileKey": "grade2",
+   "q1": "Sam drew a rectangle with corners P, Q, R, S going around the edge. How many diagonals does it have, and which corners does each connect?",
+   "q2": "Leo drew a slanted four-sided shape WXYZ. Is the side from W to X a diagonal? How many diagonals does his shape have?",
+   "sortOrder": 89,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Diagonals #1 – Connecting Opposite Corners",
+   "videoUrl": "https://www.youtube.com/watch?v=ckHzK5N1GJc"
   }
  ],
  "tests": [
