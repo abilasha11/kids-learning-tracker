@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.8",
+ "catalogVersion": "1.2.9",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -1721,6 +1721,21 @@
    "subjectLevel": "Grade 3",
    "title": "Skip-Counting #2 – Counting Objects in Equal Groups",
    "videoUrl": "https://www.youtube.com/watch?v=g_1O_laDwWY"
+  },
+  {
+   "a1": "5, 10, 15, 20, 25, 30, 35, 40, 45, 50 — they fill two columns: numbers ending in 5 and ending in 0.",
+   "a2": "Yes — 9, 18, 27, 36, 45, 54, 63. We land right on it, so 63 is a multiple of 9.",
+   "chapter": "Skip-Counting",
+   "id": 115,
+   "lessonNo": 3,
+   "profileKey": "grade2",
+   "q1": "On a hundred chart, mark the multiples of 5 up to 50. Which numbers, and what pattern do they make?",
+   "q2": "Is 63 a multiple of 9? Skip-count by nines and see if you land on it.",
+   "sortOrder": 92,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Skip-Counting #3 – Multiples on a Hundred Chart",
+   "videoUrl": "https://www.youtube.com/watch?v=MgeDrMXT_Mo"
   }
  ],
  "tests": [
