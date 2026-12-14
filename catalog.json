@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.6",
+ "catalogVersion": "1.2.7",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -1691,6 +1691,21 @@
    "subjectLevel": "Grade 3",
    "title": "Diagonals #1 – Connecting Opposite Corners",
    "videoUrl": "https://www.youtube.com/watch?v=ckHzK5N1GJc"
+  },
+  {
+   "a1": "5, 10, 15, 20, 25, 30, 35.",
+   "a2": "6, 12, 18, 24, 30, 36.",
+   "chapter": "Skip-Counting",
+   "id": 113,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "Sam is counting fingers on seven hands, five fingers each. Skip-count by fives to 35.",
+   "q2": "Leo has six egg boxes with six eggs each. Skip-count by sixes to 36.",
+   "sortOrder": 90,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Skip-Counting #1 – Adding the Same Number Again and Again",
+   "videoUrl": "https://www.youtube.com/watch?v=7X3Xsup7e0k"
   }
  ],
  "tests": [
