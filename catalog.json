@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.18",
+ "catalogVersion": "1.2.19",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -1871,6 +1871,21 @@
    "subjectLevel": "Grade 3",
    "title": "Area #2 – Splitting a Shape into Rectangles",
    "videoUrl": "https://www.youtube.com/watch?v=P82mjnEEoVo"
+  },
+  {
+   "a1": "Seven groups of four: 7 × 4 = 28.",
+   "a2": "Four groups of eight: 4 × 8 = 32.",
+   "chapter": "Multiplication",
+   "id": 125,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "Rewrite 4 + 4 + 4 + 4 + 4 + 4 + 4 as multiplication.",
+   "q2": "Rewrite 8 + 8 + 8 + 8 as multiplication.",
+   "sortOrder": 102,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Multiplication #1 – A Shortcut for Repeated Addition",
+   "videoUrl": "https://www.youtube.com/watch?v=scfKRej8ZZk"
   }
  ],
  "tests": [
