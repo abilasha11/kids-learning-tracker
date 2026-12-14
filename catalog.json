@@ -1,6 +1,6 @@
 {
- "catalogVersion": "1.2.0",
- "generatedFrom": "Abby's Home School channel catalog, Dec 9, 2026",
+ "catalogVersion": "1.2.1",
+ "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
    "slug": "grade2",
@@ -1601,6 +1601,21 @@
    "subjectLevel": null,
    "title": "G2 Science | Trees #3 – Beautiful Bark",
    "videoUrl": "https://www.youtube.com/watch?v=IoSPc4jaoik"
+  },
+  {
+   "a1": "Acute — it opens less than a right angle, so a paper corner is too wide to fit inside it.",
+   "a2": "Right — it is a perfect L shape, exactly matching the paper corner.",
+   "chapter": "Shapes",
+   "id": 107,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "Sam drew lines from P to Q and from Q to R. The opening at Q is narrow and pointy. Is the angle at Q acute, right, or obtuse?",
+   "q2": "Leo drew lines from X to Y and from Y to Z. The opening at Y matches a paper corner exactly. Is the angle at Y acute, right, or obtuse?",
+   "sortOrder": 84,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Angles #1 – Comparing to a Right Angle",
+   "videoUrl": "https://www.youtube.com/watch?v=pATKp5IHEbE"
   }
  ],
  "tests": [
