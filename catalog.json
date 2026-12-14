@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.1",
+ "catalogVersion": "1.2.2",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -1616,6 +1616,21 @@
    "subjectLevel": "Grade 3",
    "title": "Angles #1 – Comparing to a Right Angle",
    "videoUrl": "https://www.youtube.com/watch?v=pATKp5IHEbE"
+  },
+  {
+   "a1": "Obtuse — one obtuse corner makes it an obtuse triangle. Another name: triangle MLK (any order of K, L, M).",
+   "a2": "Right — the corner at T is exactly a right angle. Another name: triangle UTS (any order of S, T, U).",
+   "chapter": "Shapes",
+   "id": 108,
+   "lessonNo": 2,
+   "profileKey": "grade2",
+   "q1": "Sam drew triangle KLM. The corner at L opens wider than a right angle. Is triangle KLM acute, right, or obtuse? Give one other name for it.",
+   "q2": "Leo drew triangle STU. The corner at T is a perfect L. Is triangle STU acute, right, or obtuse? Give one other name for it.",
+   "sortOrder": 85,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Triangles #1 – Sorting Triangles by Their Angles",
+   "videoUrl": "https://www.youtube.com/watch?v=BNlqbuO-gag"
   }
  ],
  "tests": [
