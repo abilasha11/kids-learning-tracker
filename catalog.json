@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.23",
+ "catalogVersion": "1.2.24",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -1946,6 +1946,21 @@
    "subjectLevel": "Grade 3",
    "title": "Multiplication #5 – Pairing Numbers to Make Ten",
    "videoUrl": "https://www.youtube.com/watch?v=QwW0IViVqbI"
+  },
+  {
+   "a1": "One group: 3 × 2 = 6. Five groups: 5 × 6 = 30 dots.",
+   "a2": "One sheet: 4 × 3 = 12. Four sheets: 4 × 12 = 48 stickers.",
+   "chapter": "Multiplication",
+   "id": 130,
+   "lessonNo": 6,
+   "profileKey": "grade2",
+   "q1": "There are 5 matching boxes, each with 3 dots across and 2 dots down. How many dots in all?",
+   "q2": "There are 4 matching sheets, each with 4 stickers across and 3 stickers down. How many stickers in all?",
+   "sortOrder": 107,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Multiplication #6 – Groups Times the Size of Each Group",
+   "videoUrl": "https://www.youtube.com/watch?v=ti1iQy6v0i8"
   }
  ],
  "tests": [
