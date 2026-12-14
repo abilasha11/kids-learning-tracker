@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.12",
+ "catalogVersion": "1.2.13",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -1781,6 +1781,21 @@
    "subjectLevel": "Grade 3",
    "title": "Perimeter #2 – Regular Polygons Have Equal Sides",
    "videoUrl": "https://www.youtube.com/watch?v=KTkpnSeT_gc"
+  },
+  {
+   "a1": "Bottom 9, left 5; perimeter = 9 + 5 + 9 + 5 = 28 inches.",
+   "a2": "15 + 6 + 15 + 6 = 42 feet (double 15 + 6 = 21).",
+   "chapter": "Perimeter",
+   "id": 119,
+   "lessonNo": 3,
+   "profileKey": "grade2",
+   "q1": "A rectangular rug has top side 9 inches and right side 5 inches. Label the other two sides and find the perimeter.",
+   "q2": "A rectangular garden bed is 15 feet by 6 feet. What is its perimeter?",
+   "sortOrder": 96,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Perimeter #3 – Opposite Sides of a Rectangle Match",
+   "videoUrl": "https://www.youtube.com/watch?v=vr2snEgJP_I"
   }
  ],
  "tests": [
