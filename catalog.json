@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.21",
+ "catalogVersion": "1.2.22",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -1916,6 +1916,21 @@
    "subjectLevel": "Grade 3",
    "title": "Multiplication #3 – Area of a Rectangle: Height Times Width",
    "videoUrl": "https://www.youtube.com/watch?v=AaEkmh1heuA"
+  },
+  {
+   "a1": "The box holds 6 × 7 = 42.",
+   "a2": "8 × 5 = 40, and row 5 × column 8 is also 40 — the table mirrors across the diagonal.",
+   "chapter": "Multiplication",
+   "id": 128,
+   "lessonNo": 4,
+   "profileKey": "grade2",
+   "q1": "On a times table, what number belongs where row 6 meets column 7?",
+   "q2": "What number goes where row 8 meets column 5? What about row 5, column 8?",
+   "sortOrder": 105,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Multiplication #4 – Reading a Times Table",
+   "videoUrl": "https://www.youtube.com/watch?v=ouFy__3fxEI"
   }
  ],
  "tests": [
