@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.22",
+ "catalogVersion": "1.2.23",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -1931,6 +1931,21 @@
    "subjectLevel": "Grade 3",
    "title": "Multiplication #4 – Reading a Times Table",
    "videoUrl": "https://www.youtube.com/watch?v=ouFy__3fxEI"
+  },
+  {
+   "a1": "5 × 2 = 10, so 10 × 3 = 30.",
+   "a2": "2 × 5 = 10 and 4 × 3 = 12, so 10 × 12 = 120.",
+   "chapter": "Multiplication",
+   "id": 129,
+   "lessonNo": 5,
+   "profileKey": "grade2",
+   "q1": "Work out 5 × 3 × 2. Look for a pair that makes ten.",
+   "q2": "Work out 4 × 2 × 5 × 3. Find the pair that makes ten first.",
+   "sortOrder": 106,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Multiplication #5 – Pairing Numbers to Make Ten",
+   "videoUrl": "https://www.youtube.com/watch?v=QwW0IViVqbI"
   }
  ],
  "tests": [
