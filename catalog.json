@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.7",
+ "catalogVersion": "1.2.8",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -1706,6 +1706,21 @@
    "subjectLevel": "Grade 3",
    "title": "Skip-Counting #1 – Adding the Same Number Again and Again",
    "videoUrl": "https://www.youtube.com/watch?v=7X3Xsup7e0k"
+  },
+  {
+   "a1": "2, 4, 6, 8, 10, 12 — twelve socks.",
+   "a2": "3, 6, 9, 12, 15, 18, 21 — twenty-one marbles.",
+   "chapter": "Skip-Counting",
+   "id": 114,
+   "lessonNo": 2,
+   "profileKey": "grade2",
+   "q1": "Leo lines up six pairs of socks. How many socks in all? Count by twos.",
+   "q2": "Sam has seven bags with three marbles in each. How many marbles in all? Skip-count by threes.",
+   "sortOrder": 91,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Skip-Counting #2 – Counting Objects in Equal Groups",
+   "videoUrl": "https://www.youtube.com/watch?v=g_1O_laDwWY"
   }
  ],
  "tests": [
