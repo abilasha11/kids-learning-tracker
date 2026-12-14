@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.15",
+ "catalogVersion": "1.2.16",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -1826,6 +1826,21 @@
    "subjectLevel": "Grade 3",
    "title": "Perimeter #5 – Sliding Sides to Make a Rectangle",
    "videoUrl": "https://www.youtube.com/watch?v=oWq3YJ3_jnc"
+  },
+  {
+   "a1": "6 + 7 = 13; 20 − 13 = 7 units.",
+   "a2": "6 + 8 + 5 = 19; 28 − 19 = 9 units.",
+   "chapter": "Perimeter",
+   "id": 122,
+   "lessonNo": 6,
+   "profileKey": "grade2",
+   "q1": "A triangular sign has perimeter 20 units and sides 6 and 7 units. How long is the missing third side?",
+   "q2": "A four-sided garden has perimeter 28 units and sides 6, 8, and 5 units. How long is the missing fourth side?",
+   "sortOrder": 99,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Perimeter #6 – Finding a Missing Side from the Perimeter",
+   "videoUrl": "https://www.youtube.com/watch?v=7EvYYux1YPk"
   }
  ],
  "tests": [
