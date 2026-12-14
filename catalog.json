@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.29",
+ "catalogVersion": "1.2.30",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -3746,6 +3746,209 @@
    ],
    "subject": "Science",
    "testKey": "grade2::Science::Ants"
+  },
+  {
+   "chapter": "Shapes",
+   "profileKey": "grade2",
+   "questions": [
+    {
+     "a": "Obtuse — it opens wider than a right angle, so the paper corner fits inside it with room to spare.",
+     "q": "Maya holds a paper corner inside an angle and the angle opens wider than the corner. Is the angle acute, right, or obtuse?"
+    },
+    {
+     "a": "A right triangle — one right angle makes it a right triangle.",
+     "q": "A triangle has one angle that matches a paper corner exactly, and its other two angles are smaller. What kind of triangle is it by its angles?"
+    },
+    {
+     "a": "Isosceles — at least two sides are equal (the two 5s).",
+     "q": "Sam measures a triangle's sides: 5, 5, and 8. What kind of triangle is it by its sides, and why?"
+    },
+    {
+     "a": "An octagon. Regular means all sides and all angles are the same.",
+     "q": "Leo counts 8 sides on a stop-sign shape. What is an 8-sided polygon called? And what does 'regular' mean for a polygon?"
+    },
+    {
+     "a": "Two diagonals. A diagonal connects two corners of a polygon that are not already connected by a side.",
+     "q": "How many diagonals does a square have, and what is a diagonal?"
+    }
+   ],
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "testKey": "grade2::Math::Shapes"
+  },
+  {
+   "chapter": "Skip-Counting",
+   "profileKey": "grade2",
+   "questions": [
+    {
+     "a": "3, 6, 9, 12, 15 — adding 3 each time.",
+     "q": "Skip-count by 3s starting at 3. What are the first five numbers you say?"
+    },
+    {
+     "a": "5, 10, 15, 20, 25, 30 — there are 30 jellybeans.",
+     "q": "There are 6 groups of 5 jellybeans. Skip-count by 5s to find how many jellybeans there are in all."
+    },
+    {
+     "a": "8, 16, and 24 are multiples of 4 (4, 8, 12, 16, 20, 24). 10 and 22 are not.",
+     "q": "Which of these numbers are multiples of 4: 8, 10, 16, 22, 24?"
+    },
+    {
+     "a": "2, 7, 12, 17, 22 — skip-counting can start anywhere, as long as each jump is 5.",
+     "q": "Skip-count by 5s starting at 2. What are the first five numbers?"
+    },
+    {
+     "a": "16, 18, 20.",
+     "q": "Maya skip-counts by 2s and lands on 14, then keeps going. What are the next three numbers she says?"
+    }
+   ],
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "testKey": "grade2::Math::Skip-Counting"
+  },
+  {
+   "chapter": "Perimeter",
+   "profileKey": "grade2",
+   "questions": [
+    {
+     "a": "7 + 9 + 6 = 22.",
+     "q": "A triangle has sides 7, 9, and 6. What is its perimeter?"
+    },
+    {
+     "a": "All 6 sides are 5, so 5 + 5 + 5 + 5 + 5 + 5 = 30.",
+     "q": "A regular hexagon has one side of length 5. What is its perimeter?"
+    },
+    {
+     "a": "Opposite sides match, so 9 + 4 + 9 + 4 = 26.",
+     "q": "A rectangle is 9 long and 4 wide. What is its perimeter?"
+    },
+    {
+     "a": "Sliding sides does not change the perimeter, so it is 7 + 5 + 7 + 5 = 24.",
+     "q": "An L-shaped rectilinear figure slides into a 7 by 5 rectangle when you push its sides out. What is the L shape's perimeter?"
+    },
+    {
+     "a": "11 + 8 = 19, and 30 − 19 = 11. The third side is 11.",
+     "q": "A triangle has perimeter 30. Two of its sides are 11 and 8. How long is the third side?"
+    }
+   ],
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "testKey": "grade2::Math::Perimeter"
+  },
+  {
+   "chapter": "Area",
+   "profileKey": "grade2",
+   "questions": [
+    {
+     "a": "3 rows of 6 is 18 unit squares, so the area is 18.",
+     "q": "A rectangle is covered by 3 rows of 6 unit squares. What is its area?"
+    },
+    {
+     "a": "4 by 5 = 20 squares. 3 by 7 = 21 squares. The 3 by 7 rectangle is bigger.",
+     "q": "Which has the bigger area: a 4 by 5 rectangle or a 3 by 7 rectangle?"
+    },
+    {
+     "a": "3 × 2 = 6 and 4 × 2 = 8, and 6 + 8 = 14 unit squares.",
+     "q": "An L shape splits into a 3 by 2 rectangle and a 4 by 2 rectangle. What is the area of the whole L shape?"
+    },
+    {
+     "a": "4 rows make 24, so each row has 24 ÷ 4 = 6 squares. It is 6 wide.",
+     "q": "Sam counts 24 unit squares covering a rectangle that is 4 squares tall. How wide is the rectangle?"
+    },
+    {
+     "a": "Area is the space inside a shape, counted in unit squares. Perimeter is the distance around the outside, found by adding the side lengths.",
+     "q": "What is the difference between area and perimeter?"
+    }
+   ],
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "testKey": "grade2::Math::Area"
+  },
+  {
+   "chapter": "Multiplication",
+   "profileKey": "grade2",
+   "questions": [
+    {
+     "a": "4 × 8 = 32 (four 8s).",
+     "q": "Write 8 + 8 + 8 + 8 as a multiplication, and give the answer."
+    },
+    {
+     "a": "5 sides × 7 = 35.",
+     "q": "A regular pentagon has side length 7. Use multiplication to find its perimeter."
+    },
+    {
+     "a": "Height × width = 6 × 9 = 54 unit squares.",
+     "q": "A rectangle is 6 tall and 9 wide. What is its area?"
+    },
+    {
+     "a": "56, because 7 × 8 = 56.",
+     "q": "On a times table, you find the row for 7 and the column for 8. What number is in that cell, and what multiplication does it show?"
+    },
+    {
+     "a": "Pair 2 × 5 = 10 first, then 10 × 7 = 70. Pairing to make 10 makes the multiplying easier.",
+     "q": "Use pairing to make tens: what is 2 × 7 × 5, and how does pairing help?"
+    }
+   ],
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "testKey": "grade2::Math::Multiplication"
+  },
+  {
+   "chapter": "Perfect Squares",
+   "profileKey": "grade2",
+   "questions": [
+    {
+     "a": "To multiply the number by itself, like 6 × 6.",
+     "q": "What does it mean to square a number?"
+    },
+    {
+     "a": "7 × 7 = 49.",
+     "q": "What is 7 squared?"
+    },
+    {
+     "a": "9 × 9 = 81.",
+     "q": "What is 9 squared?"
+    },
+    {
+     "a": "12 × 12 = 144 unit squares.",
+     "q": "A square garden is 12 steps on each side. How many unit squares cover it?"
+    },
+    {
+     "a": "No. Squaring means multiplying by itself: 5 × 5 = 25, not adding.",
+     "q": "Maya says 5 squared is 10, because 5 + 5 = 10. Is she right? Explain."
+    }
+   ],
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "testKey": "grade2::Math::Perfect Squares"
+  },
+  {
+   "chapter": "Distributive Property",
+   "profileKey": "grade2",
+   "questions": [
+    {
+     "a": "2 + 3 × 4 = 2 + 12 = 14 (multiply before adding). (2 + 3) × 4 = 5 × 4 = 20 (parentheses first).",
+     "q": "What is 2 + 3 × 4? What changes if it is (2 + 3) × 4?"
+    },
+    {
+     "a": "8 × 34 = 8 × (30 + 4) = 240 + 32 = 272.",
+     "q": "Use splitting into tens and ones to find 8 × 34."
+    },
+    {
+     "a": "5 × 46 = 5 × (40 + 6) = 200 + 30 = 230.",
+     "q": "Use splitting into tens and ones to find 5 × 46."
+    },
+    {
+     "a": "(17 + 3) × 4 = 20 × 4 = 80.",
+     "q": "Pull out the shared factor: 17 × 4 + 3 × 4 = ?"
+    },
+    {
+     "a": "13 × 5 + 7 × 5 = (13 + 7) × 5 = 20 × 5 = 100.",
+     "q": "The shared factor is on different sides: 13 × 5 + 5 × 7 = ? Flip one product to line it up, then pull the factor out."
+    }
+   ],
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "testKey": "grade2::Math::Distributive Property"
   }
  ]
 }
