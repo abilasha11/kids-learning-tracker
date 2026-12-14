@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.19",
+ "catalogVersion": "1.2.20",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -1886,6 +1886,21 @@
    "subjectLevel": "Grade 3",
    "title": "Multiplication #1 – A Shortcut for Repeated Addition",
    "videoUrl": "https://www.youtube.com/watch?v=scfKRej8ZZk"
+  },
+  {
+   "a1": "3 sides × 5 cm = 15 centimeters.",
+   "a2": "5 sides × 4 cm = 20 centimeters.",
+   "chapter": "Multiplication",
+   "id": 126,
+   "lessonNo": 2,
+   "profileKey": "grade2",
+   "q1": "An equilateral triangle has each side 5 centimeters long. What is its perimeter?",
+   "q2": "A regular pentagon has each side 4 centimeters long. What is its perimeter?",
+   "sortOrder": 103,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Multiplication #2 – Perimeter of a Regular Polygon",
+   "videoUrl": "https://www.youtube.com/watch?v=jjTfzJ-6Lfg"
   }
  ],
  "tests": [
