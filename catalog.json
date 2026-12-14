@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.4",
+ "catalogVersion": "1.2.5",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -1661,6 +1661,21 @@
    "subjectLevel": "Grade 3",
    "title": "Quadrilaterals #1 – Rectangles, Rhombuses, and Squares",
    "videoUrl": "https://www.youtube.com/watch?v=GlwiGbuuM6c"
+  },
+  {
+   "a1": "A hexagon, and it is not regular — the sides are not all the same length.",
+   "a2": "A decagon, and it is regular — all sides and all angles are the same.",
+   "chapter": "Shapes",
+   "id": 111,
+   "lessonNo": 5,
+   "profileKey": "grade2",
+   "q1": "Sam drew a shape with six sides, but some sides are longer than others. What is it called, and is it regular?",
+   "q2": "Leo drew a shape with ten sides, all the same length, and all angles the same. What is it called, and is it regular?",
+   "sortOrder": 88,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Polygons #1 – Naming Polygons by Counting Sides",
+   "videoUrl": "https://www.youtube.com/watch?v=Rj7UcpSuzUM"
   }
  ],
  "tests": [
