@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.9",
+ "catalogVersion": "1.2.10",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -1736,6 +1736,21 @@
    "subjectLevel": "Grade 3",
    "title": "Skip-Counting #3 – Multiples on a Hundred Chart",
    "videoUrl": "https://www.youtube.com/watch?v=MgeDrMXT_Mo"
+  },
+  {
+   "a1": "Each jump is +4: 18, 22, 26, 30, 34, 38.",
+   "a2": "Each jump is +6: 29, 35, 41, 47, 53, 59.",
+   "chapter": "Skip-Counting",
+   "id": 116,
+   "lessonNo": 4,
+   "profileKey": "grade2",
+   "q1": "Continue the pattern: 2, 6, 10, 14, __, __, __, __, __, __. Find the jump first.",
+   "q2": "Continue the pattern: 5, 11, 17, 23, __, __, __, __, __, __. What is the jump?",
+   "sortOrder": 93,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Skip-Counting #4 – Starting Anywhere, Same Jump",
+   "videoUrl": "https://www.youtube.com/watch?v=uCyrWr7N-nU"
   }
  ],
  "tests": [
