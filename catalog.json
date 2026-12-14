@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.10",
+ "catalogVersion": "1.2.11",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -1751,6 +1751,21 @@
    "subjectLevel": "Grade 3",
    "title": "Skip-Counting #4 – Starting Anywhere, Same Jump",
    "videoUrl": "https://www.youtube.com/watch?v=uCyrWr7N-nU"
+  },
+  {
+   "a1": "8 + 5 + 8 + 5 = 26 inches.",
+   "a2": "4 + 6 + 3 + 7 + 5 = 25 centimeters.",
+   "chapter": "Perimeter",
+   "id": 117,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "Sam is putting ribbon around a four-sided rug with sides 8, 5, 8, and 5 inches. What is the perimeter?",
+   "q2": "Leo's five-sided sign has sides 4, 6, 3, 7, and 5 centimeters. What is its perimeter?",
+   "sortOrder": 94,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Perimeter #1 – Adding All the Sides",
+   "videoUrl": "https://www.youtube.com/watch?v=d5k2smFy2pk"
   }
  ],
  "tests": [
