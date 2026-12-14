@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.28",
+ "catalogVersion": "1.2.29",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -2021,6 +2021,21 @@
    "subjectLevel": "Grade 3",
    "title": "Distributive Property #3 – Pull Out the Shared Factor",
    "videoUrl": "https://www.youtube.com/watch?v=jnDCY-Ob93Y"
+  },
+  {
+   "a1": "Flip 5 × 6 to 6 × 5: (14 + 6) × 5 = 20 × 5 = 100.",
+   "a2": "Flip 4 × 26 to 26 × 4: (26 + 14) × 4 = 40 × 4 = 160.",
+   "chapter": "Distributive Property",
+   "id": 135,
+   "lessonNo": 4,
+   "profileKey": "grade2",
+   "q1": "Work out 14 × 5 + 5 × 6. Flip one product so the shared factor lines up, then pull it out.",
+   "q2": "Work out 4 × 26 + 14 × 4. Which product will you flip?",
+   "sortOrder": 112,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Distributive Property #4 – Flip to Line Up the Shared Factor",
+   "videoUrl": "https://www.youtube.com/watch?v=3__LOQmJZwk"
   }
  ],
  "tests": [
