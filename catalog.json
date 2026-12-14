@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.20",
+ "catalogVersion": "1.2.21",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -1901,6 +1901,21 @@
    "subjectLevel": "Grade 3",
    "title": "Multiplication #2 – Perimeter of a Regular Polygon",
    "videoUrl": "https://www.youtube.com/watch?v=jjTfzJ-6Lfg"
+  },
+  {
+   "a1": "Height × width: 4 × 7 = 28 square units.",
+   "a2": "Height × width: 5 × 9 = 45 square units.",
+   "chapter": "Multiplication",
+   "id": 127,
+   "lessonNo": 3,
+   "profileKey": "grade2",
+   "q1": "A rectangular poster board is 4 units tall and 7 units wide. What is its area?",
+   "q2": "A rectangular patio is 5 units tall and 9 units wide. What is its area?",
+   "sortOrder": 104,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Multiplication #3 – Area of a Rectangle: Height Times Width",
+   "videoUrl": "https://www.youtube.com/watch?v=AaEkmh1heuA"
   }
  ],
  "tests": [
