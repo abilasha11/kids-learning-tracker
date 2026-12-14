@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.3",
+ "catalogVersion": "1.2.4",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -1646,6 +1646,21 @@
    "subjectLevel": "Grade 3",
    "title": "Triangles #2 – Sorting Triangles by Their Sides",
    "videoUrl": "https://www.youtube.com/watch?v=qXC0A7IaeZU"
+  },
+  {
+   "a1": "Rectangle — four right angles, but sides not all equal. QRSP walks around the edge in order.",
+   "a2": "All three — four right angles makes it a rectangle, four equal sides makes it a rhombus, and both together make it a square.",
+   "chapter": "Shapes",
+   "id": 110,
+   "lessonNo": 4,
+   "profileKey": "grade2",
+   "q1": "Sam drew quadrilateral PQRS. Every corner is a right angle, and its long sides are longer than its short sides. Is it a rectangle, a rhombus, or a square? Which name walks around the edge: QRSP or PQSR?",
+   "q2": "Leo drew quadrilateral TUVW. Every corner is a right angle and every side has the same tick mark. Is it a rectangle, a rhombus, a square — or more than one?",
+   "sortOrder": 87,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Quadrilaterals #1 – Rectangles, Rhombuses, and Squares",
+   "videoUrl": "https://www.youtube.com/watch?v=GlwiGbuuM6c"
   }
  ],
  "tests": [
