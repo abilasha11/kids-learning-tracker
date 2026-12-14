@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.17",
+ "catalogVersion": "1.2.18",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -1856,6 +1856,21 @@
    "subjectLevel": "Grade 3",
    "title": "Area #1 – Counting Squares to Find Area",
    "videoUrl": "https://www.youtube.com/watch?v=VPdrfjSCUi0"
+  },
+  {
+   "a1": "Right: 2 × 5 = 10. Left: 3 wide × 3 tall = 9. Total 19 square units.",
+   "a2": "Left: 3 × 5 = 15. Right: 4 wide × 2 tall = 8. Total 23 square units.",
+   "chapter": "Area",
+   "id": 124,
+   "lessonNo": 2,
+   "profileKey": "grade2",
+   "q1": "An L-shaped floor is 5 units wide across the bottom; the left part is 3 units tall, the right part 2 units wide and 5 units tall. Split it into two rectangles and find the area.",
+   "q2": "A stepped shape is 7 units wide across the bottom; the tall left part is 3 wide and 5 tall, the lower right part 2 tall. What is the area?",
+   "sortOrder": 101,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Area #2 – Splitting a Shape into Rectangles",
+   "videoUrl": "https://www.youtube.com/watch?v=P82mjnEEoVo"
   }
  ],
  "tests": [
