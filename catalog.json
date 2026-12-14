@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.24",
+ "catalogVersion": "1.2.25",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -1961,6 +1961,21 @@
    "subjectLevel": "Grade 3",
    "title": "Multiplication #6 – Groups Times the Size of Each Group",
    "videoUrl": "https://www.youtube.com/watch?v=ti1iQy6v0i8"
+  },
+  {
+   "a1": "6 × 6 = 36, so 36 is a perfect square.",
+   "a2": "9 × 9 = 81, so 81 is a perfect square.",
+   "chapter": "Perfect Squares",
+   "id": 131,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "What is 6 squared (6 × 6)?",
+   "q2": "What is 9 squared (9 × 9)?",
+   "sortOrder": 108,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Perfect Squares #1 – Multiplying a Number by Itself",
+   "videoUrl": "https://www.youtube.com/watch?v=yP3fyBUNPQc"
   }
  ],
  "tests": [
