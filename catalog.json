@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.25",
+ "catalogVersion": "1.2.26",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "profiles": [
   {
@@ -1976,6 +1976,21 @@
    "subjectLevel": "Grade 3",
    "title": "Perfect Squares #1 – Multiplying a Number by Itself",
    "videoUrl": "https://www.youtube.com/watch?v=yP3fyBUNPQc"
+  },
+  {
+   "a1": "3 × 4 = 12, then 2 + 12 + 1 = 15.",
+   "a2": "Parentheses first: 3 + 4 = 7. Then 2 × 7 = 14, and 5 + 14 = 19.",
+   "chapter": "Distributive Property",
+   "id": 132,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "Work out 2 + 3 × 4 + 1. Multiply before you add!",
+   "q2": "Work out 5 + 2 × (3 + 4). Which part comes first?",
+   "sortOrder": 109,
+   "subject": "Math",
+   "subjectLevel": "Grade 3",
+   "title": "Distributive Property #1 – Parentheses First, Then Multiply",
+   "videoUrl": "https://www.youtube.com/watch?v=oEfqKl_14xM"
   }
  ],
  "tests": [
