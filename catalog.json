@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.82",
+  "catalogVersion": "1.2.83",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2816,6 +2816,21 @@
       "subjectLevel": "Grade 3",
       "title": "Area #4 – Using Square Units and Abbreviations",
       "videoUrl": "https://youtu.be/Fz1jFvD7vxk"
+    },
+    {
+      "a1": "65 square inches (49 + 16).",
+      "a2": "66 square centimeters (30 + 36).",
+      "chapter": "Area",
+      "id": 188,
+      "lessonNo": 5,
+      "profileKey": "grade2",
+      "q1": "Two square tiles have sides 7 in and 4 in. Total area together?",
+      "q2": "A 10 cm × 3 cm rectangle is attached to a 6 cm square. Total area?",
+      "sortOrder": 165,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Area #5 – Adding Areas of the Parts",
+      "videoUrl": "https://youtu.be/cYu5RhVYH1E"
     }
   ],
   "tests": [
