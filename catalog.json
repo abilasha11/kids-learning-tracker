@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.72",
+  "catalogVersion": "1.2.73",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2666,6 +2666,21 @@
       "subjectLevel": "Grade 3",
       "title": "Estimation #1 – Estimate or Count Exactly?",
       "videoUrl": "https://youtu.be/xHlxZVReYmY"
+    },
+    {
+      "a1": "260.",
+      "a2": "860 (middle rounds up).",
+      "chapter": "Estimation",
+      "id": 178,
+      "lessonNo": 2,
+      "profileKey": "grade2",
+      "q1": "Round 264 to the nearest ten.",
+      "q2": "Round 855 to the nearest ten.",
+      "sortOrder": 155,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Estimation #2 – Rounding to the Nearest Ten",
+      "videoUrl": "https://youtu.be/ti7Hi0_BEM8"
     }
   ],
   "tests": [
