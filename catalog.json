@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.83",
+  "catalogVersion": "1.2.84",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2831,6 +2831,21 @@
       "subjectLevel": "Grade 3",
       "title": "Area #5 – Adding Areas of the Parts",
       "videoUrl": "https://youtu.be/cYu5RhVYH1E"
+    },
+    {
+      "a1": "88 square feet (108 − 20).",
+      "a2": "86 square inches (110 − 24).",
+      "chapter": "Area",
+      "id": 189,
+      "lessonNo": 6,
+      "profileKey": "grade2",
+      "q1": "L-shaped garden 12 ft × 9 ft overall, notch 5 ft × 4 ft. Area?",
+      "q2": "L-shaped rug 11 in × 10 in overall, notch 4 in × 6 in. Area?",
+      "sortOrder": 166,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Area #6 – Subtracting the Missing Part",
+      "videoUrl": "https://youtu.be/bv_zgv6CLQU"
     }
   ],
   "tests": [
