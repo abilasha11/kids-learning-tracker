@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.62",
+  "catalogVersion": "1.2.63",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2516,6 +2516,21 @@
       "subjectLevel": "Grade 3",
       "title": "Fractions #8 – Fractions Between Whole Numbers",
       "videoUrl": "https://youtu.be/bqM8s-CxcH4"
+    },
+    {
+      "a1": "17/4 = 4 1/4.",
+      "a2": "29/6 = 4 5/6.",
+      "chapter": "Fractions",
+      "id": 168,
+      "lessonNo": 9,
+      "profileKey": "grade2",
+      "q1": "Write 17/4 as a mixed number.",
+      "q2": "Write 29/6 as a mixed number.",
+      "sortOrder": 145,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Fractions #9 – Writing Mixed Numbers",
+      "videoUrl": "https://youtu.be/3jxBXZ_XTEU"
     }
   ],
   "tests": [
