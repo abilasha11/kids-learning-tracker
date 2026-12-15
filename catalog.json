@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.77",
+  "catalogVersion": "1.2.78",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2741,6 +2741,21 @@
       "subjectLevel": "Grade 3",
       "title": "Estimation #6 – Overestimates and Underestimates",
       "videoUrl": "https://youtu.be/EtEErzNqboA"
+    },
+    {
+      "a1": "Underestimate (actual 265).",
+      "a2": "Overestimate (actual 277).",
+      "chapter": "Estimation",
+      "id": 183,
+      "lessonNo": 7,
+      "profileKey": "grade2",
+      "q1": "543 − 278 ≈ 500 − 300 = 200 — overestimate or underestimate?",
+      "q2": "689 − 412 ≈ 700 − 400 = 300 — overestimate or underestimate?",
+      "sortOrder": 160,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Estimation #7 – Estimating Subtraction as a Distance",
+      "videoUrl": "https://youtu.be/bJxdVXhWqME"
     }
   ],
   "tests": [
