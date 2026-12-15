@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.61",
+  "catalogVersion": "1.2.62",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2501,6 +2501,21 @@
       "subjectLevel": "Grade 3",
       "title": "Fractions #7 – Regrouping Ticks to Rename a Fraction",
       "videoUrl": "https://youtu.be/Vl_Lml97tns"
+    },
+    {
+      "a1": "Between 2 and 3, 3/4 past 2.",
+      "a2": "Between 3 and 4, 2/5 past 3.",
+      "chapter": "Fractions",
+      "id": 167,
+      "lessonNo": 8,
+      "profileKey": "grade2",
+      "q1": "Where does 11/4 live? Between which two whole numbers, and how far past the lower one?",
+      "q2": "Where does 17/5 live? Between which two whole numbers, and how far past the lower one?",
+      "sortOrder": 144,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Fractions #8 – Fractions Between Whole Numbers",
+      "videoUrl": "https://youtu.be/bqM8s-CxcH4"
     }
   ],
   "tests": [
