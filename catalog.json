@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.70",
+  "catalogVersion": "1.2.71",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2636,6 +2636,21 @@
       "subjectLevel": "Grade 3",
       "title": "Fractions #16 – Make the Denominators Match to Compare",
       "videoUrl": "https://youtu.be/v3cJ_zIKRBw"
+    },
+    {
+      "a1": "3/4 > 6/9 (3/4 = 6/8).",
+      "a2": "4/9 > 2/5 (2/5 = 4/10).",
+      "chapter": "Fractions",
+      "id": 176,
+      "lessonNo": 17,
+      "profileKey": "grade2",
+      "q1": "Which is greater, 3/4 or 6/9?",
+      "q2": "Which is greater, 4/9 or 2/5?",
+      "sortOrder": 153,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Fractions #17 – Make the Numerators Match to Compare",
+      "videoUrl": "https://youtu.be/wXnPf9pZ4Nw"
     }
   ],
   "tests": [
