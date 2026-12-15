@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.86",
+  "catalogVersion": "1.2.87",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -4789,6 +4789,151 @@
       "subject": "Math",
       "subjectLevel": "Grade 3",
       "testKey": "grade2::Math::Distributive Property"
+    },
+    {
+      "chapter": "Variables",
+      "profileKey": "grade2",
+      "questions": [
+        {
+          "a": "12, because 12 + 9 = 21.",
+          "q": "A box hides a number: □ + 9 = 21. What number is in the box?"
+        },
+        {
+          "a": "20 — replace x with 6: 6 + 14 = 20.",
+          "q": "If x = 6, what is x + 14?"
+        },
+        {
+          "a": "21 when n = 7 (3 × 7); 30 when n = 10 (3 × 10). Same expression, different values.",
+          "q": "What is 3 × n when n = 7? What is it when n = 10?"
+        },
+        {
+          "a": "n + 13 — combine the numbers: 5 + 8 = 13.",
+          "q": "Simplify n + 5 + 8."
+        },
+        {
+          "a": "x + 15 = 40, so x = 25 marbles.",
+          "q": "Maya has some marbles. After buying 15 more she has 40. Write an equation with a variable and solve it."
+        }
+      ],
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "testKey": "grade2::Math::Variables"
+    },
+    {
+      "chapter": "Division",
+      "profileKey": "grade2",
+      "questions": [
+        {
+          "a": "4 each, because 24 ÷ 6 = 4.",
+          "q": "Share 24 stickers equally among 6 friends. How many does each friend get?"
+        },
+        {
+          "a": "7 groups, because 35 ÷ 5 = 7.",
+          "q": "How many groups of 5 are in 35?"
+        },
+        {
+          "a": "7 × 8 = 56, so 56 ÷ 8 = 7.",
+          "q": "Use a multiplication fact: what number times 8 equals 56, so what is 56 ÷ 8?"
+        },
+        {
+          "a": "24 ÷ 6 = 4, so 240 ÷ 6 = 40.",
+          "q": "What is 240 ÷ 6? Use a fact you know and scale by ten."
+        },
+        {
+          "a": "12 remainder 1 — 8 × 12 = 96, and 97 − 96 = 1.",
+          "q": "Divide in chunks: what is 97 ÷ 8, with remainder?"
+        }
+      ],
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "testKey": "grade2::Math::Division"
+    },
+    {
+      "chapter": "Measurement",
+      "profileKey": "grade2",
+      "questions": [
+        {
+          "a": "Centimeters — a pencil is about 15 centimeters long.",
+          "q": "Which unit fits best for the length of a pencil: centimeters, meters, or kilometers?"
+        },
+        {
+          "a": "2,000 grams (1 kilogram = 1,000 grams).",
+          "q": "A bag of flour weighs 2 kilograms. How many grams is that?"
+        },
+        {
+          "a": "1,000 milliliters (1 liter = 1,000 milliliters).",
+          "q": "A bottle holds 1 liter of water. How many milliliters is that?"
+        },
+        {
+          "a": "$3.45 — dollars before the point, cents after it.",
+          "q": "Write 3 dollars and 45 cents with a decimal point."
+        },
+        {
+          "a": "180 minutes (3 × 60 = 180).",
+          "q": "How many minutes are in 3 hours?"
+        }
+      ],
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "testKey": "grade2::Math::Grade 3::Measurement"
+    },
+    {
+      "chapter": "Fractions",
+      "profileKey": "grade2",
+      "questions": [
+        {
+          "a": "1/4 — cutting a whole into 4 parts makes bigger pieces than cutting it into 8.",
+          "q": "Which is bigger, 1/4 or 1/8? Why?"
+        },
+        {
+          "a": "2 1/4 — 8/4 makes 2 wholes, with 1/4 left over.",
+          "q": "Write 9/4 as a mixed number."
+        },
+        {
+          "a": "8/12 — multiply top and bottom by 4.",
+          "q": "Find an equivalent fraction: 2/3 = ?/12."
+        },
+        {
+          "a": "2/3 — divide top and bottom by 3.",
+          "q": "Write 6/9 in simplest form."
+        },
+        {
+          "a": "3/5 — same numerator, and fifths are bigger pieces than eighths.",
+          "q": "Which is bigger, 3/5 or 3/8?"
+        }
+      ],
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "testKey": "grade2::Math::Fractions"
+    },
+    {
+      "chapter": "Estimation",
+      "profileKey": "grade2",
+      "questions": [
+        {
+          "a": "480 — 478 is closer to 480 than to 470.",
+          "q": "Round 478 to the nearest ten."
+        },
+        {
+          "a": "About 1,000 — 600 + 400 = 1,000 (exact sum 1,001).",
+          "q": "Estimate 612 + 389 by rounding first."
+        },
+        {
+          "a": "Yes — 50 × 60 = 3,000, so 3,000 is reasonable (exact product 2,989).",
+          "q": "Is 49 × 61 = 3,000 reasonable? Estimate to check."
+        },
+        {
+          "a": "About 40 — 360 ÷ 9 = 40.",
+          "q": "Estimate 356 ÷ 9 using a friendly number."
+        },
+        {
+          "a": "Between 800 and 900 (exact sum 858).",
+          "q": "Between which two consecutive hundreds is 486 + 372?"
+        }
+      ],
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "testKey": "grade2::Math::Estimation"
     }
   ]
 }
