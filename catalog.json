@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.69",
+  "catalogVersion": "1.2.70",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2621,6 +2621,21 @@
       "subjectLevel": "Grade 3",
       "title": "Fractions #15 – Writing Division as a Mixed Number",
       "videoUrl": "https://youtu.be/Xu7UEVZpAGY"
+    },
+    {
+      "a1": "2/3 > 5/9 (2/3 = 6/9).",
+      "a2": "2/3 > 3/5 (2/3 = 10/15, 3/5 = 9/15).",
+      "chapter": "Fractions",
+      "id": 175,
+      "lessonNo": 16,
+      "profileKey": "grade2",
+      "q1": "Which is greater, 2/3 or 5/9?",
+      "q2": "Which is greater, 2/3 or 3/5?",
+      "sortOrder": 152,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Fractions #16 – Make the Denominators Match to Compare",
+      "videoUrl": "https://youtu.be/v3cJ_zIKRBw"
     }
   ],
   "tests": [
