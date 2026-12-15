@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.31",
+  "catalogVersion": "1.2.32",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2051,6 +2051,21 @@
       "subjectLevel": "Grade 3",
       "title": "Variables #1 – Finding the Number in the Box",
       "videoUrl": "https://youtu.be/z_tcyxWs04w"
+    },
+    {
+      "a1": "19 (replace n with 6: 13 + 6 = 19).",
+      "a2": "18 (30 − 4×3 = 30 − 12 = 18).",
+      "chapter": "Variables",
+      "id": 137,
+      "lessonNo": 2,
+      "profileKey": "grade2",
+      "q1": "Evaluate 13 + n when n = 6.",
+      "q2": "Evaluate 30 − k × 3 when k = 4. Remember: multiply first!",
+      "sortOrder": 114,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Variables #2 – Evaluating Expressions by Replacing the Letter",
+      "videoUrl": "https://youtu.be/I-ajkR2nceE"
     }
   ],
   "tests": [
