@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.78",
+  "catalogVersion": "1.2.79",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2756,6 +2756,21 @@
       "subjectLevel": "Grade 3",
       "title": "Estimation #7 – Estimating Subtraction as a Distance",
       "videoUrl": "https://youtu.be/bJxdVXhWqME"
+    },
+    {
+      "a1": "About 70 (420 ÷ 6 = 70).",
+      "a2": "About 65 (520 ÷ 8 = 65).",
+      "chapter": "Estimation",
+      "id": 184,
+      "lessonNo": 8,
+      "profileKey": "grade2",
+      "q1": "Estimate 418 ÷ 6",
+      "q2": "Estimate 523 ÷ 8",
+      "sortOrder": 161,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Estimation #8 – Estimating Division with Friendly Numbers",
+      "videoUrl": "https://youtu.be/KVChlvZvCDA"
     }
   ],
   "tests": [
