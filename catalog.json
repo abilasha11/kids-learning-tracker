@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.38",
+  "catalogVersion": "1.2.39",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2156,6 +2156,21 @@
       "subjectLevel": "Grade 3",
       "title": "Division #1 – Grouping to Find How Many Groups",
       "videoUrl": "https://youtu.be/YOx3KLl5IRs"
+    },
+    {
+      "a1": "4 in each group. 24 ÷ 6 = 4 (check: 6 × 4 = 24).",
+      "a2": "7 in each group. 35 ÷ 5 = 7 (check: 5 × 7 = 35).",
+      "chapter": "Division",
+      "id": 144,
+      "lessonNo": 2,
+      "profileKey": "grade2",
+      "q1": "24 dots shared equally into 6 groups. How many dots in each group?",
+      "q2": "35 dots shared equally into 5 groups. How many dots in each group?",
+      "sortOrder": 121,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Division #2 – Sharing to Find How Many in Each Group",
+      "videoUrl": "https://youtu.be/fR4xZSLDgk0"
     }
   ],
   "tests": [
