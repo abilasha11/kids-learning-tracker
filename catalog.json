@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.44",
+  "catalogVersion": "1.2.45",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2246,6 +2246,21 @@
       "subjectLevel": "Grade 3",
       "title": "Division #7 – Share the Perimeter to Find a Side",
       "videoUrl": "https://youtu.be/_t5qhUO209g"
+    },
+    {
+      "a1": "8 units wide (96 ÷ 12 = 8, because 8 × 12 = 96).",
+      "a2": "15 units wide (105 ÷ 7 = 15; 10 × 7 = 70 and 5 × 7 = 35, so 15 × 7 = 105).",
+      "chapter": "Division",
+      "id": 150,
+      "lessonNo": 8,
+      "profileKey": "grade2",
+      "q1": "A rectangle has area 96 and height 12. How wide is it? (Clue: 8 × 12 = 96.)",
+      "q2": "A rectangle has area 105 and height 7. How wide is it?",
+      "sortOrder": 127,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Division #8 – Use a Multiplication You Know",
+      "videoUrl": "https://youtu.be/yTBi5zPcbM0"
     }
   ],
   "tests": [
