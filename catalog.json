@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.53",
+  "catalogVersion": "1.2.54",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2381,6 +2381,21 @@
       "subjectLevel": "Grade 3",
       "title": "Measurement #6 – Dollars and Cents with a Decimal Point",
       "videoUrl": "https://youtu.be/Y_7qYwqKf_8"
+    },
+    {
+      "a1": "240 minutes (4 × 60 = 240).",
+      "a2": "21 days (3 × 7 = 21).",
+      "chapter": "Measurement",
+      "id": 159,
+      "lessonNo": 7,
+      "profileKey": "grade2",
+      "q1": "How many minutes are in 4 hours?",
+      "q2": "A camp lasts 3 weeks. How many days is that?",
+      "sortOrder": 136,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Measurement #7 – Units of Time: Multiply to Convert",
+      "videoUrl": "https://youtu.be/dDfGimtI8kQ"
     }
   ],
   "tests": [
