@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.49",
+  "catalogVersion": "1.2.50",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2321,6 +2321,21 @@
       "subjectLevel": "Grade 3",
       "title": "Measurement #2 – Units of Length and Distance",
       "videoUrl": "https://youtu.be/V5J7-C255a0"
+    },
+    {
+      "a1": "52 ounces (3 × 16 = 48; 48 + 4 = 52).",
+      "a2": "2,300 grams (2 × 1,000 = 2,000; 2,000 + 300 = 2,300).",
+      "chapter": "Measurement",
+      "id": 155,
+      "lessonNo": 3,
+      "profileKey": "grade2",
+      "q1": "A puppy weighs 3 pounds 4 ounces. How many ounces is that?",
+      "q2": "A backpack weighs 2 kilograms 300 grams. How many grams is that?",
+      "sortOrder": 132,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Measurement #3 – Units of Weight",
+      "videoUrl": "https://youtu.be/wvQvv5WyaLY"
     }
   ],
   "tests": [
