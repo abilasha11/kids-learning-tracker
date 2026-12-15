@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.45",
+  "catalogVersion": "1.2.46",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2261,6 +2261,21 @@
       "subjectLevel": "Grade 3",
       "title": "Division #8 – Use a Multiplication You Know",
       "videoUrl": "https://youtu.be/yTBi5zPcbM0"
+    },
+    {
+      "a1": "3 left over (25÷6 remainder 1; 38÷6 remainder 2; 1 + 2 = 3).",
+      "a2": "0 left over (remainders 5 + 6 + 7 = 18, and 18 ÷ 9 remainder 0).",
+      "chapter": "Division",
+      "id": 151,
+      "lessonNo": 9,
+      "profileKey": "grade2",
+      "q1": "25 red + 38 blue stickers packed in sixes. How many left over?",
+      "q2": "41 + 42 + 43 beads on strings of 9. How many left over?",
+      "sortOrder": 128,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Division #9 – Add the Remainders",
+      "videoUrl": "https://youtu.be/pTCF1pGUDyE"
     }
   ],
   "tests": [
