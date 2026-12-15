@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.67",
+  "catalogVersion": "1.2.68",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2591,6 +2591,21 @@
       "subjectLevel": "Grade 3",
       "title": "Fractions #13 – Divide the Top and Bottom to Find an Equivalent Fraction",
       "videoUrl": "https://youtu.be/GCTHBvfhMTU"
+    },
+    {
+      "a1": "12/20 = 3/5.",
+      "a2": "24/36 = 2/3.",
+      "chapter": "Fractions",
+      "id": 173,
+      "lessonNo": 14,
+      "profileKey": "grade2",
+      "q1": "Write 12/20 in simplest form.",
+      "q2": "Write 24/36 in simplest form.",
+      "sortOrder": 150,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Fractions #14 – Writing a Fraction in Simplest Form",
+      "videoUrl": "https://youtu.be/LbvKMMu3HRQ"
     }
   ],
   "tests": [
