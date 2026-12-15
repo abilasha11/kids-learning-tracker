@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.85",
+  "catalogVersion": "1.2.86",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2861,6 +2861,21 @@
       "subjectLevel": "Grade 3",
       "title": "Area #7 – A Triangle Is Half a Rectangle",
       "videoUrl": "https://youtu.be/FhcWZ5SLUYk"
+    },
+    {
+      "a1": "30 square centimeters (10 × 6 ÷ 2; ignore slanted side).",
+      "a2": "35 square meters (14 × 5 ÷ 2).",
+      "chapter": "Area",
+      "id": 191,
+      "lessonNo": 8,
+      "profileKey": "grade2",
+      "q1": "A triangle has base 10 cm, height 6 cm, slanted side 7 cm. Area?",
+      "q2": "A triangle has base 14 m, height 5 m, slanted side 6 m. Area?",
+      "sortOrder": 168,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Area #8 – Base Times Height Divided by Two",
+      "videoUrl": "https://youtu.be/NGquUftdx2I"
     }
   ],
   "tests": [
