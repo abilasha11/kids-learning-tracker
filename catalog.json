@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.37",
+  "catalogVersion": "1.2.38",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2141,6 +2141,21 @@
       "subjectLevel": "Grade 3",
       "title": "Variables #7 – Solving Two Equations Together",
       "videoUrl": "https://youtu.be/cQ1mL1GTsw8"
+    },
+    {
+      "a1": "7 groups. 28 ÷ 4 = 7 (check: 7 × 4 = 28).",
+      "a2": "5 groups. 30 ÷ 6 = 5 (check: 5 × 6 = 30).",
+      "chapter": "Division",
+      "id": 143,
+      "lessonNo": 1,
+      "profileKey": "grade2",
+      "q1": "28 dots circled in groups of 4. How many groups?",
+      "q2": "30 dots circled in groups of 6. How many groups?",
+      "sortOrder": 120,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Division #1 – Grouping to Find How Many Groups",
+      "videoUrl": "https://youtu.be/YOx3KLl5IRs"
     }
   ],
   "tests": [
