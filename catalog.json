@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.64",
+  "catalogVersion": "1.2.65",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2546,6 +2546,21 @@
       "subjectLevel": "Grade 3",
       "title": "Fractions #10 – Parts of a Whole",
       "videoUrl": "https://youtu.be/AAMAX33jklg"
+    },
+    {
+      "a1": "3/6 (so 1/2 = 3/6).",
+      "a2": "6/8 (so 3/4 = 6/8).",
+      "chapter": "Fractions",
+      "id": 170,
+      "lessonNo": 11,
+      "profileKey": "grade2",
+      "q1": "A circle split in 2 with 1 shaded is 1/2. The same circle split in 6 — shade the same amount. What fraction is shaded?",
+      "q2": "A rectangle split in 4 with 3 shaded is 3/4. The same rectangle split in 8 — shade the same amount. What fraction is shaded?",
+      "sortOrder": 147,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Fractions #11 – Same Amount, Different Names",
+      "videoUrl": "https://youtu.be/dQY3Sp1g-h4"
     }
   ],
   "tests": [
