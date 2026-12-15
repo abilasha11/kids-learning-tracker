@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.42",
+  "catalogVersion": "1.2.43",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2216,6 +2216,21 @@
       "subjectLevel": "Grade 3",
       "title": "Division #5 – Multiples of Ten: Scale a Fact You Know by Ten",
       "videoUrl": "https://youtu.be/--PiiAq0x2I"
+    },
+    {
+      "a1": "Quotient 14, remainder 2 (58 − 40 = 18; 18 − 16 = 2; check 14 × 4 + 2 = 58).",
+      "a2": "Quotient 15, remainder 2 (92 − 60 = 32; 32 − 30 = 2; check 15 × 6 + 2 = 92).",
+      "chapter": "Division",
+      "id": 148,
+      "lessonNo": 6,
+      "profileKey": "grade2",
+      "q1": "58 ÷ 4 = ? Find the quotient and remainder.",
+      "q2": "92 ÷ 6 = ? Find the quotient and remainder.",
+      "sortOrder": 125,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Division #6 – Long Division in Chunks: Quotient and Remainder",
+      "videoUrl": "https://youtu.be/r-PMpKrvSSo"
     }
   ],
   "tests": [
