@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.63",
+  "catalogVersion": "1.2.64",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2531,6 +2531,21 @@
       "subjectLevel": "Grade 3",
       "title": "Fractions #9 – Writing Mixed Numbers",
       "videoUrl": "https://youtu.be/3jxBXZ_XTEU"
+    },
+    {
+      "a1": "3/8.",
+      "a2": "5/6.",
+      "chapter": "Fractions",
+      "id": 169,
+      "lessonNo": 10,
+      "profileKey": "grade2",
+      "q1": "A rectangle is split into 8 equal parts, 3 shaded. What fraction is shaded?",
+      "q2": "A hexagon is split into 6 equal parts, 5 shaded. What fraction is shaded?",
+      "sortOrder": 146,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Fractions #10 – Parts of a Whole",
+      "videoUrl": "https://youtu.be/AAMAX33jklg"
     }
   ],
   "tests": [
