@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.36",
+  "catalogVersion": "1.2.37",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2126,6 +2126,21 @@
       "subjectLevel": "Grade 3",
       "title": "Variables #6 – Using One Variable for Two People",
       "videoUrl": "https://youtu.be/odPWEsvPKA0"
+    },
+    {
+      "a1": "m = 15 (11 + 4) and n = 12 (15 − 3). Check: 15 − 4 = 11 and 12 + 3 = 15.",
+      "a2": "s = 13 (19 − 6) and t = 8 (13 − 5). Check: 13 + 6 = 19 and 8 + 5 = 13.",
+      "chapter": "Variables",
+      "id": 142,
+      "lessonNo": 7,
+      "profileKey": "grade2",
+      "q1": "m − 4 = 11 and n + 3 = m. Find m and n.",
+      "q2": "19 = s + 6 and s = t + 5. Find s and t.",
+      "sortOrder": 119,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Variables #7 – Solving Two Equations Together",
+      "videoUrl": "https://youtu.be/cQ1mL1GTsw8"
     }
   ],
   "tests": [
