@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.60",
+  "catalogVersion": "1.2.61",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2486,6 +2486,21 @@
       "subjectLevel": "Grade 3",
       "title": "Fractions #6 – Equivalent Fractions on a Number Line",
       "videoUrl": "https://youtu.be/GPgBlIpu8oc"
+    },
+    {
+      "a1": "6/10 = 3/5.",
+      "a2": "6/9 = 2/3.",
+      "chapter": "Fractions",
+      "id": 166,
+      "lessonNo": 7,
+      "profileKey": "grade2",
+      "q1": "A dot is at 6/10. Regroup the ticks to write an equivalent fraction.",
+      "q2": "A dot is at 6/9. Regroup the ticks to write an equivalent fraction.",
+      "sortOrder": 143,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Fractions #7 – Regrouping Ticks to Rename a Fraction",
+      "videoUrl": "https://youtu.be/Vl_Lml97tns"
     }
   ],
   "tests": [
