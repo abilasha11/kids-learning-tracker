@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.39",
+  "catalogVersion": "1.2.40",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2171,6 +2171,21 @@
       "subjectLevel": "Grade 3",
       "title": "Division #2 – Sharing to Find How Many in Each Group",
       "videoUrl": "https://youtu.be/fR4xZSLDgk0"
+    },
+    {
+      "a1": "9, because 9 × 4 = 36.",
+      "a2": "7, because 7 × 7 = 49 (check: 49 ÷ 7 = 7).",
+      "chapter": "Division",
+      "id": 145,
+      "lessonNo": 3,
+      "profileKey": "grade2",
+      "q1": "36 ÷ 4 = □. Find the missing number.",
+      "q2": "7 × □ = 49. Find the missing number.",
+      "sortOrder": 122,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Division #3 – Using Multiplication Facts to Find the Missing Number",
+      "videoUrl": "https://youtu.be/Jv6e9sC6Ico"
     }
   ],
   "tests": [
