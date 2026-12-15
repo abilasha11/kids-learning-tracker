@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.58",
+  "catalogVersion": "1.2.59",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2456,6 +2456,21 @@
       "subjectLevel": "Grade 3",
       "title": "Fractions #4 – Finding a Fraction on a Number Line",
       "videoUrl": "https://youtu.be/MR65Jiu_7uM"
+    },
+    {
+      "a1": "3/4 > 2/3 (3/4 is farther right).",
+      "a2": "3/6 = 2/4 (both are exactly halfway).",
+      "chapter": "Fractions",
+      "id": 164,
+      "lessonNo": 5,
+      "profileKey": "grade2",
+      "q1": "Compare 3/4 and 2/3. Use <, >, or =.",
+      "q2": "Compare 3/6 and 2/4. Use <, >, or =.",
+      "sortOrder": 141,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Fractions #5 – Comparing Fractions on a Number Line",
+      "videoUrl": "https://youtu.be/-Xoo_p_SzTU"
     }
   ],
   "tests": [
