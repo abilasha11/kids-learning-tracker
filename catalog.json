@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.48",
+  "catalogVersion": "1.2.49",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2306,6 +2306,21 @@
       "subjectLevel": "Grade 3",
       "title": "Measurement #1 – Choosing the Right Tool to Measure",
       "videoUrl": "https://youtu.be/TFpnjql8J9w"
+    },
+    {
+      "a1": "41 inches (3 × 12 = 36; 36 + 5 = 41).",
+      "a2": "240 centimeters (2 × 100 = 200; 200 + 40 = 240).",
+      "chapter": "Measurement",
+      "id": 154,
+      "lessonNo": 2,
+      "profileKey": "grade2",
+      "q1": "A rope is 3 feet 5 inches long. How many inches is that?",
+      "q2": "A path is 2 meters 40 centimeters long. How many centimeters is that?",
+      "sortOrder": 131,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Measurement #2 – Units of Length and Distance",
+      "videoUrl": "https://youtu.be/V5J7-C255a0"
     }
   ],
   "tests": [
