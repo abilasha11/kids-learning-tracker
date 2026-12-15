@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.52",
+  "catalogVersion": "1.2.53",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2366,6 +2366,21 @@
       "subjectLevel": "Grade 3",
       "title": "Measurement #5 – Reading a Thermometer in Celsius and Fahrenheit",
       "videoUrl": "https://youtu.be/dXiGYM7Mohc"
+    },
+    {
+      "a1": "$2.35 (dollars before the point, cents after).",
+      "a2": "3 dollars and 6 cents; a nickel (5¢) + a penny (1¢).",
+      "chapter": "Measurement",
+      "id": 158,
+      "lessonNo": 6,
+      "profileKey": "grade2",
+      "q1": "Write 2 dollars and 35 cents with a dollar sign and decimal point.",
+      "q2": "A toy costs $3.06. How many dollars and cents? Which two coins make the cents?",
+      "sortOrder": 135,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Measurement #6 – Dollars and Cents with a Decimal Point",
+      "videoUrl": "https://youtu.be/Y_7qYwqKf_8"
     }
   ],
   "tests": [
