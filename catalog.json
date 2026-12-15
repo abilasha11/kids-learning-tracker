@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.66",
+  "catalogVersion": "1.2.67",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2576,6 +2576,21 @@
       "subjectLevel": "Grade 3",
       "title": "Fractions #12 – Split Each Piece to Find an Equivalent Fraction",
       "videoUrl": "https://youtu.be/vIWMpGVmWxk"
+    },
+    {
+      "a1": "6/10 = 3/5.",
+      "a2": "10/15 = 2/3.",
+      "chapter": "Fractions",
+      "id": 172,
+      "lessonNo": 13,
+      "profileKey": "grade2",
+      "q1": "Find an equivalent fraction for 6/10 by dividing the top and bottom by 2.",
+      "q2": "Find an equivalent fraction for 10/15 by dividing the top and bottom by 5.",
+      "sortOrder": 149,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Fractions #13 – Divide the Top and Bottom to Find an Equivalent Fraction",
+      "videoUrl": "https://youtu.be/GCTHBvfhMTU"
     }
   ],
   "tests": [
