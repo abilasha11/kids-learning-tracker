@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.47",
+  "catalogVersion": "1.2.48",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2291,6 +2291,21 @@
       "subjectLevel": "Grade 3",
       "title": "Division #10 – Multiply the Remainders",
       "videoUrl": "https://youtu.be/zYXs0eCSh8M"
+    },
+    {
+      "a1": "Distance — tape measure. Time — clock or stopwatch.",
+      "a2": "Volume — measuring cup. Price — price tag. Length — ruler.",
+      "chapter": "Measurement",
+      "id": 153,
+      "lessonNo": 1,
+      "profileKey": "grade2",
+      "q1": "How far from house to park? How long did the race take? Name each measure and tool.",
+      "q2": "How much juice in the bottle? How much does the toy cost? How long is the pencil? Name each measure and tool.",
+      "sortOrder": 130,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Measurement #1 – Choosing the Right Tool to Measure",
+      "videoUrl": "https://youtu.be/TFpnjql8J9w"
     }
   ],
   "tests": [
