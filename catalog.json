@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.43",
+  "catalogVersion": "1.2.44",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2231,6 +2231,21 @@
       "subjectLevel": "Grade 3",
       "title": "Division #6 – Long Division in Chunks: Quotient and Remainder",
       "videoUrl": "https://youtu.be/r-PMpKrvSSo"
+    },
+    {
+      "a1": "16 units (96 ÷ 6 = 16; check 16 × 6 = 96).",
+      "a2": "13 units (104 ÷ 8 = 13; check 13 × 8 = 104).",
+      "chapter": "Division",
+      "id": 149,
+      "lessonNo": 7,
+      "profileKey": "grade2",
+      "q1": "A regular hexagon has perimeter 96 units. How long is each side?",
+      "q2": "A regular octagon has perimeter 104 units. How long is each side?",
+      "sortOrder": 126,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Division #7 – Share the Perimeter to Find a Side",
+      "videoUrl": "https://youtu.be/_t5qhUO209g"
     }
   ],
   "tests": [
