@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.81",
+  "catalogVersion": "1.2.82",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2801,6 +2801,21 @@
       "subjectLevel": "Grade 3",
       "title": "Area #3 – Measuring Area in Square Centimeters",
       "videoUrl": "https://youtu.be/iEPMCITr_YU"
+    },
+    {
+      "a1": "24 square feet (24 sq ft).",
+      "a2": "40 square units (40 sq units).",
+      "chapter": "Area",
+      "id": 187,
+      "lessonNo": 4,
+      "profileKey": "grade2",
+      "q1": "A rug is 6 ft by 4 ft. What is its area, with units?",
+      "q2": "A rectangle is 8 by 5 with no units given. What is its area?",
+      "sortOrder": 164,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Area #4 – Using Square Units and Abbreviations",
+      "videoUrl": "https://youtu.be/Fz1jFvD7vxk"
     }
   ],
   "tests": [
