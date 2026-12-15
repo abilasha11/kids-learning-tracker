@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.54",
+  "catalogVersion": "1.2.55",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2396,6 +2396,21 @@
       "subjectLevel": "Grade 3",
       "title": "Measurement #7 – Units of Time: Multiply to Convert",
       "videoUrl": "https://youtu.be/dDfGimtI8kQ"
+    },
+    {
+      "a1": "1/4 — one of four equal pieces, a quarter of the way from 0 to 1.",
+      "a2": "3/4 — three of four equal pieces, three quarters of the way from 0 to 1.",
+      "chapter": "Fractions",
+      "id": 160,
+      "lessonNo": 1,
+      "profileKey": "grade2",
+      "q1": "Write 1 ÷ 4 as a fraction. Where does it go on a number line from 0 to 1?",
+      "q2": "Write 3 ÷ 4 as a fraction. Where does it go on a number line from 0 to 1?",
+      "sortOrder": 137,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Fractions #1 – Fractions Are Numbers",
+      "videoUrl": "https://youtu.be/ET5Po2gBuMw"
     }
   ],
   "tests": [
