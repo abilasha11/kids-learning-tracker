@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.80",
+  "catalogVersion": "1.2.81",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2786,6 +2786,21 @@
       "subjectLevel": "Grade 3",
       "title": "Estimation #9 – Trapping a Sum Between Two Hundreds",
       "videoUrl": "https://youtu.be/Orpqpx4g8PQ"
+    },
+    {
+      "a1": "15 square centimeters (3 × 5).",
+      "a2": "24 square centimeters (4 × 6).",
+      "chapter": "Area",
+      "id": 186,
+      "lessonNo": 3,
+      "profileKey": "grade2",
+      "q1": "A label is 3 cm tall and 5 cm wide. What is its area?",
+      "q2": "A photo is 4 cm tall and 6 cm wide. What is its area?",
+      "sortOrder": 163,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Area #3 – Measuring Area in Square Centimeters",
+      "videoUrl": "https://youtu.be/iEPMCITr_YU"
     }
   ],
   "tests": [
