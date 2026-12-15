@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.32",
+  "catalogVersion": "1.2.33",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2066,6 +2066,21 @@
       "subjectLevel": "Grade 3",
       "title": "Variables #2 – Evaluating Expressions by Replacing the Letter",
       "videoUrl": "https://youtu.be/I-ajkR2nceE"
+    },
+    {
+      "a1": "37 (7×5 + 2 = 35 + 2 = 37).",
+      "a2": "No — 23 (7×3 + 2 = 21 + 2 = 23). Same expression, different value, different answer.",
+      "chapter": "Variables",
+      "id": 138,
+      "lessonNo": 3,
+      "profileKey": "grade2",
+      "q1": "Evaluate 7 × b + 2 when b = 5.",
+      "q2": "Evaluate 7 × b + 2 when b = 3. Will the answer still be 37?",
+      "sortOrder": 115,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Variables #3 – Same Expression, Different Values",
+      "videoUrl": "https://youtu.be/WkEuiPZokP0"
     }
   ],
   "tests": [
