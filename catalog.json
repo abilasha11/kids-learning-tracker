@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.56",
+  "catalogVersion": "1.2.57",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2426,6 +2426,21 @@
       "subjectLevel": "Grade 3",
       "title": "Fractions #2 – Comparing Unit Fractions on a Number Line",
       "videoUrl": "https://youtu.be/yQZPIdilghA"
+    },
+    {
+      "a1": "20/5 = 20 ÷ 5 = 4.",
+      "a2": "42/7 = 42 ÷ 7 = 6.",
+      "chapter": "Fractions",
+      "id": 162,
+      "lessonNo": 3,
+      "profileKey": "grade2",
+      "q1": "Write 20/5 as a whole number.",
+      "q2": "Write 42/7 as a whole number.",
+      "sortOrder": 139,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Fractions #3 – Fractions That Equal Whole Numbers",
+      "videoUrl": "https://youtu.be/uOEDCkIcZBw"
     }
   ],
   "tests": [
