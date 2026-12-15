@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.50",
+  "catalogVersion": "1.2.51",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2336,6 +2336,21 @@
       "subjectLevel": "Grade 3",
       "title": "Measurement #3 – Units of Weight",
       "videoUrl": "https://youtu.be/wvQvv5WyaLY"
+    },
+    {
+      "a1": "96 fluid ounces (1 quart = 32 fl oz; 3 × 32 = 96).",
+      "a2": "2,250 milliliters (2 × 1,000 = 2,000; 2,000 + 250 = 2,250).",
+      "chapter": "Measurement",
+      "id": 156,
+      "lessonNo": 4,
+      "profileKey": "grade2",
+      "q1": "3 quarts of lemonade — how many fluid ounces?",
+      "q2": "A bottle holds 2 liters 250 milliliters. How many milliliters is that?",
+      "sortOrder": 133,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Measurement #4 – Units of Volume and Capacity",
+      "videoUrl": "https://youtu.be/xu98TjqtryQ"
     }
   ],
   "tests": [
