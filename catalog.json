@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.59",
+  "catalogVersion": "1.2.60",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2471,6 +2471,21 @@
       "subjectLevel": "Grade 3",
       "title": "Fractions #5 – Comparing Fractions on a Number Line",
       "videoUrl": "https://youtu.be/-Xoo_p_SzTU"
+    },
+    {
+      "a1": "3/4 = 6/8.",
+      "a2": "1/3 = 2/6 and 2/3 = 4/6.",
+      "chapter": "Fractions",
+      "id": 165,
+      "lessonNo": 6,
+      "profileKey": "grade2",
+      "q1": "Which fraction in eighths is equivalent to 3/4?",
+      "q2": "Name two pairs of equivalent fractions: thirds on top, sixths below.",
+      "sortOrder": 142,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Fractions #6 – Equivalent Fractions on a Number Line",
+      "videoUrl": "https://youtu.be/GPgBlIpu8oc"
     }
   ],
   "tests": [
