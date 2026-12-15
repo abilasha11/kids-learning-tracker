@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.75",
+  "catalogVersion": "1.2.76",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2711,6 +2711,21 @@
       "subjectLevel": "Grade 3",
       "title": "Estimation #4 – Round First, Then Compute",
       "videoUrl": "https://youtu.be/yw_qky_mEPE"
+    },
+    {
+      "a1": "Yes — estimate is about 4,100.",
+      "a2": "No — estimate is about 60,000 (actual 63,756).",
+      "chapter": "Estimation",
+      "id": 181,
+      "lessonNo": 5,
+      "profileKey": "grade2",
+      "q1": "Is this reasonable? 1,847 + 2,265 = 4,112",
+      "q2": "Is this reasonable? 63 × 1,012 = 7,756",
+      "sortOrder": 158,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Estimation #5 – Is That Answer Reasonable?",
+      "videoUrl": "https://youtu.be/jeQfWKFmCQ4"
     }
   ],
   "tests": [
