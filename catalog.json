@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.46",
+  "catalogVersion": "1.2.47",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2276,6 +2276,21 @@
       "subjectLevel": "Grade 3",
       "title": "Division #9 – Add the Remainders",
       "videoUrl": "https://youtu.be/pTCF1pGUDyE"
+    },
+    {
+      "a1": "1 left over (9÷5 remainder 4; 14÷5 remainder 4; 4 × 4 = 16; 16÷5 remainder 1).",
+      "a2": "1 left over (11÷6 remainder 5; 17÷6 remainder 5; 5 × 5 = 25; 25÷6 remainder 1).",
+      "chapter": "Division",
+      "id": 152,
+      "lessonNo": 10,
+      "profileKey": "grade2",
+      "q1": "9 trays of 14 muffins, packed in boxes of 5. How many left over?",
+      "q2": "11 packs of 17 cards, piles of 6. How many left over?",
+      "sortOrder": 129,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Division #10 – Multiply the Remainders",
+      "videoUrl": "https://youtu.be/zYXs0eCSh8M"
     }
   ],
   "tests": [
