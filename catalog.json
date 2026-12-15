@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.41",
+  "catalogVersion": "1.2.42",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2201,6 +2201,21 @@
       "subjectLevel": "Grade 3",
       "title": "Division #4 – Fact Wheels: Dividend, Divisor, and Quotient",
       "videoUrl": "https://youtu.be/lp9_9XtPZtc"
+    },
+    {
+      "a1": "70 (42 ÷ 6 = 7, scale up by ten; check 70 × 6 = 420).",
+      "a2": "60 (54 ÷ 9 = 6, scale up by ten; check 60 × 9 = 540).",
+      "chapter": "Division",
+      "id": 147,
+      "lessonNo": 5,
+      "profileKey": "grade2",
+      "q1": "420 ÷ 6 = ?",
+      "q2": "540 ÷ 9 = ?",
+      "sortOrder": 124,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Division #5 – Multiples of Ten: Scale a Fact You Know by Ten",
+      "videoUrl": "https://youtu.be/--PiiAq0x2I"
     }
   ],
   "tests": [
