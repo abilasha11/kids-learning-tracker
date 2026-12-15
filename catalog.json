@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.73",
+  "catalogVersion": "1.2.74",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2681,6 +2681,21 @@
       "subjectLevel": "Grade 3",
       "title": "Estimation #2 – Rounding to the Nearest Ten",
       "videoUrl": "https://youtu.be/ti7Hi0_BEM8"
+    },
+    {
+      "a1": "About 9.",
+      "a2": "About 9 (exactly half rounds up).",
+      "chapter": "Estimation",
+      "id": 179,
+      "lessonNo": 3,
+      "profileKey": "grade2",
+      "q1": "Round 9 3/10 to the nearest whole number.",
+      "q2": "Round 8 3/6 to the nearest whole number.",
+      "sortOrder": 156,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Estimation #3 – Rounding Fractions to the Nearest Whole Number",
+      "videoUrl": "https://youtu.be/ODmMdKC74pU"
     }
   ],
   "tests": [
