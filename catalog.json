@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.57",
+  "catalogVersion": "1.2.58",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2441,6 +2441,21 @@
       "subjectLevel": "Grade 3",
       "title": "Fractions #3 – Fractions That Equal Whole Numbers",
       "videoUrl": "https://youtu.be/uOEDCkIcZBw"
+    },
+    {
+      "a1": "4/5 — four jumps of 1/5.",
+      "a2": "5/8 — five jumps of 1/8.",
+      "chapter": "Fractions",
+      "id": 163,
+      "lessonNo": 4,
+      "profileKey": "grade2",
+      "q1": "A number line 0 to 1 is split into 5 equal pieces, dot at the end of the 4th piece. What fraction is the dot?",
+      "q2": "A number line 0 to 1 is split into 8 equal pieces, dot at the end of the 5th piece. What fraction is the dot?",
+      "sortOrder": 140,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Fractions #4 – Finding a Fraction on a Number Line",
+      "videoUrl": "https://youtu.be/MR65Jiu_7uM"
     }
   ],
   "tests": [
