@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.35",
+  "catalogVersion": "1.2.36",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2111,6 +2111,21 @@
       "subjectLevel": "Grade 3",
       "title": "Variables #5 – Translating Sentences into Equations",
       "videoUrl": "https://youtu.be/sfwG0b_n8j0"
+    },
+    {
+      "a1": "Leo is 8 (x + (x + 4) = 20, so x + x = 16; Maya is 12; 8 + 12 = 20).",
+      "a2": "Maya has 9 (m + (m + 6) = 24, so m + m = 18; Sam has 15; 9 + 15 = 24).",
+      "chapter": "Variables",
+      "id": 141,
+      "lessonNo": 6,
+      "profileKey": "grade2",
+      "q1": "Maya is 4 years older than Leo. Together their ages add to 20. How old is Leo?",
+      "q2": "Sam has 6 more marbles than Maya. Together they have 24 marbles. How many does Maya have?",
+      "sortOrder": 118,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Variables #6 – Using One Variable for Two People",
+      "videoUrl": "https://youtu.be/odPWEsvPKA0"
     }
   ],
   "tests": [
