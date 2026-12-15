@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.51",
+  "catalogVersion": "1.2.52",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2351,6 +2351,21 @@
       "subjectLevel": "Grade 3",
       "title": "Measurement #4 – Units of Volume and Capacity",
       "videoUrl": "https://youtu.be/xu98TjqtryQ"
+    },
+    {
+      "a1": "About 86°F — warmer than a comfortable room (23°C / 73°F).",
+      "a2": "About 10°C — chilly, wear a jacket.",
+      "chapter": "Measurement",
+      "id": 157,
+      "lessonNo": 5,
+      "profileKey": "grade2",
+      "q1": "Outside is 30°C. About how many °F, and warmer or cooler than a comfortable room?",
+      "q2": "Morning is 50°F. About how many °C, and what should you wear?",
+      "sortOrder": 134,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Measurement #5 – Reading a Thermometer in Celsius and Fahrenheit",
+      "videoUrl": "https://youtu.be/dXiGYM7Mohc"
     }
   ],
   "tests": [
