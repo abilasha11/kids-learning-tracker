@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.76",
+  "catalogVersion": "1.2.77",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2726,6 +2726,21 @@
       "subjectLevel": "Grade 3",
       "title": "Estimation #5 – Is That Answer Reasonable?",
       "videoUrl": "https://youtu.be/jeQfWKFmCQ4"
+    },
+    {
+      "a1": "Overestimate (both rounded up; actual 1,786).",
+      "a2": "Underestimate (both rounded down; actual 10 13/20).",
+      "chapter": "Estimation",
+      "id": 182,
+      "lessonNo": 6,
+      "profileKey": "grade2",
+      "q1": "47 × 38 ≈ 50 × 40 = 2,000 — overestimate or underestimate?",
+      "q2": "6 2/5 + 4 1/4 ≈ 6 + 4 = 10 — overestimate or underestimate?",
+      "sortOrder": 159,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Estimation #6 – Overestimates and Underestimates",
+      "videoUrl": "https://youtu.be/EtEErzNqboA"
     }
   ],
   "tests": [
