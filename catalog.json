@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.40",
+  "catalogVersion": "1.2.41",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2186,6 +2186,21 @@
       "subjectLevel": "Grade 3",
       "title": "Division #3 – Using Multiplication Facts to Find the Missing Number",
       "videoUrl": "https://youtu.be/Jv6e9sC6Ico"
+    },
+    {
+      "a1": "5, because 35 ÷ 7 = 5 (7 × 5 = 35).",
+      "a2": "8, because 64 ÷ 8 = 8 (8 × 8 = 64).",
+      "chapter": "Division",
+      "id": 146,
+      "lessonNo": 4,
+      "profileKey": "grade2",
+      "q1": "Fact wheel: divisor 7, dividend 35. What is the quotient?",
+      "q2": "Fact wheel: divisor 8, dividend 64. What is the quotient?",
+      "sortOrder": 123,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Division #4 – Fact Wheels: Dividend, Divisor, and Quotient",
+      "videoUrl": "https://youtu.be/lp9_9XtPZtc"
     }
   ],
   "tests": [
