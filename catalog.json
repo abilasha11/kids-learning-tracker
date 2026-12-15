@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.71",
+  "catalogVersion": "1.2.72",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2651,6 +2651,21 @@
       "subjectLevel": "Grade 3",
       "title": "Fractions #17 – Make the Numerators Match to Compare",
       "videoUrl": "https://youtu.be/wXnPf9pZ4Nw"
+    },
+    {
+      "a1": "(1) Estimate. (2) Exact: 24 pencils.",
+      "a2": "(1) Estimate. (2) Exact: 12 stickers.",
+      "chapter": "Estimation",
+      "id": 177,
+      "lessonNo": 1,
+      "profileKey": "grade2",
+      "q1": "Estimate or exact: (1) How many leaves are on the big oak tree? (2) 24 students each need 1 pencil — how many pencils?",
+      "q2": "Estimate or exact: (1) How many grains of rice are in this big bag? (2) 2 stickers for each of 6 friends — how many stickers?",
+      "sortOrder": 154,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Estimation #1 – Estimate or Count Exactly?",
+      "videoUrl": "https://youtu.be/xHlxZVReYmY"
     }
   ],
   "tests": [
