@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.84",
+  "catalogVersion": "1.2.85",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2846,6 +2846,21 @@
       "subjectLevel": "Grade 3",
       "title": "Area #6 – Subtracting the Missing Part",
       "videoUrl": "https://youtu.be/bv_zgv6CLQU"
+    },
+    {
+      "a1": "15 square centimeters (5 × 6 ÷ 2).",
+      "a2": "36 square meters (8 × 9 ÷ 2).",
+      "chapter": "Area",
+      "id": 190,
+      "lessonNo": 7,
+      "profileKey": "grade2",
+      "q1": "A right triangle has legs 5 cm and 6 cm. What is its area?",
+      "q2": "A right triangle has legs 8 m and 9 m. What is its area?",
+      "sortOrder": 167,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Area #7 – A Triangle Is Half a Rectangle",
+      "videoUrl": "https://youtu.be/FhcWZ5SLUYk"
     }
   ],
   "tests": [
