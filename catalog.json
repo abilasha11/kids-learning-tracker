@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.74",
+  "catalogVersion": "1.2.75",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2696,6 +2696,21 @@
       "subjectLevel": "Grade 3",
       "title": "Estimation #3 – Rounding Fractions to the Nearest Whole Number",
       "videoUrl": "https://youtu.be/ODmMdKC74pU"
+    },
+    {
+      "a1": "About 15,000 (50 × 300).",
+      "a2": "12,000 (5,000 + 7,000).",
+      "chapter": "Estimation",
+      "id": 180,
+      "lessonNo": 4,
+      "profileKey": "grade2",
+      "q1": "Estimate 48 × 312.",
+      "q2": "Is 4,872 + 7,315 closer to 12,000 or to 120,000?",
+      "sortOrder": 157,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Estimation #4 – Round First, Then Compute",
+      "videoUrl": "https://youtu.be/yw_qky_mEPE"
     }
   ],
   "tests": [
