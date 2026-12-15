@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.79",
+  "catalogVersion": "1.2.80",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2771,6 +2771,21 @@
       "subjectLevel": "Grade 3",
       "title": "Estimation #8 – Estimating Division with Friendly Numbers",
       "videoUrl": "https://youtu.be/KVChlvZvCDA"
+    },
+    {
+      "a1": "Between 900 and 1,000 (exact 936).",
+      "a2": "Between 17,000 and 18,000 (exact 17,059).",
+      "chapter": "Estimation",
+      "id": 185,
+      "lessonNo": 9,
+      "profileKey": "grade2",
+      "q1": "Between which two consecutive multiples of 100 is 347 + 589?",
+      "q2": "Between which two consecutive multiples of 1,000 is 12,684 + 4,375?",
+      "sortOrder": 162,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Estimation #9 – Trapping a Sum Between Two Hundreds",
+      "videoUrl": "https://youtu.be/Orpqpx4g8PQ"
     }
   ],
   "tests": [
