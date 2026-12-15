@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.33",
+  "catalogVersion": "1.2.34",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2081,6 +2081,21 @@
       "subjectLevel": "Grade 3",
       "title": "Variables #3 – Same Expression, Different Values",
       "videoUrl": "https://youtu.be/WkEuiPZokP0"
+    },
+    {
+      "a1": "m + 11 (15 − 4 = 11; the variable stays).",
+      "a2": "a + 15 (9 + 6 = 15; the variable stays).",
+      "chapter": "Variables",
+      "id": 139,
+      "lessonNo": 4,
+      "profileKey": "grade2",
+      "q1": "Simplify m + 15 − 4.",
+      "q2": "Simplify a + 9 + 6.",
+      "sortOrder": 116,
+      "subject": "Math",
+      "subjectLevel": "Grade 3",
+      "title": "Variables #4 – Simplifying Expressions by Combining the Numbers",
+      "videoUrl": "https://youtu.be/j9Xt5FDQFtk"
     }
   ],
   "tests": [
