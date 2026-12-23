@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.88",
+  "catalogVersion": "1.2.89",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2891,6 +2891,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #1 – Living Sunlight",
       "videoUrl": "https://youtu.be/h9i9RiyHhrI"
+    },
+    {
+      "a1": "The cell wall. It surrounds the cell membrane and gives the plant cell its shape and structure.",
+      "a2": "Yes. Plants need air, water, sunlight, and nutrients, and the lettuce has all four. Soil is helpful but not required — that is hydroponics.",
+      "chapter": "Plants",
+      "id": 193,
+      "lessonNo": 2,
+      "profileKey": "grade2",
+      "q1": "Sam looks at leaf cells through a microscope. They are shaped like little rectangles with a stiff outer layer. What is that layer called, and what does it do?",
+      "q2": "Leo grows lettuce with roots in water with nutrients mixed in, with sunlight and air but no soil. Can it live and grow? Why?",
+      "sortOrder": 170,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #2 – Plant Cells and What Plants Need",
+      "videoUrl": "https://youtu.be/SpuP4ZvlIY0"
     }
   ],
   "tests": [
