@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.103",
+  "catalogVersion": "1.2.104",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3116,6 +3116,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #16 – Fruits, the Seed Containers",
       "videoUrl": "https://youtu.be/gnpUAPu3otQ"
+    },
+    {
+      "a1": "They are hitchhiking. The burrs' tiny hooks clung to you, and you carried the seeds to a new place, just like an animal's fur would.",
+      "a2": "With moisture and light, the forgotten acorn can sprout and grow into a new oak tree.",
+      "chapter": "Plants",
+      "id": 208,
+      "lessonNo": 17,
+      "profileKey": "grade2",
+      "q1": "You find prickly burrs stuck to your socks after a walk. How are those seeds traveling?",
+      "q2": "A squirrel buries an acorn and forgets all about it. What might happen to that acorn?",
+      "sortOrder": 185,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #17 – Seeds on the Move",
+      "videoUrl": "https://youtu.be/0jLcOfiUzp0"
     }
   ],
   "tests": [
