@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.100",
+  "catalogVersion": "1.2.101",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3071,6 +3071,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #13 – Angiosperms, the Seed Vessels",
       "videoUrl": "https://youtu.be/7oJsT3Gsg9A"
+    },
+    {
+      "a1": "Pollen must land on the sticky stigma of a pistil. That journey, from anther to stigma, is pollination.",
+      "a2": "Six is a multiple of three, so it is more likely a monocot. Dicot flower parts are often in multiples of four or five.",
+      "chapter": "Plants",
+      "id": 205,
+      "lessonNo": 14,
+      "profileKey": "grade2",
+      "q1": "Pollen starts on an anther. Where must it land for pollination?",
+      "q2": "A flower has six petals. Is it more likely a monocot or a dicot?",
+      "sortOrder": 182,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #14 – Flowers and Their Parts",
+      "videoUrl": "https://youtu.be/_BeubwO1VlI"
     }
   ],
   "tests": [
