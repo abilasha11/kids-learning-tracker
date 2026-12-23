@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.107",
+  "catalogVersion": "1.2.108",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3176,6 +3176,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #20 – Cacti and Other Succulents",
       "videoUrl": "https://youtu.be/lvj8z7j74Tw"
+    },
+    {
+      "a1": "It does both. Like other green plants, it makes food by photosynthesis, and the trapped insects give it extra nutrients.",
+      "a2": "The two leaf blades snap shut and the tooth-like points make a cage. Then the plant slowly digests the insect for extra nutrients.",
+      "chapter": "Plants",
+      "id": 212,
+      "lessonNo": 21,
+      "profileKey": "grade2",
+      "q1": "A Venus flytrap traps insects. Does it still make food from sunlight, or does it only eat insects?",
+      "q2": "An insect inside a Venus flytrap brushes two of the stiff trigger hairs. What happens next?",
+      "sortOrder": 189,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #21 – Carnivorous Plants",
+      "videoUrl": "https://youtu.be/MHhC1Uo7VhI"
     }
   ],
   "tests": [
