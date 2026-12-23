@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.96",
+  "catalogVersion": "1.2.97",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3011,6 +3011,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #9 – Conifers, the Cone-Bearers",
       "videoUrl": "https://youtu.be/00XT1DcKuas"
+    },
+    {
+      "a1": "The heartwood (core) is the oldest wood in the center and supports the tree. The sapwood around it transports water and nutrients from the roots.",
+      "a2": "Narrow rings mean the tree grew slowly in those years, perhaps because of drought, insects, too few nutrients, or too much competition for sunlight.",
+      "chapter": "Plants",
+      "id": 201,
+      "lessonNo": 10,
+      "profileKey": "grade2",
+      "q1": "Which part is the oldest wood in the center, and which part carries water and nutrients from the roots?",
+      "q2": "A tree has some very narrow rings. What might those narrow rings tell us?",
+      "sortOrder": 178,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #10 – Reading Tree Rings",
+      "videoUrl": "https://youtu.be/zpTmMjMJYJk"
     }
   ],
   "tests": [
