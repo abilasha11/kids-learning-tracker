@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.94",
+  "catalogVersion": "1.2.95",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2981,6 +2981,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #7 – Needles Are Leaves Too",
       "videoUrl": "https://youtu.be/mystAjDkMAg"
+    },
+    {
+      "a1": "Gymnosperm means naked seed. The seeds are not protected by a fruit; they sit out in the open, often on the scales of a cone.",
+      "a2": "Conifers, ginkgos, and cycads are gymnosperms today. Cycads are extremely toxic, especially their seeds, so we never eat them.",
+      "chapter": "Plants",
+      "id": 199,
+      "lessonNo": 8,
+      "profileKey": "grade2",
+      "q1": "What does gymnosperm mean, and where do its seeds sit?",
+      "q2": "Name one gymnosperm alive today. What is our safety rule for cycads?",
+      "sortOrder": 176,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #8 – Gymnosperms, the Naked Seeds",
+      "videoUrl": "https://youtu.be/m2S9DNlbDHQ"
     }
   ],
   "tests": [
