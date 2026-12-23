@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.108",
+  "catalogVersion": "1.2.109",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3191,6 +3191,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #21 – Carnivorous Plants",
       "videoUrl": "https://youtu.be/MHhC1Uo7VhI"
+    },
+    {
+      "a1": "It is a fruit. A fruit is the part of the plant that protects and surrounds the seeds, and a cucumber does exactly that. Tomatoes and peppers are fruits too.",
+      "a2": "No. Potatoes are nightshades and the leaves are poisonous. Only eat the part a trusted grown-up prepares for you, and never taste unknown plant parts.",
+      "chapter": "Plants",
+      "id": 213,
+      "lessonNo": 22,
+      "profileKey": "grade2",
+      "q1": "A cucumber holds seeds inside it. Scientifically speaking, is a cucumber a fruit or a vegetable?",
+      "q2": "A potato plant has green leaves and pretty flowers. Should you eat the leaves? What should you do?",
+      "sortOrder": 190,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #22 – The Plants We Eat: Fruits and Vegetables",
+      "videoUrl": "https://youtu.be/RK4ndJVKJAU"
     }
   ],
   "tests": [
