@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.95",
+  "catalogVersion": "1.2.96",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2996,6 +2996,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #8 – Gymnosperms, the Naked Seeds",
       "videoUrl": "https://youtu.be/m2S9DNlbDHQ"
+    },
+    {
+      "a1": "Conifer means cone-bearer. The seeds grow within cones, usually on the upper surfaces of the cone scales, with no fruit wrapping them.",
+      "a2": "The larch is the conifer, even though it loses its needles. Holly is a flowering plant that stays green, but it is not a conifer.",
+      "chapter": "Plants",
+      "id": 200,
+      "lessonNo": 9,
+      "profileKey": "grade2",
+      "q1": "What does conifer mean, and where do its seeds grow?",
+      "q2": "A larch drops its golden needles every fall, and a holly stays green all winter. Which one is the conifer?",
+      "sortOrder": 177,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #9 – Conifers, the Cone-Bearers",
+      "videoUrl": "https://youtu.be/00XT1DcKuas"
     }
   ],
   "tests": [
