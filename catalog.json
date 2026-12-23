@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.109",
+  "catalogVersion": "1.2.110",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3206,6 +3206,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #22 – The Plants We Eat: Fruits and Vegetables",
       "videoUrl": "https://youtu.be/RK4ndJVKJAU"
+    },
+    {
+      "a1": "They are seeds. Most of the grains we eat are the seeds of grass plants, which is why wheat and rice are called grains.",
+      "a2": "A nut is the hard-shelled fruit of certain plants. Walnuts, almonds, pecans, and hazelnuts are all nuts we use for food.",
+      "chapter": "Plants",
+      "id": 214,
+      "lessonNo": 23,
+      "profileKey": "grade2",
+      "q1": "A grain of rice and a kernel of wheat grow on grass plants. What part of the grass plant are they?",
+      "q2": "A walnut has a very hard shell. Scientifically speaking, what is a nut?",
+      "sortOrder": 191,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #23 – Grasses, Grains, Nuts, and Seeds We Eat",
+      "videoUrl": "https://youtu.be/G4OnAuEG08I"
     }
   ],
   "tests": [
