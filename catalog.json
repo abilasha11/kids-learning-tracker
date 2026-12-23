@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.110",
+  "catalogVersion": "1.2.111",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3221,6 +3221,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #23 – Grasses, Grains, Nuts, and Seeds We Eat",
       "videoUrl": "https://youtu.be/G4OnAuEG08I"
+    },
+    {
+      "a1": "It is an orchard. A farm that produces fruit or nuts is called an orchard; a vineyard is the farm that produces grapes.",
+      "a2": "Farming. The introduction of farming is called the neolithic revolution; growing crops and raising animals meant people did not have to follow herds and forage all day.",
+      "chapter": "Plants",
+      "id": 215,
+      "lessonNo": 24,
+      "profileKey": "grade2",
+      "q1": "A farm grows rows of apple trees and harvests lots of apples. Is it an orchard or a vineyard?",
+      "q2": "Long ago, people spent all day hunting and foraging just to survive. What big change gave people time for things like writing and art?",
+      "sortOrder": 192,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #24 – Farms, Orchards, and Gardens",
+      "videoUrl": "https://youtu.be/BaOOuHs8XEM"
     }
   ],
   "tests": [
