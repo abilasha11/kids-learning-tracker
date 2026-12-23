@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.102",
+  "catalogVersion": "1.2.103",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3101,6 +3101,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #15 – Pollinators",
       "videoUrl": "https://youtu.be/bC0rePL02xo"
+    },
+    {
+      "a1": "A tomato is a fruit. It developed from a flower's ovary and contains the seeds, even though we cook it like a vegetable.",
+      "a2": "Protection and dispersal. Fruit protects the seeds and helps them travel to a new place to grow.",
+      "chapter": "Plants",
+      "id": 207,
+      "lessonNo": 16,
+      "profileKey": "grade2",
+      "q1": "A tomato has seeds inside and grew from a flower. In science, is a tomato a fruit or a vegetable?",
+      "q2": "What are the two big jobs of a fruit?",
+      "sortOrder": 184,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #16 – Fruits, the Seed Containers",
+      "videoUrl": "https://youtu.be/gnpUAPu3otQ"
     }
   ],
   "tests": [
