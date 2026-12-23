@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.90",
+  "catalogVersion": "1.2.91",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2921,6 +2921,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #3 – The First Plants",
       "videoUrl": "https://youtu.be/4GRrBF8OI7g"
+    },
+    {
+      "a1": "The fern is vascular. It has special tissues inside that move water and food all through the plant, like tiny straws, and those tissues help support it so it can stand tall.",
+      "a2": "The spore in the damp, shady soil. Most plant spores need wet conditions to grow, so ferns and other spore plants are often found in damp areas.",
+      "chapter": "Plants",
+      "id": 195,
+      "lessonNo": 4,
+      "profileKey": "grade2",
+      "q1": "A tall fern does not need rain to splash on every leaf to get water. Why not?",
+      "q2": "Two fern spores land in two places. One lands on dry, sunny ground. The other lands in damp, shady soil. Which spore is more likely to grow into a new fern?",
+      "sortOrder": 172,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #4 – Spores and the First Tall Plants",
+      "videoUrl": "https://youtu.be/zMq_O_rfuQk"
     }
   ],
   "tests": [
