@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.97",
+  "catalogVersion": "1.2.98",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3026,6 +3026,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #10 – Reading Tree Rings",
       "videoUrl": "https://youtu.be/zpTmMjMJYJk"
+    },
+    {
+      "a1": "The inner bark is made of living cells. It carries sugar-filled sap from the leaves to other parts of the tree.",
+      "a2": "The tree can grow a callous over the wound, sealing it against disease and decay.",
+      "chapter": "Plants",
+      "id": 202,
+      "lessonNo": 11,
+      "profileKey": "grade2",
+      "q1": "Which bark layer is alive, and what does it carry?",
+      "q2": "A branch breaks and leaves a wound. How can the tree protect itself?",
+      "sortOrder": 179,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #11 – Bark, the Tree's Armor",
+      "videoUrl": "https://youtu.be/cC3EnxAdmvo"
     }
   ],
   "tests": [
