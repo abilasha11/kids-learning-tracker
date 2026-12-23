@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.92",
+  "catalogVersion": "1.2.93",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2951,6 +2951,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #5 – Roots and Stems",
       "videoUrl": "https://youtu.be/XYDALa0hJfY"
+    },
+    {
+      "a1": "Leaves are green because of chlorophyll, the green pigment stored in the chloroplasts inside leaf cells. Chlorophyll also helps the plant turn sunlight into energy during photosynthesis.",
+      "a2": "Fall days are shorter, so the plant breaks the chlorophyll down. When the green disappears, the leaf's true color shows. The orange was hiding under the green all along.",
+      "chapter": "Plants",
+      "id": 197,
+      "lessonNo": 6,
+      "profileKey": "grade2",
+      "q1": "Why are most leaves green in summer?",
+      "q2": "In fall, a green leaf turns orange. What happened to the chlorophyll, and where did the orange come from?",
+      "sortOrder": 174,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #6 – Leaves and Why They Change Color",
+      "videoUrl": "https://youtu.be/FVdE4R-RlXo"
     }
   ],
   "tests": [
