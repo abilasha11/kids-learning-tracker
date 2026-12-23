@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.87",
+  "catalogVersion": "1.2.88",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2876,6 +2876,21 @@
       "subjectLevel": "Grade 3",
       "title": "Area #8 – Base Times Height Divided by Two",
       "videoUrl": "https://youtu.be/NGquUftdx2I"
+    },
+    {
+      "a1": "The sunny windowsill sprout. Its leaves catch sunlight and do photosynthesis to make food; the dark sprout cannot make food and grows weak and pale.",
+      "a2": "From plants. During photosynthesis, leaves take in carbon dioxide and give out oxygen.",
+      "chapter": "Plants",
+      "id": 192,
+      "lessonNo": 1,
+      "profileKey": "grade2",
+      "q1": "Sam has two bean sprouts, both watered. One is on a sunny windowsill and one is in a dark cupboard. Which grows strong and green, and why?",
+      "q2": "Leo breathes fresh air under a big tree. Where did much of the oxygen in that breath come from?",
+      "sortOrder": 169,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #1 – Living Sunlight",
+      "videoUrl": "https://youtu.be/h9i9RiyHhrI"
     }
   ],
   "tests": [
