@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.99",
+  "catalogVersion": "1.2.100",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3056,6 +3056,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #12 – Evergreen vs Deciduous",
       "videoUrl": "https://youtu.be/_NYDTmhEgvw"
+    },
+    {
+      "a1": "Angiosperm means seed vessel. Its seeds are enclosed inside the flower's ovary, which can become a fruit that protects them.",
+      "a2": "Corn is a monocot, because mono means one. Dicots start with two seed leaves, like beans.",
+      "chapter": "Plants",
+      "id": 204,
+      "lessonNo": 13,
+      "profileKey": "grade2",
+      "q1": "What does angiosperm mean, and where are its seeds kept?",
+      "q2": "A corn plant starts with one seed leaf. Is corn a monocot or a dicot?",
+      "sortOrder": 181,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #13 – Angiosperms, the Seed Vessels",
+      "videoUrl": "https://youtu.be/7oJsT3Gsg9A"
     }
   ],
   "tests": [
