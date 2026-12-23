@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.89",
+  "catalogVersion": "1.2.90",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2906,6 +2906,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #2 – Plant Cells and What Plants Need",
       "videoUrl": "https://youtu.be/SpuP4ZvlIY0"
+    },
+    {
+      "a1": "Moss is non-vascular. It has no stems or support tissues to stand tall and no tissues to pull water up from underground, so water has to come to it and soak in through its surface.",
+      "a2": "It wakes up and grows again. Dry moss can go dormant and rest for a long time, then wake up when it becomes wet again.",
+      "chapter": "Plants",
+      "id": 194,
+      "lessonNo": 3,
+      "profileKey": "grade2",
+      "q1": "Leo finds low, flat moss in a damp, shady corner. It has no tall stem. Why does moss stay low, close to wet ground?",
+      "q2": "Sam's moss rests through a long, dry spell. Then rain soaks it, day after day. What happens to the moss?",
+      "sortOrder": 171,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #3 – The First Plants",
+      "videoUrl": "https://youtu.be/4GRrBF8OI7g"
     }
   ],
   "tests": [
