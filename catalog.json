@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.91",
+  "catalogVersion": "1.2.92",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2936,6 +2936,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #4 – Spores and the First Tall Plants",
       "videoUrl": "https://youtu.be/zMq_O_rfuQk"
+    },
+    {
+      "a1": "Roots hold the soil in place, so the rain does not wash it away. Roots also anchor each plant and absorb water and nutrients from the soil.",
+      "a2": "Xylem carries water up from the roots to the leaves. Phloem carries food from the leaves to the rest of the plant. That moving of fluids is called translocation.",
+      "chapter": "Plants",
+      "id": 196,
+      "lessonNo": 5,
+      "profileKey": "grade2",
+      "q1": "Rain is falling hard on a hillside. How do plant roots help the soil?",
+      "q2": "A leaf at the top of a plant needs water from the roots, and a root needs food from the leaf. Which tissue carries the water up, and which carries the food?",
+      "sortOrder": 173,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #5 – Roots and Stems",
+      "videoUrl": "https://youtu.be/XYDALa0hJfY"
     }
   ],
   "tests": [
