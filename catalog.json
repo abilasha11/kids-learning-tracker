@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.105",
+  "catalogVersion": "1.2.106",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3146,6 +3146,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #18 – Aquatic Plants",
       "videoUrl": "https://youtu.be/rGS9auqVN1k"
+    },
+    {
+      "a1": "It is a sedge. Sedges have edges: their stems are triangular and their leaves are flat.",
+      "a2": "It is a grass. Grasses have nodes all the way to the ground, and rushes are the round ones.",
+      "chapter": "Plants",
+      "id": 210,
+      "lessonNo": 19,
+      "profileKey": "grade2",
+      "q1": "You roll a plant stem between your fingers and feel three sharp edges. Its leaves are flat. Is it a grass, a rush, or a sedge?",
+      "q2": "A plant has a hollow stem with raised bumps called nodes all along it. Is it a grass, a rush, or a sedge?",
+      "sortOrder": 187,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #19 – Grasses, Rushes, and Sedges",
+      "videoUrl": "https://youtu.be/sAEXF3boNlA"
     }
   ],
   "tests": [
