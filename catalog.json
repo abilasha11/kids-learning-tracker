@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.106",
+  "catalogVersion": "1.2.107",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3161,6 +3161,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #19 – Grasses, Rushes, and Sedges",
       "videoUrl": "https://youtu.be/sAEXF3boNlA"
+    },
+    {
+      "a1": "The jade plant is a succulent, but it is not a cactus. Almost all cacti are succulents, but not all succulents are cacti.",
+      "a2": "Spines are modified leaves. They protect the water-filled stem from hungry animals and help shade and cool the cactus. We never touch them.",
+      "chapter": "Plants",
+      "id": 211,
+      "lessonNo": 20,
+      "profileKey": "grade2",
+      "q1": "A jade plant has thick, fleshy leaves that store water, but it has no spines. Is it a succulent? Is it a cactus?",
+      "q2": "The sharp spines on a cactus are modified parts of the plant. What part are they, and what job do they do?",
+      "sortOrder": 188,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #20 – Cacti and Other Succulents",
+      "videoUrl": "https://youtu.be/lvj8z7j74Tw"
     }
   ],
   "tests": [
