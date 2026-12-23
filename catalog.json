@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.101",
+  "catalogVersion": "1.2.102",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3086,6 +3086,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #14 – Flowers and Their Parts",
       "videoUrl": "https://youtu.be/_BeubwO1VlI"
+    },
+    {
+      "a1": "About 75 out of 100 flowering plants need animal pollinators to move their pollen.",
+      "a2": "Pollen sticks to the bee's body, then rubs off onto the next flower's stigma. That is pollination, and a seed can form.",
+      "chapter": "Plants",
+      "id": 206,
+      "lessonNo": 15,
+      "profileKey": "grade2",
+      "q1": "Out of 100 flowering plants, about how many need animals to move their pollen?",
+      "q2": "A bee brushes against an anther, then flies to another flower. What happens to the pollen?",
+      "sortOrder": 183,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #15 – Pollinators",
+      "videoUrl": "https://youtu.be/bC0rePL02xo"
     }
   ],
   "tests": [
