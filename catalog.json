@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.104",
+  "catalogVersion": "1.2.105",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3131,6 +3131,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #17 – Seeds on the Move",
       "videoUrl": "https://youtu.be/0jLcOfiUzp0"
+    },
+    {
+      "a1": "It is emergent. Emergent plants are rooted in shallow water and their tops emerge, or come up, out of the water.",
+      "a2": "Mangroves give animals oxygen, protection, and food. Without them, many animals could not live there.",
+      "chapter": "Plants",
+      "id": 209,
+      "lessonNo": 18,
+      "profileKey": "grade2",
+      "q1": "A cattail grows in shallow water and its tall top pokes up into the air. Which group is it: floating, submerged, or emergent?",
+      "q2": "Mangrove trees are called a keystone species. What three things do they give to animals?",
+      "sortOrder": 186,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #18 – Aquatic Plants",
+      "videoUrl": "https://youtu.be/rGS9auqVN1k"
     }
   ],
   "tests": [
