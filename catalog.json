@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.93",
+  "catalogVersion": "1.2.94",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -2966,6 +2966,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #6 – Leaves and Why They Change Color",
       "videoUrl": "https://youtu.be/FVdE4R-RlXo"
+    },
+    {
+      "a1": "Yes, needles are leaves. They capture sunlight and turn it into food, and they take in carbon dioxide and give out oxygen, just like broad leaves.",
+      "a2": "Needles have a thick, waxy coating that helps hold water. They can survive ice and snow, the wind pushes them less than big flat leaves, and they can stay on the tree for three to four years.",
+      "chapter": "Plants",
+      "id": 198,
+      "lessonNo": 7,
+      "profileKey": "grade2",
+      "q1": "Are pine needles really leaves? What job do they do?",
+      "q2": "Why are needles good for a cold, dry, snowy place?",
+      "sortOrder": 175,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #7 – Needles Are Leaves Too",
+      "videoUrl": "https://youtu.be/mystAjDkMAg"
     }
   ],
   "tests": [
