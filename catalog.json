@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.98",
+  "catalogVersion": "1.2.99",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3041,6 +3041,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #11 – Bark, the Tree's Armor",
       "videoUrl": "https://youtu.be/cC3EnxAdmvo"
+    },
+    {
+      "a1": "Deciduous means temporary, or to fall off. Leaf abscission is when a deciduous plant loses all of its leaves for part of the year.",
+      "a2": "Yes. Evergreens shed leaves or needles a little at a time, all through the year, so they seem green year-round and never lose them all at once.",
+      "chapter": "Plants",
+      "id": 203,
+      "lessonNo": 12,
+      "profileKey": "grade2",
+      "q1": "What does deciduous mean, and what is leaf abscission?",
+      "q2": "An evergreen tree drops some old needles on the ground. Is it still an evergreen? Why?",
+      "sortOrder": 180,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #12 – Evergreen vs Deciduous",
+      "videoUrl": "https://youtu.be/_NYDTmhEgvw"
     }
   ],
   "tests": [
