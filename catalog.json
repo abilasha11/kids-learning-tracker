@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.120",
+  "catalogVersion": "1.2.121",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3371,6 +3371,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #33 – Mold",
       "videoUrl": "https://youtu.be/rsRZnx70oZU"
+    },
+    {
+      "a1": "It is many, many yeast cells. Each yeast is a single tiny cell, too small to see without a microscope, so one little grain holds a whole crowd of them.",
+      "a2": "Warm and moist. Yeast thrives in a warm, moist environment, and it breaks down food, especially sugars in honey, molasses, nectar, and flour starch. Its tiny bubbles make the dough rise.",
+      "chapter": "Plants",
+      "id": 225,
+      "lessonNo": 34,
+      "profileKey": "grade2",
+      "q1": "One little grain of baker's yeast looks like one tiny speck. Is it one yeast cell, or many, many yeast cells?",
+      "q2": "A baker wants yeast to puff up bread dough. Should the dough sit somewhere warm and moist, or cold and dry? What does the yeast break down for food?",
+      "sortOrder": 202,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #34 – Yeast",
+      "videoUrl": "https://youtu.be/4b-uaVrk_sA"
     }
   ],
   "tests": [
