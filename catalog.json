@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.111",
+  "catalogVersion": "1.2.112",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3236,6 +3236,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #24 – Farms, Orchards, and Gardens",
       "videoUrl": "https://youtu.be/BaOOuHs8XEM"
+    },
+    {
+      "a1": "No. Never taste an unknown plant. You must be one hundred percent sure it is not poisonous, and a trusted adult must approve before you eat anything you forage.",
+      "a2": "Ask permission first, before you start. And even with permission, do not over-harvest: only take what you plan to use, and leave plenty behind.",
+      "chapter": "Plants",
+      "id": 216,
+      "lessonNo": 25,
+      "profileKey": "grade2",
+      "q1": "You find a berry that looks a lot like one in a picture, but you are not one hundred percent sure what it is. Should you taste it to check?",
+      "q2": "You find lots of nuts on land that belongs to someone else, and you have not asked permission. What should you do?",
+      "sortOrder": 193,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #25 – Foraging for Food Safely",
+      "videoUrl": "https://youtu.be/Of2hrhb9j_g"
     }
   ],
   "tests": [
