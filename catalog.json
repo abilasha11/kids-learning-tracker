@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.117",
+  "catalogVersion": "1.2.118",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3326,6 +3326,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #30 – Amazing Adaptations and Power Partnerships",
       "videoUrl": "https://youtu.be/gXQ7XYBmHes"
+    },
+    {
+      "a1": "No. Without chlorophyll, a fungus cannot do photosynthesis. It gets food by decomposing dead matter, or sometimes by living on a host.",
+      "a2": "Water and nutrients. The fungus uses its mycelium threads to capture them from far away and bring them close to the roots.",
+      "chapter": "Plants",
+      "id": 222,
+      "lessonNo": 31,
+      "profileKey": "grade2",
+      "q1": "A mushroom is not green and has no chlorophyll. Can it make its own food from sunlight like a plant?",
+      "q2": "A tree shares sugars with a fungus partner underground. What does the fungus bring back to the tree's roots?",
+      "sortOrder": 199,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #31 – The Fungi Kingdom",
+      "videoUrl": "https://youtu.be/0adGUsO9mHA"
     }
   ],
   "tests": [
