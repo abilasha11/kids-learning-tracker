@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.114",
+  "catalogVersion": "1.2.115",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3281,6 +3281,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #27 – Plants Are Homes",
       "videoUrl": "https://youtu.be/EOLJcFmIlWM"
+    },
+    {
+      "a1": "No. For a botanist, an herb is soft, not woody, and flowers and dies back to the ground each year. An herbalist counts any healing plant, even a tree.",
+      "a2": "No, never taste or use it. Many safe plants look like poisonous ones, and the wrong part or too much can make you sick. Leave it alone and ask a trusted grown-up or an expert.",
+      "chapter": "Plants",
+      "id": 219,
+      "lessonNo": 28,
+      "profileKey": "grade2",
+      "q1": "A big, woody tree helps people feel better, so an herbalist calls it an herb. Would a botanist call that tree an herb?",
+      "q2": "You find a plant that looks like a safe herb, but you are not one hundred percent sure. Should you taste it or use it on a scrape? What should you do?",
+      "sortOrder": 196,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #28 – Plants Can Heal",
+      "videoUrl": "https://youtu.be/89OOSKDihog"
     }
   ],
   "tests": [
