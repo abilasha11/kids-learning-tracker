@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.122",
+  "catalogVersion": "1.2.123",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3401,6 +3401,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #35 – Lichen",
       "videoUrl": "https://youtu.be/t-XaRKS88sQ"
+    },
+    {
+      "a1": "A bryologist studies mosses and liverworts. A mycologist studies fungi, like mushrooms, mold, and yeast.",
+      "a2": "A plant pathologist studies diseases in plants, so they could help the sick fern. A scientist who specializes in food crops and soil health could help the farmer. Pteridologists, who study ferns, might help too.",
+      "chapter": "Plants",
+      "id": 227,
+      "lessonNo": 36,
+      "profileKey": "grade2",
+      "q1": "A scientist studies mosses and liverworts. What is that scientist called, and who studies fungi?",
+      "q2": "A fern is sick, and a farmer wants healthy soil for food crops. Which two kinds of scientists could help?",
+      "sortOrder": 204,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #36 – Plant and Fungi Scientists",
+      "videoUrl": "https://youtu.be/4akEhq8lEUE"
     }
   ],
   "tests": [
@@ -5459,6 +5474,35 @@
       "subject": "Math",
       "subjectLevel": "Grade 3",
       "testKey": "grade2::Math::Estimation"
+    },
+    {
+      "chapter": "Plants",
+      "profileKey": "grade2",
+      "questions": [
+        {
+          "a": "Food (sugars) — photosynthesis. The green part of the leaf, chlorophyll, catches the sunlight.",
+          "q": "What do plants use sunlight, water, and air to make, and what is that process called?"
+        },
+        {
+          "a": "About 12 years old — one ring grows each year. Wide rings mean good growing years with plenty of rain and sun.",
+          "q": "A tree is cut down and you count 12 dark rings in its trunk. About how old was the tree, and what do wide rings tell you?"
+        },
+        {
+          "a": "Fungi have no chlorophyll and cannot make food from sunlight; they get food by decomposing dead matter or living on a host. They also reproduce with spores, not seeds.",
+          "q": "How is a fungus different from a plant? Name two differences."
+        },
+        {
+          "a": "No — never eat a mushroom you find. Many wild mushrooms are poisonous and can look like safe ones. Only eat mushrooms a parent or trusted adult has identified as safe.",
+          "q": "You find a pretty wild mushroom. Should you pick and eat it? Why or why not?"
+        },
+        {
+          "a": "Algae and a fungus. The algae photosynthesizes to make food; the fungus provides structure and strength and protects the team.",
+          "q": "Lichen is a team of two partners. Who are they, and what does each one do?"
+        }
+      ],
+      "subject": "Science",
+      "subjectLevel": null,
+      "testKey": "grade2::Science::Plants"
     }
   ]
 }
