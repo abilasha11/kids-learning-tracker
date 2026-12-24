@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.112",
+  "catalogVersion": "1.2.113",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3251,6 +3251,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #25 – Foraging for Food Safely",
       "videoUrl": "https://youtu.be/Of2hrhb9j_g"
+    },
+    {
+      "a1": "Plant fibers. Fibers are the thin, stringy parts of plants; people weave them into fabric and rope and press them into paper.",
+      "a2": "Amber is fossilized tree resin. The sticky resin hardened over a very long time and became a beautiful golden gem.",
+      "chapter": "Plants",
+      "id": 217,
+      "lessonNo": 26,
+      "profileKey": "grade2",
+      "q1": "Paper, rope, and shirts can all be made from plants. What part of the plant is used to make them?",
+      "q2": "A golden piece of amber in a necklace started as part of a tree long, long ago. What is amber?",
+      "sortOrder": 194,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #26 – Plants Are Handy",
+      "videoUrl": "https://youtu.be/HtoIAjIxQww"
     }
   ],
   "tests": [
