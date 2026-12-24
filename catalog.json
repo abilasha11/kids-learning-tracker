@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.115",
+  "catalogVersion": "1.2.116",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3296,6 +3296,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #28 – Plants Can Heal",
       "videoUrl": "https://youtu.be/89OOSKDihog"
+    },
+    {
+      "a1": "They are physical defenses. Spines, prickles, thorns, and stinging hairs are things you can see and feel, and they protect the plant by saying, please do not touch or nibble me.",
+      "a2": "It is a social defense. The plant and the ants help each other: food and shelter for the ants, protection for the plant. And remember, we watch plant defenses with our eyes and never touch.",
+      "chapter": "Plants",
+      "id": 220,
+      "lessonNo": 29,
+      "profileKey": "grade2",
+      "q1": "A cactus is covered in sharp spines, and a nettle has tiny stinging hairs. Are these physical, chemical, or social defenses?",
+      "q2": "An acacia tree gives ants food and a home, and the ants protect the tree. What kind of defense is this partnership?",
+      "sortOrder": 197,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #29 – Plants Can Hurt",
+      "videoUrl": "https://youtu.be/u3mYS-xa4AU"
     }
   ],
   "tests": [
