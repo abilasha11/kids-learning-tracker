@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.116",
+  "catalogVersion": "1.2.117",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3311,6 +3311,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #29 – Plants Can Hurt",
       "videoUrl": "https://youtu.be/u3mYS-xa4AU"
+    },
+    {
+      "a1": "Growing short protects it from strong wind. Thick, waxy leaves and hairy stems help hold water and stay protected, and the long taproot anchors it in rocky soil and reaches deep water.",
+      "a2": "Bouncing back and continuing. The eucalyptus survives, regenerates quickly, and uses fire as the trigger to release its seeds so new eucalyptus trees can grow.",
+      "chapter": "Plants",
+      "id": 221,
+      "lessonNo": 30,
+      "profileKey": "grade2",
+      "q1": "A tiny mountain plant grows short, has thick waxy leaves, hairy stems, and a very long taproot. How do these adaptations help it?",
+      "q2": "After a wildfire, a eucalyptus tree grows back quickly, and fire helps its tough fruits release seeds. What superpower is that?",
+      "sortOrder": 198,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #30 – Amazing Adaptations and Power Partnerships",
+      "videoUrl": "https://youtu.be/gXQ7XYBmHes"
     }
   ],
   "tests": [
