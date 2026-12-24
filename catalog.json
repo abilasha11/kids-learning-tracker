@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.118",
+  "catalogVersion": "1.2.119",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3341,6 +3341,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #31 – The Fungi Kingdom",
       "videoUrl": "https://youtu.be/0adGUsO9mHA"
+    },
+    {
+      "a1": "They are the gills. The mushroom's spores are kept tucked away between the gills until it is time for them to leave and drift away.",
+      "a2": "No, never eat a mushroom you find. Many wild mushrooms are poisonous and can look like safe ones. Look with your eyes, leave it growing, and only eat mushrooms a parent or trusted adult has identified as safe.",
+      "chapter": "Plants",
+      "id": 223,
+      "lessonNo": 32,
+      "profileKey": "grade2",
+      "q1": "Look under a mushroom's cap. What are the frilled, folded pieces called, and what is tucked between them?",
+      "q2": "You find a pretty wild mushroom that looks just like one from the store. Can you pick it and eat it? What should you do?",
+      "sortOrder": 200,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #32 – Mushrooms",
+      "videoUrl": "https://youtu.be/JbIy_HumCuQ"
     }
   ],
   "tests": [
