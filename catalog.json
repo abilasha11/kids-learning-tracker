@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.119",
+  "catalogVersion": "1.2.120",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3356,6 +3356,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #32 – Mushrooms",
       "videoUrl": "https://youtu.be/JbIy_HumCuQ"
+    },
+    {
+      "a1": "They are called spores. Mold spores live in the air, millions of them around us all the time, and when they land on damp food they can grow into a fuzzy mold patch.",
+      "a2": "No, do not eat it. Eating moldy food can be very unsafe, and some molds are dangerous or make people allergic. Tell a grown-up and let them throw it away.",
+      "chapter": "Plants",
+      "id": 224,
+      "lessonNo": 33,
+      "profileKey": "grade2",
+      "q1": "Mold is made of tiny cells, and millions of them float in the air around us all the time. What are those tiny cells called?",
+      "q2": "You open your lunchbox and your sandwich has a fuzzy green patch of mold on it. Should you eat around the patch? What should you do?",
+      "sortOrder": 201,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #33 – Mold",
+      "videoUrl": "https://youtu.be/rsRZnx70oZU"
     }
   ],
   "tests": [
