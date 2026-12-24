@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.121",
+  "catalogVersion": "1.2.122",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3386,6 +3386,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #34 – Yeast",
       "videoUrl": "https://youtu.be/4b-uaVrk_sA"
+    },
+    {
+      "a1": "The algae photosynthesizes: it uses sunlight to make food for the whole partnership, while the fungus holds the team together and protects it.",
+      "a2": "Lots of healthy lichen is a sign the air is very clean, because lichen is sensitive to air pollution. The flat, crusty type is crustose; the leafy type is foliose and the bushy type is fruticose.",
+      "chapter": "Plants",
+      "id": 226,
+      "lessonNo": 35,
+      "profileKey": "grade2",
+      "q1": "In a lichen team, the fungus provides the structure and strength. What job does the algae do?",
+      "q2": "You find lots of healthy lichen growing on the trees and rocks in a forest. What might that tell you about the air there, and what is the flat, crusty type of lichen called?",
+      "sortOrder": 203,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #35 – Lichen",
+      "videoUrl": "https://youtu.be/t-XaRKS88sQ"
     }
   ],
   "tests": [
