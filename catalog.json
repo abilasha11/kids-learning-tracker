@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.113",
+  "catalogVersion": "1.2.114",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3266,6 +3266,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #26 – Plants Are Handy",
       "videoUrl": "https://youtu.be/HtoIAjIxQww"
+    },
+    {
+      "a1": "Often the animal disappears, too. That is habitat loss, one of the main causes of species endangerment and extinction. Protecting plant homes protects the animals.",
+      "a2": "The rabbit can hide in the grass or brambles. Plants give protection: a living hiding place where predators cannot easily see or reach it.",
+      "chapter": "Plants",
+      "id": 218,
+      "lessonNo": 27,
+      "profileKey": "grade2",
+      "q1": "Many animals depend on one special plant for shelter, protection, and food. If that plant home disappears, what often happens to the animal?",
+      "q2": "A rabbit hears a predator nearby. How can thick meadow grass or a tangle of brambles help the rabbit?",
+      "sortOrder": 195,
+      "subject": "Science",
+      "subjectLevel": null,
+      "title": "G2 Science | Plants #27 – Plants Are Homes",
+      "videoUrl": "https://youtu.be/EOLJcFmIlWM"
     }
   ],
   "tests": [
