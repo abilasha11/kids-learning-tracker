@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.148",
+ "catalogVersion": "1.2.149",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "lessons": [
   {
@@ -3751,6 +3751,21 @@
    "subjectLevel": "Grade 1",
    "title": "G1 Tamil | E Ae Ai #4 – Rat Ant Buffalo",
    "videoUrl": "https://youtu.be/TkBu1QQaeiQ"
+  },
+  {
+   "a1": "ஒட்டகம் ஒ எழுத்தில், ஓநாய் ஓ எழுத்தில் தொடங்குகிறது.",
+   "a2": "ஔவையார் ஔ எழுத்தில் தொடங்குகிறது. எஃகு சொல்லில் ஃ நடுவில் வருகிறது.",
+   "chapter": "O Oo Au",
+   "id": 251,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "ஒட்டகம் என்ற சொல் எந்த எழுத்தில் தொடங்குகிறது? ஓநாய் என்ற சொல் எந்த எழுத்தில் தொடங்குகிறது?",
+   "q2": "ஔவையார் என்ற சொல் எந்த எழுத்தில் தொடங்குகிறது?",
+   "sortOrder": 228,
+   "subject": "Tamil",
+   "subjectLevel": "Grade 1",
+   "title": "G1 Tamil | O Oo Au #5 – Camel Wolf Avvaiyar",
+   "videoUrl": "https://youtu.be/5rnSVxKDXKg"
   }
  ],
  "profiles": [
