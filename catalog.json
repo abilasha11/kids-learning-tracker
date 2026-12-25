@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.128",
+  "catalogVersion": "1.2.129",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3461,6 +3461,21 @@
       "subjectLevel": null,
       "title": "G2 Tamil | Aa Varisai #3 – Long Aa Sounds",
       "videoUrl": "https://youtu.be/pUPyh7ZVwNE"
+    },
+    {
+      "a1": "கிளி என்ற சொல்லில் கி வருகிறது. மணி என்ற சொல்லில் ணி வருகிறது.",
+      "a2": "க் உடன் இ சேர்ந்தால் கி வரும். இருபத்தி ஐந்துக்கு அடுத்த எண் இருபத்தி ஆறு.",
+      "chapter": "I Varisai",
+      "id": 231,
+      "lessonNo": 1,
+      "profileKey": "grade2",
+      "q1": "கிளி என்ற சொல்லில் எந்த இ வரிசை எழுத்து வருகிறது? மணி என்ற சொல்லில் எந்த இ வரிசை எழுத்து வருகிறது?",
+      "q2": "க் உடன் இ சேர்ந்தால் என்ன எழுத்து வரும்? இருபத்தி ஐந்துக்கு அடுத்த எண் என்ன?",
+      "sortOrder": 208,
+      "subject": "Tamil",
+      "subjectLevel": null,
+      "title": "G2 Tamil | I Varisai #4 – School Bell and Short I Sounds",
+      "videoUrl": "https://youtu.be/3l4e16E_skg"
     }
   ],
   "tests": [
