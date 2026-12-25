@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.133",
+  "catalogVersion": "1.2.134",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "lessons": [
     {
@@ -3526,6 +3526,21 @@
       "subjectLevel": null,
       "title": "G2 Tamil | U Varisai #8 – Describing Words and Colours",
       "videoUrl": "https://youtu.be/hPQDvcvWTG8"
+    },
+    {
+      "a1": "துண்டு என்ற சொல்லில் து வருகிறது. நுங்கு என்ற சொல்லில் நு வருகிறது.",
+      "a2": "ல் உடன் உ சேர்ந்தால் லு வரும். ஐம்பத்தி ஐந்துக்கு அடுத்த எண் ஐம்பத்தி ஆறு.",
+      "chapter": "U Varisai",
+      "id": 236,
+      "lessonNo": 3,
+      "profileKey": "grade2",
+      "q1": "துண்டு என்ற சொல்லில் எந்த உ வரிசை எழுத்து வருகிறது? நுங்கு என்ற சொல்லில் எந்த உ வரிசை எழுத்து வருகிறது?",
+      "q2": "ல் உடன் உ சேர்ந்தால் என்ன எழுத்து வரும்? ஐம்பத்தி ஐந்துக்கு அடுத்த எண் என்ன?",
+      "sortOrder": 213,
+      "subject": "Tamil",
+      "subjectLevel": null,
+      "title": "G2 Tamil | U Varisai #9 – True Happiness and Birds",
+      "videoUrl": "https://youtu.be/YZ_LTj6pGM8"
     }
   ],
   "profiles": [
