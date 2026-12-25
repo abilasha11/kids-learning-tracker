@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.147",
+ "catalogVersion": "1.2.148",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "lessons": [
   {
@@ -3736,6 +3736,21 @@
    "subjectLevel": "Grade 1",
    "title": "G1 Tamil | U Oo #3 – Numbers Caterpillar",
    "videoUrl": "https://youtu.be/tdd3MFI33b4"
+  },
+  {
+   "a1": "எலி எ எழுத்தில், ஏணி ஏ எழுத்தில் தொடங்குகிறது.",
+   "a2": "ஐந்து ஐ எழுத்தில் தொடங்குகிறது.",
+   "chapter": "E Ae Ai",
+   "id": 250,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "எலி என்ற சொல் எந்த எழுத்தில் தொடங்குகிறது? ஏணி என்ற சொல் எந்த எழுத்தில் தொடங்குகிறது?",
+   "q2": "ஐந்து என்ற சொல் எந்த எழுத்தில் தொடங்குகிறது?",
+   "sortOrder": 227,
+   "subject": "Tamil",
+   "subjectLevel": "Grade 1",
+   "title": "G1 Tamil | E Ae Ai #4 – Rat Ant Buffalo",
+   "videoUrl": "https://youtu.be/TkBu1QQaeiQ"
   }
  ],
  "profiles": [
