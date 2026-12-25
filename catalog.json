@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.135",
+  "catalogVersion": "1.2.136",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "lessons": [
     {
@@ -3556,6 +3556,21 @@
       "subjectLevel": null,
       "title": "G2 Tamil | Oo Varisai #10 – Action Words and Flowers",
       "videoUrl": "https://youtu.be/WvX4LSIZVGk"
+    },
+    {
+      "a1": "கூடு என்ற சொல்லில் கூ வருகிறது. முகமூடி என்ற சொல்லில் மூ வருகிறது.",
+      "a2": "ள் உடன் ஊ சேர்ந்தால் ளூ வரும். எழுபத்தி ஐந்துக்கு அடுத்த எண் எழுபத்தி ஆறு.",
+      "chapter": "Oo Varisai",
+      "id": 238,
+      "lessonNo": 2,
+      "profileKey": "grade2",
+      "q1": "கூடு என்ற சொல்லில் எந்த ஊ வரிசை எழுத்து வருகிறது? முகமூடி என்ற சொல்லில் எந்த ஊ வரிசை எழுத்து வருகிறது?",
+      "q2": "ள் உடன் ஊ சேர்ந்தால் என்ன எழுத்து வரும்? எழுபத்தி ஐந்துக்கு அடுத்த எண் என்ன?",
+      "sortOrder": 215,
+      "subject": "Tamil",
+      "subjectLevel": null,
+      "title": "G2 Tamil | Oo Varisai #11 – Come Rain and Nature",
+      "videoUrl": "https://youtu.be/9Fq5IGfHLlw"
     }
   ],
   "profiles": [
