@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.140",
+  "catalogVersion": "1.2.141",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "lessons": [
     {
@@ -3631,6 +3631,21 @@
       "subjectLevel": null,
       "title": "G2 Tamil | Ae Varisai #15 – Where Is It and Public Places",
       "videoUrl": "https://youtu.be/b6gKgccCqC4"
+    },
+    {
+      "a1": "மழை என்ற சொல்லில் ழை வருகிறது. குதிரை என்ற சொல்லில் ரை வருகிறது.",
+      "a2": "ல் உடன் ஐ சேர்ந்தால் லை வரும். மலை என்ற சொல்லில் லை வருகிறது.",
+      "chapter": "Ai Varisai",
+      "id": 243,
+      "lessonNo": 1,
+      "profileKey": "grade2",
+      "q1": "மழை என்ற சொல்லில் எந்த ஐ வரிசை எழுத்து வருகிறது? குதிரை என்ற சொல்லில் எந்த ஐ வரிசை எழுத்து வருகிறது?",
+      "q2": "ல் உடன் ஐ சேர்ந்தால் என்ன எழுத்து வரும்? மலை என்ற சொல்லில் எந்த ஐ வரிசை எழுத்து வருகிறது?",
+      "sortOrder": 220,
+      "subject": "Tamil",
+      "subjectLevel": null,
+      "title": "G2 Tamil | Ai Varisai #16 – Animal Book and Animals",
+      "videoUrl": "https://youtu.be/gNaOy6gIUUI"
     }
   ],
   "profiles": [
