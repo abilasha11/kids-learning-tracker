@@ -1,16 +1,6 @@
 {
-  "catalogVersion": "1.2.129",
+  "catalogVersion": "1.2.130",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
-  "profiles": [
-    {
-      "slug": "grade2",
-      "label": "Grade 2"
-    },
-    {
-      "slug": "grade5",
-      "label": "Grade 5"
-    }
-  ],
   "lessons": [
     {
       "a1": "573. Adding 10 changes only the tens digit: in 563 the tens digit is 6, and 6 tens becomes 7 tens. The 5 hundreds and the 3 ones stay the same.",
@@ -3476,6 +3466,31 @@
       "subjectLevel": null,
       "title": "G2 Tamil | I Varisai #4 – School Bell and Short I Sounds",
       "videoUrl": "https://youtu.be/3l4e16E_skg"
+    },
+    {
+      "a1": "மீன் என்ற சொல்லில் மீ வருகிறது. வீடு என்ற சொல்லில் வீ வருகிறது.",
+      "a2": "க் உடன் ஈ சேர்ந்தால் கீ வரும். சிங்கத்தின் வீடு குகை.",
+      "chapter": "Ee Varisai",
+      "id": 232,
+      "lessonNo": 1,
+      "profileKey": "grade2",
+      "q1": "மீன் என்ற சொல்லில் எந்த ஈ வரிசை எழுத்து வருகிறது? வீடு என்ற சொல்லில் எந்த ஈ வரிசை எழுத்து வருகிறது?",
+      "q2": "க் உடன் ஈ சேர்ந்தால் என்ன எழுத்து வரும்? சிங்கத்தின் வீடு எது?",
+      "sortOrder": 209,
+      "subject": "Tamil",
+      "subjectLevel": null,
+      "title": "G2 Tamil | Ee Varisai #5 – Animal Homes and Long Ee Sounds",
+      "videoUrl": "https://youtu.be/yhXk9qHO7sM"
+    }
+  ],
+  "profiles": [
+    {
+      "label": "Grade 2",
+      "slug": "grade2"
+    },
+    {
+      "label": "Grade 5",
+      "slug": "grade5"
     }
   ],
   "tests": [
