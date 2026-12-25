@@ -73,7 +73,7 @@ To update manually instead:
 That's it. Progress can never be wiped by an update, because progress is
 stored in `localStorage` **keyed by lesson id and test key** — new lessons
 simply appear as new, unfinished steps in the walk. (Catalog version in this
-release: **1.2.126**, generated from the Abby's Home School channel catalog,
+release: **1.2.127**, generated from the Abby's Home School channel catalog,
 Dec 9, 2026.)
 
 ## Privacy
