@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.123",
+  "catalogVersion": "1.2.124",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3416,6 +3416,21 @@
       "subjectLevel": null,
       "title": "G2 Science | Plants #36 – Plant and Fungi Scientists",
       "videoUrl": "https://youtu.be/4akEhq8lEUE"
+    },
+    {
+      "a1": "அணில் அ என்ற எழுத்தில் தொடங்குகிறது. ஆடு ஆ என்ற எழுத்தில் தொடங்குகிறது. அ குறுகிய ஒலி, ஆ நீண்ட ஒலி.",
+      "a2": "ஓநாய் நீண்ட ஒலியான ஓ என்ற எழுத்தில் தொடங்குகிறது. ஒட்டகம் குறுகிய ஒலியான ஒ என்ற எழுத்தில் தொடங்குகிறது.",
+      "chapter": "Uyir Ezhuthukal",
+      "id": 228,
+      "lessonNo": 1,
+      "profileKey": "grade2",
+      "q1": "அணில் எந்த எழுத்தில் தொடங்குகிறது? ஆடு எந்த எழுத்தில் தொடங்குகிறது?",
+      "q2": "ஒட்டகம், ஓநாய் — எந்தச் சொல் நீண்ட ஒலியில் தொடங்குகிறது?",
+      "sortOrder": 205,
+      "subject": "Tamil",
+      "subjectLevel": null,
+      "title": "G2 Tamil | Uyir Ezhuthukal #1 – Tamil Vowels",
+      "videoUrl": "https://youtu.be/GhtIP94J5e4"
     }
   ],
   "tests": [
