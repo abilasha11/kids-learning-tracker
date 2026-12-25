@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.124",
+  "catalogVersion": "1.2.125",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "profiles": [
     {
@@ -3431,6 +3431,21 @@
       "subjectLevel": null,
       "title": "G2 Tamil | Uyir Ezhuthukal #1 – Tamil Vowels",
       "videoUrl": "https://youtu.be/GhtIP94J5e4"
+    },
+    {
+      "a1": "அக்கா என்ற சொல்லில் க் வருகிறது. அம்மா என்ற சொல்லில் ம் வருகிறது.",
+      "a2": "க் உடன் அ சேர்ந்தால் க வரும். ப் உடன் அ சேர்ந்தால் ப வரும்.",
+      "chapter": "Mei Ezhuthukal",
+      "id": 229,
+      "lessonNo": 1,
+      "profileKey": "grade2",
+      "q1": "அக்கா என்ற சொல்லில் எந்த மெய் எழுத்து வருகிறது? அம்மா என்ற சொல்லில் எந்த மெய் எழுத்து வருகிறது?",
+      "q2": "க் உடன் அ சேர்ந்தால் என்ன எழுத்து வரும்? ப் உடன் அ சேர்ந்தால் என்ன எழுத்து வரும்?",
+      "sortOrder": 206,
+      "subject": "Tamil",
+      "subjectLevel": null,
+      "title": "G2 Tamil | Mei Ezhuthukal #2 – Tamil Consonants",
+      "videoUrl": "https://youtu.be/QObIAAx_Udo"
     }
   ],
   "tests": [
