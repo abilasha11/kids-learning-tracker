@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.145",
+ "catalogVersion": "1.2.146",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "lessons": [
   {
@@ -3706,6 +3706,21 @@
    "subjectLevel": "Grade 1",
    "title": "G1 Tamil | A Aa #1 – Relatives and First Letters",
    "videoUrl": "https://youtu.be/kApzhUGns5E"
+  },
+  {
+   "a1": "இலை இ எழுத்தில், ஈட்டி ஈ எழுத்தில் தொடங்குகிறது.",
+   "a2": "தோட்டத்தில் காய்கறிகள் வளர்கின்றன.",
+   "chapter": "I Ee",
+   "id": 248,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "இலை என்ற சொல் எந்த எழுத்தில் தொடங்குகிறது? ஈட்டி என்ற சொல் எந்த எழுத்தில் தொடங்குகிறது?",
+   "q2": "தோட்டத்தில் என்ன வளர்கிறது?",
+   "sortOrder": 225,
+   "subject": "Tamil",
+   "subjectLevel": "Grade 1",
+   "title": "G1 Tamil | I Ee #2 – Vegetable Garden",
+   "videoUrl": "https://youtu.be/BZWrbkF5PMo"
   }
  ],
  "profiles": [
