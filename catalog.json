@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.139",
+  "catalogVersion": "1.2.140",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "lessons": [
     {
@@ -3616,6 +3616,21 @@
       "subjectLevel": null,
       "title": "G2 Tamil | E Varisai #14 – Grow a Plant and Fruits",
       "videoUrl": "https://youtu.be/6HLDXofHXBw"
+    },
+    {
+      "a1": "சேவல் என்ற சொல்லில் சே வருகிறது. மேகம் என்ற சொல்லில் மே வருகிறது.",
+      "a2": "வ் உடன் ஏ சேர்ந்தால் வே வரும். வேடன் என்ற சொல்லில் வே வருகிறது.",
+      "chapter": "Ae Varisai",
+      "id": 242,
+      "lessonNo": 1,
+      "profileKey": "grade2",
+      "q1": "சேவல் என்ற சொல்லில் எந்த ஏ வரிசை எழுத்து வருகிறது? மேகம் என்ற சொல்லில் எந்த ஏ வரிசை எழுத்து வருகிறது?",
+      "q2": "வ் உடன் ஏ சேர்ந்தால் என்ன எழுத்து வரும்? வேடன் என்ற சொல்லில் எந்த ஏ வரிசை எழுத்து வருகிறது?",
+      "sortOrder": 219,
+      "subject": "Tamil",
+      "subjectLevel": null,
+      "title": "G2 Tamil | Ae Varisai #15 – Where Is It and Public Places",
+      "videoUrl": "https://youtu.be/b6gKgccCqC4"
     }
   ],
   "profiles": [
