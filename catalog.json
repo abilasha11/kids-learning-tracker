@@ -1,5 +1,5 @@
 {
- "catalogVersion": "1.2.144",
+ "catalogVersion": "1.2.145",
  "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
  "lessons": [
   {
@@ -3691,6 +3691,21 @@
    "subjectLevel": null,
    "title": "G2 Tamil | Au Varisai #19 – What I Did Yesterday and Time",
    "videoUrl": "https://youtu.be/KhMnAPPex_s"
+  },
+  {
+   "a1": "அணில் அ எழுத்தில், ஆடு ஆ எழுத்தில் தொடங்குகிறது.",
+   "a2": "வீடு என்றால் house.",
+   "chapter": "A Aa",
+   "id": 247,
+   "lessonNo": 1,
+   "profileKey": "grade2",
+   "q1": "அணில் என்ற சொல் எந்த எழுத்தில் தொடங்குகிறது? ஆடு என்ற சொல் எந்த எழுத்தில் தொடங்குகிறது?",
+   "q2": "வீடு என்ற சொல்லுக்கு என்ன பொருள்?",
+   "sortOrder": 224,
+   "subject": "Tamil",
+   "subjectLevel": "Grade 1",
+   "title": "G1 Tamil | A Aa #1 – Relatives and First Letters",
+   "videoUrl": "https://youtu.be/kApzhUGns5E"
   }
  ],
  "profiles": [
