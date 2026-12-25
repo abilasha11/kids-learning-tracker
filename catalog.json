@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.142",
+  "catalogVersion": "1.2.143",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "lessons": [
     {
@@ -3661,6 +3661,21 @@
       "subjectLevel": null,
       "title": "G2 Tamil | O Varisai #17 – Whose Shirt and Clothes",
       "videoUrl": "https://youtu.be/pCyHu8O4HWE"
+    },
+    {
+      "a1": "ரோசாப்பூ என்ற சொல்லில் ரோ வருகிறது. சோளம் என்ற சொல்லில் சோ வருகிறது.",
+      "a2": "த் உடன் ஓ சேர்ந்தால் தோ வரும். தொண்ணூற்றி ஒன்பதுக்கு அடுத்த எண் நூறு (100).",
+      "chapter": "Oo Varisai",
+      "id": 245,
+      "lessonNo": 4,
+      "profileKey": "grade2",
+      "q1": "ரோசாப்பூ என்ற சொல்லில் எந்த ஓ வரிசை எழுத்து வருகிறது? சோளம் என்ற சொல்லில் எந்த ஓ வரிசை எழுத்து வருகிறது?",
+      "q2": "இத் உடன் ஓ சேர்ந்தால் என்ன எழுத்து வரும்? தொண்ணூற்றி ஒன்பதுக்கு அடுத்த எண் என்ன?",
+      "sortOrder": 222,
+      "subject": "Tamil",
+      "subjectLevel": null,
+      "title": "G2 Tamil | Oo Varisai #18 – My Day and Transport",
+      "videoUrl": "https://youtu.be/qRlWQAx9-8Y"
     }
   ],
   "profiles": [
