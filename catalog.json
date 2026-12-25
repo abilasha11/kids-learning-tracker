@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.138",
+  "catalogVersion": "1.2.139",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "lessons": [
     {
@@ -3601,6 +3601,21 @@
       "subjectLevel": null,
       "title": "G2 Tamil | Review #13 – Numbers 31 to 90 and U Oo Sounds",
       "videoUrl": "https://youtu.be/iQIQ0LKcXnY"
+    },
+    {
+      "a1": "செடி என்ற சொல்லில் செ வருகிறது. பெட்டி என்ற சொல்லில் பெ வருகிறது.",
+      "a2": "வ் உடன் எ சேர்ந்தால் வெ வரும். வெங்காயம் என்ற சொல்லில் வெ வருகிறது.",
+      "chapter": "E Varisai",
+      "id": 241,
+      "lessonNo": 1,
+      "profileKey": "grade2",
+      "q1": "செடி என்ற சொல்லில் எந்த எ வரிசை எழுத்து வருகிறது? பெட்டி என்ற சொல்லில் எந்த எ வரிசை எழுத்து வருகிறது?",
+      "q2": "வ் உடன் எ சேர்ந்தால் என்ன எழுத்து வரும்? வெங்காயம் என்ற சொல்லில் எந்த எ வரிசை எழுத்து வருகிறது?",
+      "sortOrder": 218,
+      "subject": "Tamil",
+      "subjectLevel": null,
+      "title": "G2 Tamil | E Varisai #14 – Grow a Plant and Fruits",
+      "videoUrl": "https://youtu.be/6HLDXofHXBw"
     }
   ],
   "profiles": [
