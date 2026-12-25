@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.131",
+  "catalogVersion": "1.2.132",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "lessons": [
     {
@@ -3496,6 +3496,21 @@
       "subjectLevel": null,
       "title": "G2 Tamil | Review #6 – Family, Body Parts and Numbers 1 to 30",
       "videoUrl": "https://youtu.be/82TmyTzp_x8"
+    },
+    {
+      "a1": "பசு என்ற சொல்லில் சு வருகிறது. புறா என்ற சொல்லில் பு வருகிறது.",
+      "a2": "வ் உடன் உ சேர்ந்தால் வு வரும். முப்பத்தி ஐந்துக்கு அடுத்த எண் முப்பத்தி ஆறு.",
+      "chapter": "U Varisai",
+      "id": 234,
+      "lessonNo": 1,
+      "profileKey": "grade2",
+      "q1": "பசு என்ற சொல்லில் எந்த உ வரிசை எழுத்து வருகிறது? புறா என்ற சொல்லில் எந்த எழுத்து வருகிறது?",
+      "q2": "வ் உடன் உ சேர்ந்தால் என்ன எழுத்து வரும்? முப்பத்தி ஐந்துக்கு அடுத்த எண் என்ன?",
+      "sortOrder": 211,
+      "subject": "Tamil",
+      "subjectLevel": null,
+      "title": "G2 Tamil | U Varisai #7 – Vegetables and Short U Sounds",
+      "videoUrl": "https://youtu.be/PfqRpEJtQa4"
     }
   ],
   "profiles": [
