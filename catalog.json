@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "1.2.136",
+  "catalogVersion": "1.2.137",
   "generatedFrom": "Abby's Home School channel catalog, Dec 13, 2026",
   "lessons": [
     {
@@ -3571,6 +3571,21 @@
       "subjectLevel": null,
       "title": "G2 Tamil | Oo Varisai #11 – Come Rain and Nature",
       "videoUrl": "https://youtu.be/9Fq5IGfHLlw"
+    },
+    {
+      "a1": "நூல் என்ற சொல்லில் நூ வருகிறது. கல்லூரி என்ற சொல்லில் லூ வருகிறது.",
+      "a2": "ன் உடன் ஊ சேர்ந்தால் னூ வரும். எண்பத்தி ஐந்துக்கு அடுத்த எண் எண்பத்தி ஆறு.",
+      "chapter": "Oo Varisai",
+      "id": 239,
+      "lessonNo": 3,
+      "profileKey": "grade2",
+      "q1": "நூல் என்ற சொல்லில் எந்த ஊ வரிசை எழுத்து வருகிறது? கல்லூரி என்ற சொல்லில் எந்த ஊ வரிசை எழுத்து வருகிறது?",
+      "q2": "ன் உடன் ஊ சேர்ந்தால் என்ன எழுத்து வரும்? எண்பத்தி ஐந்துக்கு அடுத்த எண் என்ன?",
+      "sortOrder": 216,
+      "subject": "Tamil",
+      "subjectLevel": null,
+      "title": "G2 Tamil | Oo Varisai #12 – At the Restaurant and Foods",
+      "videoUrl": "https://youtu.be/waZqnylW00E"
     }
   ],
   "profiles": [
